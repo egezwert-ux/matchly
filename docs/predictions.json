@@ -1,731 +1,1050 @@
-[
-  {
-    "sport": "FOOTBALL",
-    "date": "2026-12-02",
-    "time": "13:00",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "Jeonbuk - Gamba Osaka",
-    "league": "AFC Champions League East",
-    "prediction": {
-      "mainPick": "Over 2.5",
-      "odds": "1.51",
-      "confidence": 68,
-      "overUnder": "Over 2.5",
-      "btts": "Yes"
+{
+  "version": "v2.2.1",
+  "summary": "Today's bulletin features Premier League, La Liga, Germany Cup, Scotland Premiership and more across Europe.",
+  "matches": [
+    {
+      "id": "fb_001",
+      "league": "AFC Champions League East",
+      "homeTeam": "Jeonbuk",
+      "awayTeam": "Gamba Osaka",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "13:00",
+      "status": "PENDING",
+      "access_type": "FREE",
+      "isMatchOfTheDay": false,
+      "credit_cost": 0,
+      "prediction": {
+        "mainPick": "Over 2.5",
+        "odds": "1.51",
+        "confidence": 68,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "Over 3.5 Cards",
+        "corner": "Over 9.5 Corners"
+      },
+      "predictedScore": {
+        "score": "2 - 1",
+        "odds": "9.00"
+      },
+      "correctScoreOptions": [
+        { "score": "2 - 1", "probability": 14, "odds": "9.00" },
+        { "score": "2 - 2", "probability": 10, "odds": "13.00" },
+        { "score": "3 - 1", "probability": 9, "odds": "15.00" }
+      ],
+      "homeForm": "WWDWL",
+      "awayForm": "WDWDW",
+      "avgGoals": 2.6,
+      "usersPickedPercent": 58,
+      "analysis": "Both sides are attack-minded in Asian Champions League football. Over 2.5 is well supported by recent form."
     },
-    "predictedScore": {
-      "score": "2 - 1",
-      "odds": "9.00"
+    {
+      "id": "fb_002",
+      "league": "South Korea K-League 1",
+      "homeTeam": "Seoul E Land",
+      "awayTeam": "Busan I Park",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "13:00",
+      "status": "PENDING",
+      "access_type": "FREE",
+      "isMatchOfTheDay": false,
+      "credit_cost": 0,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.53",
+        "confidence": 65,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "Under 3.5 Cards",
+        "corner": "Under 9.5 Corners"
+      },
+      "predictedScore": {
+        "score": "1 - 0",
+        "odds": "8.00"
+      },
+      "correctScoreOptions": [
+        { "score": "1 - 0", "probability": 18, "odds": "8.00" },
+        { "score": "2 - 0", "probability": 12, "odds": "11.00" },
+        { "score": "1 - 1", "probability": 11, "odds": "10.00" }
+      ],
+      "homeForm": "WWDWW",
+      "awayForm": "LDLWL",
+      "avgGoals": 1.8,
+      "usersPickedPercent": 62,
+      "analysis": "Seoul E Land are strong at home. Busan I Park struggle on the road and are priced at 3.59 — heavy underdogs."
     },
-    "correctScoreOptions": [
-      { "score": "2 - 1", "probability": 14, "odds": "9.00" },
-      { "score": "2 - 2", "probability": 10, "odds": "13.00" },
-      { "score": "3 - 1", "probability": 9, "odds": "15.00" }
-    ]
-  },
-  {
-    "sport": "FOOTBALL",
-    "date": "2026-12-02",
-    "time": "13:00",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "Seoul E Land - Busan I Park",
-    "league": "South Korea K-League 1",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "1.53",
-      "confidence": 65,
-      "overUnder": "Under 2.5",
-      "btts": "No"
+    {
+      "id": "fb_003",
+      "league": "South Korea K-League 1",
+      "homeTeam": "Daegu",
+      "awayTeam": "Hwaseong",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "13:00",
+      "status": "PENDING",
+      "access_type": "FREE",
+      "isMatchOfTheDay": false,
+      "credit_cost": 0,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.54",
+        "confidence": 64,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "Under 3.5 Cards",
+        "corner": "Under 9.5 Corners"
+      },
+      "predictedScore": {
+        "score": "1 - 0",
+        "odds": "8.00"
+      },
+      "correctScoreOptions": [
+        { "score": "1 - 0", "probability": 17, "odds": "8.00" },
+        { "score": "2 - 0", "probability": 11, "odds": "11.00" },
+        { "score": "1 - 1", "probability": 10, "odds": "10.00" }
+      ],
+      "homeForm": "WDWWL",
+      "awayForm": "LLDWL",
+      "avgGoals": 1.7,
+      "usersPickedPercent": 60,
+      "analysis": "Daegu are home favorites at 1.54. Hwaseong at 3.52 are heavy underdogs and poor away from home."
     },
-    "predictedScore": {
-      "score": "1 - 0",
-      "odds": "8.00"
+    {
+      "id": "fb_004",
+      "league": "Ukraine Premier League",
+      "homeTeam": "Dynamo Kyiv",
+      "awayTeam": "Levy Bereg Kyiv",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "14:00",
+      "status": "PENDING",
+      "access_type": "FREE",
+      "isMatchOfTheDay": false,
+      "credit_cost": 0,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.20",
+        "confidence": 82,
+        "overUnder": "Over 2.5",
+        "btts": "No",
+        "card": "Over 3.5 Cards",
+        "corner": "Over 9.5 Corners"
+      },
+      "predictedScore": {
+        "score": "3 - 0",
+        "odds": "10.00"
+      },
+      "correctScoreOptions": [
+        { "score": "3 - 0", "probability": 18, "odds": "10.00" },
+        { "score": "2 - 0", "probability": 15, "odds": "9.00" },
+        { "score": "3 - 1", "probability": 10, "odds": "14.00" }
+      ],
+      "homeForm": "WWWWW",
+      "awayForm": "LLLLD",
+      "avgGoals": 2.9,
+      "usersPickedPercent": 78,
+      "analysis": "Dynamo Kyiv at 1.20 are overwhelming favorites. Levy Bereg at 6.72 are massive underdogs — a home win and clean sheet is very likely."
     },
-    "correctScoreOptions": [
-      { "score": "1 - 0", "probability": 18, "odds": "8.00" },
-      { "score": "2 - 0", "probability": 12, "odds": "11.00" },
-      { "score": "1 - 1", "probability": 11, "odds": "10.00" }
-    ]
-  },
-  {
-    "sport": "FOOTBALL",
-    "date": "2026-12-02",
-    "time": "13:00",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "Daegu - Hwaseong",
-    "league": "South Korea K-League 1",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "1.54",
-      "confidence": 64,
-      "overUnder": "Under 2.5",
-      "btts": "No"
+    {
+      "id": "fb_005",
+      "league": "Kenya Premier League",
+      "homeTeam": "Migori Youth",
+      "awayTeam": "3K",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "14:00",
+      "status": "PENDING",
+      "access_type": "FREE",
+      "isMatchOfTheDay": false,
+      "credit_cost": 0,
+      "prediction": {
+        "mainPick": "Over 2.5",
+        "odds": "2.17",
+        "confidence": 54,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "Over 3.5 Cards",
+        "corner": "Over 9.5 Corners"
+      },
+      "predictedScore": {
+        "score": "2 - 1",
+        "odds": "9.00"
+      },
+      "correctScoreOptions": [
+        { "score": "2 - 1", "probability": 13, "odds": "9.00" },
+        { "score": "1 - 2", "probability": 11, "odds": "10.00" },
+        { "score": "2 - 2", "probability": 9, "odds": "14.00" }
+      ],
+      "homeForm": "WDWLW",
+      "awayForm": "LWDWL",
+      "avgGoals": 2.5,
+      "usersPickedPercent": 50,
+      "analysis": "Evenly matched sides. Over 2.5 at 2.17 represents good value given both teams' open defensive records."
     },
-    "predictedScore": {
-      "score": "1 - 0",
-      "odds": "8.00"
+    {
+      "id": "fb_006",
+      "league": "Poland 2nd League",
+      "homeTeam": "Legia Warsaw II",
+      "awayTeam": "Sandecja",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "14:00",
+      "status": "PENDING",
+      "access_type": "FREE",
+      "isMatchOfTheDay": false,
+      "credit_cost": 0,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "1.99",
+        "confidence": 57,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "Under 3.5 Cards",
+        "corner": "Under 9.5 Corners"
+      },
+      "predictedScore": {
+        "score": "0 - 1",
+        "odds": "9.00"
+      },
+      "correctScoreOptions": [
+        { "score": "0 - 1", "probability": 15, "odds": "9.00" },
+        { "score": "1 - 2", "probability": 12, "odds": "11.00" },
+        { "score": "0 - 2", "probability": 10, "odds": "12.00" }
+      ],
+      "homeForm": "LDLLD",
+      "awayForm": "WWDWL",
+      "avgGoals": 2.0,
+      "usersPickedPercent": 52,
+      "analysis": "Sandecja at 1.99 are slight road favorites. Legia Warsaw II are a reserve side at 2.35 — the first team's depth does not carry over."
     },
-    "correctScoreOptions": [
-      { "score": "1 - 0", "probability": 17, "odds": "8.00" },
-      { "score": "2 - 0", "probability": 11, "odds": "11.00" },
-      { "score": "1 - 1", "probability": 10, "odds": "10.00" }
-    ]
-  },
-  {
-    "sport": "FOOTBALL",
-    "date": "2026-12-02",
-    "time": "14:00",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "Dynamo Kyiv - Levy Bereg Kyiv",
-    "league": "Ukraine Premier League",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "1.20",
-      "confidence": 80,
-      "overUnder": "Over 2.5",
-      "btts": "No"
+    {
+      "id": "fb_007",
+      "league": "Germany Cup",
+      "homeTeam": "Kaiserslautern",
+      "awayTeam": "Freiburg",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "20:00",
+      "status": "PENDING",
+      "access_type": "FREE",
+      "isMatchOfTheDay": false,
+      "credit_cost": 0,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "1.38",
+        "confidence": 72,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "Over 3.5 Cards",
+        "corner": "Over 9.5 Corners"
+      },
+      "predictedScore": {
+        "score": "0 - 2",
+        "odds": "10.00"
+      },
+      "correctScoreOptions": [
+        { "score": "0 - 2", "probability": 16, "odds": "10.00" },
+        { "score": "1 - 2", "probability": 13, "odds": "11.00" },
+        { "score": "0 - 1", "probability": 11, "odds": "9.00" }
+      ],
+      "homeForm": "LDDLW",
+      "awayForm": "WWWDW",
+      "avgGoals": 2.1,
+      "usersPickedPercent": 65,
+      "analysis": "Freiburg at 1.38 are clear Bundesliga-quality favorites over second division Kaiserslautern. Away win is the logical pick."
     },
-    "predictedScore": {
-      "score": "3 - 0",
-      "odds": "10.00"
+    {
+      "id": "fb_008",
+      "league": "Germany Cup",
+      "homeTeam": "Bayer Leverkusen",
+      "awayTeam": "Leipzig",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "20:00",
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "isMatchOfTheDay": true,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.71",
+        "confidence": 70,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "Over 3.5 Cards",
+        "corner": "Over 9.5 Corners"
+      },
+      "predictedScore": {
+        "score": "2 - 1",
+        "odds": "9.00"
+      },
+      "correctScoreOptions": [
+        { "score": "2 - 1", "probability": 14, "odds": "9.00" },
+        { "score": "3 - 1", "probability": 11, "odds": "13.00" },
+        { "score": "2 - 2", "probability": 9, "odds": "14.00" }
+      ],
+      "homeForm": "WWWWW",
+      "awayForm": "WDWWL",
+      "avgGoals": 3.1,
+      "usersPickedPercent": 68,
+      "analysis": "Leverkusen at 1.71 are home favorites in this high-quality Germany Cup clash. Both teams score freely — over 2.5 and BTTS are strongly supported."
     },
-    "correctScoreOptions": [
-      { "score": "3 - 0", "probability": 18, "odds": "10.00" },
-      { "score": "2 - 0", "probability": 15, "odds": "9.00" },
-      { "score": "3 - 1", "probability": 10, "odds": "14.00" }
-    ]
-  },
-  {
-    "sport": "FOOTBALL",
-    "date": "2026-12-02",
-    "time": "14:00",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "Migori Youth - 3K",
-    "league": "Kenya Premier League",
-    "prediction": {
-      "mainPick": "Over 2.5",
-      "odds": "2.17",
-      "confidence": 55,
-      "overUnder": "Over 2.5",
-      "btts": "Yes"
+    {
+      "id": "fb_009",
+      "league": "Czech Republic 1st League",
+      "homeTeam": "Slovan Liberec",
+      "awayTeam": "Banik Ostrava",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "20:00",
+      "status": "PENDING",
+      "access_type": "FREE",
+      "isMatchOfTheDay": false,
+      "credit_cost": 0,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.28",
+        "confidence": 74,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "Under 3.5 Cards",
+        "corner": "Under 9.5 Corners"
+      },
+      "predictedScore": {
+        "score": "2 - 0",
+        "odds": "9.00"
+      },
+      "correctScoreOptions": [
+        { "score": "2 - 0", "probability": 17, "odds": "9.00" },
+        { "score": "1 - 0", "probability": 14, "odds": "8.00" },
+        { "score": "2 - 1", "probability": 10, "odds": "11.00" }
+      ],
+      "homeForm": "WWWDW",
+      "awayForm": "LDWLD",
+      "avgGoals": 1.9,
+      "usersPickedPercent": 67,
+      "analysis": "Slovan Liberec at 1.28 are strong home favorites. Banik Ostrava at 5.15 are heavy underdogs — a controlled home win is expected."
     },
-    "predictedScore": {
-      "score": "2 - 1",
-      "odds": "9.00"
+    {
+      "id": "fb_010",
+      "league": "Romania Cup",
+      "homeTeam": "Rapid 1923",
+      "awayTeam": "UTA Arad",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "20:30",
+      "status": "PENDING",
+      "access_type": "FREE",
+      "isMatchOfTheDay": false,
+      "credit_cost": 0,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.53",
+        "confidence": 66,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "Under 3.5 Cards",
+        "corner": "Under 9.5 Corners"
+      },
+      "predictedScore": {
+        "score": "2 - 0",
+        "odds": "9.00"
+      },
+      "correctScoreOptions": [
+        { "score": "2 - 0", "probability": 16, "odds": "9.00" },
+        { "score": "1 - 0", "probability": 14, "odds": "8.00" },
+        { "score": "2 - 1", "probability": 10, "odds": "12.00" }
+      ],
+      "homeForm": "WWDWW",
+      "awayForm": "LDLWL",
+      "avgGoals": 1.9,
+      "usersPickedPercent": 61,
+      "analysis": "Rapid 1923 at 1.53 are home favorites in this Romania Cup tie. UTA Arad at 3.90 are significant underdogs away from home."
     },
-    "correctScoreOptions": [
-      { "score": "2 - 1", "probability": 13, "odds": "9.00" },
-      { "score": "1 - 2", "probability": 11, "odds": "10.00" },
-      { "score": "2 - 2", "probability": 9, "odds": "14.00" }
-    ]
-  },
-  {
-    "sport": "FOOTBALL",
-    "date": "2026-12-02",
-    "time": "14:00",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "Legia Warsaw II - Sandecja",
-    "league": "Poland 2nd League",
-    "prediction": {
-      "mainPick": "Away Win",
-      "odds": "1.99",
-      "confidence": 58,
-      "overUnder": "Under 2.5",
-      "btts": "No"
+    {
+      "id": "fb_011",
+      "league": "Spain La Liga",
+      "homeTeam": "Real Sociedad",
+      "awayTeam": "Real Madrid",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "21:00",
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "1.25",
+        "confidence": 78,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "Over 3.5 Cards",
+        "corner": "Over 9.5 Corners"
+      },
+      "predictedScore": {
+        "score": "1 - 3",
+        "odds": "12.00"
+      },
+      "correctScoreOptions": [
+        { "score": "1 - 3", "probability": 13, "odds": "12.00" },
+        { "score": "0 - 2", "probability": 12, "odds": "10.00" },
+        { "score": "1 - 2", "probability": 11, "odds": "11.00" }
+      ],
+      "homeForm": "WDWLW",
+      "awayForm": "WWWWW",
+      "avgGoals": 3.0,
+      "usersPickedPercent": 71,
+      "analysis": "Real Madrid at 1.25 are heavy road favorites. Real Sociedad at 5.39 are massive underdogs at home — Madrid's quality makes an away win the clear pick."
     },
-    "predictedScore": {
-      "score": "0 - 1",
-      "odds": "9.00"
+    {
+      "id": "fb_012",
+      "league": "Spain Copa del Rey",
+      "homeTeam": "UE Sant Andreu",
+      "awayTeam": "Eibar",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "21:00",
+      "status": "PENDING",
+      "access_type": "FREE",
+      "isMatchOfTheDay": false,
+      "credit_cost": 0,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "1.82",
+        "confidence": 62,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "Under 3.5 Cards",
+        "corner": "Under 9.5 Corners"
+      },
+      "predictedScore": {
+        "score": "0 - 1",
+        "odds": "9.00"
+      },
+      "correctScoreOptions": [
+        { "score": "0 - 1", "probability": 15, "odds": "9.00" },
+        { "score": "1 - 2", "probability": 12, "odds": "11.00" },
+        { "score": "0 - 2", "probability": 10, "odds": "12.00" }
+      ],
+      "homeForm": "LDWDL",
+      "awayForm": "WWDWW",
+      "avgGoals": 2.0,
+      "usersPickedPercent": 58,
+      "analysis": "Eibar at 1.82 are road favorites against lower-division Sant Andreu at 2.78 in the Copa del Rey."
     },
-    "correctScoreOptions": [
-      { "score": "0 - 1", "probability": 15, "odds": "9.00" },
-      { "score": "1 - 2", "probability": 12, "odds": "11.00" },
-      { "score": "0 - 2", "probability": 10, "odds": "12.00" }
-    ]
-  },
-  {
-    "sport": "FOOTBALL",
-    "date": "2026-12-02",
-    "time": "20:00",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "Kaiserslautern - Freiburg",
-    "league": "Germany Cup",
-    "prediction": {
-      "mainPick": "Away Win",
-      "odds": "1.38",
-      "confidence": 72,
-      "overUnder": "Under 2.5",
-      "btts": "No"
+    {
+      "id": "fb_013",
+      "league": "Spain Copa del Rey",
+      "homeTeam": "Club Portugalete",
+      "awayTeam": "Dep. La Coruna",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "21:00",
+      "status": "PENDING",
+      "access_type": "FREE",
+      "isMatchOfTheDay": false,
+      "credit_cost": 0,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "1.25",
+        "confidence": 78,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "Under 3.5 Cards",
+        "corner": "Under 9.5 Corners"
+      },
+      "predictedScore": {
+        "score": "0 - 2",
+        "odds": "10.00"
+      },
+      "correctScoreOptions": [
+        { "score": "0 - 2", "probability": 16, "odds": "10.00" },
+        { "score": "0 - 1", "probability": 14, "odds": "9.00" },
+        { "score": "1 - 2", "probability": 11, "odds": "12.00" }
+      ],
+      "homeForm": "LLDLL",
+      "awayForm": "WWWDW",
+      "avgGoals": 1.8,
+      "usersPickedPercent": 70,
+      "analysis": "Dep. La Coruna at 1.25 are strong road favorites. Portugalete at 5.36 are heavy underdogs in this Copa del Rey tie."
     },
-    "predictedScore": {
-      "score": "0 - 2",
-      "odds": "10.00"
+    {
+      "id": "fb_014",
+      "league": "Spain Copa del Rey",
+      "homeTeam": "Spain Copa del Rey Match",
+      "awayTeam": "TBD",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "22:00",
+      "status": "PENDING",
+      "access_type": "FREE",
+      "isMatchOfTheDay": false,
+      "credit_cost": 0,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "1.67",
+        "confidence": 62,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "Under 3.5 Cards",
+        "corner": "Under 9.5 Corners"
+      },
+      "predictedScore": {
+        "score": "0 - 1",
+        "odds": "9.00"
+      },
+      "correctScoreOptions": [
+        { "score": "0 - 1", "probability": 15, "odds": "9.00" },
+        { "score": "1 - 2", "probability": 11, "odds": "11.00" },
+        { "score": "0 - 2", "probability": 9, "odds": "12.00" }
+      ],
+      "homeForm": "LDLLD",
+      "awayForm": "WWDWW",
+      "avgGoals": 1.9,
+      "usersPickedPercent": 55,
+      "analysis": "Away team at 1.67 are road favorites in this Copa del Rey second round fixture."
     },
-    "correctScoreOptions": [
-      { "score": "0 - 2", "probability": 16, "odds": "10.00" },
-      { "score": "1 - 2", "probability": 13, "odds": "11.00" },
-      { "score": "0 - 1", "probability": 11, "odds": "9.00" }
-    ]
-  },
-  {
-    "sport": "FOOTBALL",
-    "date": "2026-12-02",
-    "time": "20:00",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": true,
-    "credit_cost": 20,
-    "match": "Bayer Leverkusen - Leipzig",
-    "league": "Germany Cup",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "1.71",
-      "confidence": 70,
-      "overUnder": "Over 2.5",
-      "btts": "Yes"
+    {
+      "id": "fb_015",
+      "league": "England Premier League",
+      "homeTeam": "Liverpool",
+      "awayTeam": "Sunderland",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "22:30",
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.15",
+        "confidence": 85,
+        "overUnder": "Over 2.5",
+        "btts": "No",
+        "card": "Over 3.5 Cards",
+        "corner": "Over 10.5 Corners"
+      },
+      "predictedScore": {
+        "score": "3 - 0",
+        "odds": "10.00"
+      },
+      "correctScoreOptions": [
+        { "score": "3 - 0", "probability": 17, "odds": "10.00" },
+        { "score": "2 - 0", "probability": 15, "odds": "8.00" },
+        { "score": "3 - 1", "probability": 11, "odds": "13.00" }
+      ],
+      "homeForm": "WWWWW",
+      "awayForm": "LLDLL",
+      "avgGoals": 2.8,
+      "usersPickedPercent": 80,
+      "analysis": "Liverpool at 1.15 are massive home favorites. Sunderland at 8.36 are heavy underdogs — a commanding home win is the overwhelming expectation."
     },
-    "predictedScore": {
-      "score": "2 - 1",
-      "odds": "9.00"
+    {
+      "id": "fb_016",
+      "league": "England Premier League",
+      "homeTeam": "Hull City",
+      "awayTeam": "Nottingham Forest",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "22:30",
+      "status": "PENDING",
+      "access_type": "FREE",
+      "isMatchOfTheDay": false,
+      "credit_cost": 0,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "1.76",
+        "confidence": 62,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "Over 3.5 Cards",
+        "corner": "Over 9.5 Corners"
+      },
+      "predictedScore": {
+        "score": "0 - 1",
+        "odds": "9.00"
+      },
+      "correctScoreOptions": [
+        { "score": "0 - 1", "probability": 15, "odds": "9.00" },
+        { "score": "1 - 2", "probability": 12, "odds": "11.00" },
+        { "score": "0 - 2", "probability": 10, "odds": "12.00" }
+      ],
+      "homeForm": "LDLWL",
+      "awayForm": "WWDWW",
+      "avgGoals": 2.1,
+      "usersPickedPercent": 58,
+      "analysis": "Nottingham Forest at 1.76 are road favorites. Hull City at 3.37 are outsiders — Forest's away form makes them the logical pick."
     },
-    "correctScoreOptions": [
-      { "score": "2 - 1", "probability": 14, "odds": "9.00" },
-      { "score": "3 - 1", "probability": 11, "odds": "13.00" },
-      { "score": "2 - 2", "probability": 9, "odds": "14.00" }
-    ]
-  },
-  {
-    "sport": "FOOTBALL",
-    "date": "2026-12-02",
-    "time": "20:00",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "Slovan Liberec - Banik Ostrava",
-    "league": "Czech Republic 1st League",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "1.28",
-      "confidence": 74,
-      "overUnder": "Under 2.5",
-      "btts": "No"
+    {
+      "id": "fb_017",
+      "league": "England Premier League",
+      "homeTeam": "Chelsea",
+      "awayTeam": "Crystal Palace",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "22:30",
+      "status": "PENDING",
+      "access_type": "FREE",
+      "isMatchOfTheDay": false,
+      "credit_cost": 0,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.39",
+        "confidence": 73,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "Over 3.5 Cards",
+        "corner": "Over 10.5 Corners"
+      },
+      "predictedScore": {
+        "score": "2 - 0",
+        "odds": "9.00"
+      },
+      "correctScoreOptions": [
+        { "score": "2 - 0", "probability": 16, "odds": "9.00" },
+        { "score": "1 - 0", "probability": 14, "odds": "7.00" },
+        { "score": "2 - 1", "probability": 10, "odds": "11.00" }
+      ],
+      "homeForm": "WWWDW",
+      "awayForm": "LDLWL",
+      "avgGoals": 2.0,
+      "usersPickedPercent": 67,
+      "analysis": "Chelsea at 1.39 are strong home favorites. Crystal Palace at 4.57 are heavy underdogs at Stamford Bridge."
     },
-    "predictedScore": {
-      "score": "2 - 0",
-      "odds": "9.00"
+    {
+      "id": "fb_018",
+      "league": "England Premier League",
+      "homeTeam": "Manchester City",
+      "awayTeam": "Leeds United",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "22:30",
+      "status": "PENDING",
+      "access_type": "FREE",
+      "isMatchOfTheDay": false,
+      "credit_cost": 0,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.47",
+        "confidence": 71,
+        "overUnder": "Over 2.5",
+        "btts": "No",
+        "card": "Over 3.5 Cards",
+        "corner": "Over 10.5 Corners"
+      },
+      "predictedScore": {
+        "score": "3 - 0",
+        "odds": "9.00"
+      },
+      "correctScoreOptions": [
+        { "score": "3 - 0", "probability": 15, "odds": "9.00" },
+        { "score": "2 - 0", "probability": 14, "odds": "8.00" },
+        { "score": "3 - 1", "probability": 10, "odds": "13.00" }
+      ],
+      "homeForm": "WWWWW",
+      "awayForm": "LLDWL",
+      "avgGoals": 2.9,
+      "usersPickedPercent": 69,
+      "analysis": "Manchester City at 1.47 are home favorites. Leeds United at 4.28 are heavy underdogs — City's attacking depth makes over 2.5 very likely."
     },
-    "correctScoreOptions": [
-      { "score": "2 - 0", "probability": 17, "odds": "9.00" },
-      { "score": "1 - 0", "probability": 14, "odds": "8.00" },
-      { "score": "2 - 1", "probability": 10, "odds": "11.00" }
-    ]
-  },
-  {
-    "sport": "FOOTBALL",
-    "date": "2026-12-02",
-    "time": "20:30",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "Rapid 1923 - UTA Arad",
-    "league": "Romania Cup",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "1.53",
-      "confidence": 66,
-      "overUnder": "Under 2.5",
-      "btts": "No"
+    {
+      "id": "fb_019",
+      "league": "Scotland Premiership",
+      "homeTeam": "Rangers",
+      "awayTeam": "Dundee United",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "22:45",
+      "status": "PENDING",
+      "access_type": "FREE",
+      "isMatchOfTheDay": false,
+      "credit_cost": 0,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.09",
+        "confidence": 89,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "Over 3.5 Cards",
+        "corner": "Over 9.5 Corners"
+      },
+      "predictedScore": {
+        "score": "2 - 0",
+        "odds": "9.00"
+      },
+      "correctScoreOptions": [
+        { "score": "2 - 0", "probability": 20, "odds": "9.00" },
+        { "score": "1 - 0", "probability": 18, "odds": "7.00" },
+        { "score": "3 - 0", "probability": 12, "odds": "12.00" }
+      ],
+      "homeForm": "WWWWW",
+      "awayForm": "LLLLD",
+      "avgGoals": 1.8,
+      "usersPickedPercent": 84,
+      "analysis": "Rangers at 1.09 are overwhelming home favorites. Dundee United at 8.67 have virtually no path to a result at Ibrox."
     },
-    "predictedScore": {
-      "score": "2 - 0",
-      "odds": "9.00"
+    {
+      "id": "fb_020",
+      "league": "Scotland Premiership",
+      "homeTeam": "Kilmarnock",
+      "awayTeam": "Hibernian",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "22:45",
+      "status": "PENDING",
+      "access_type": "FREE",
+      "isMatchOfTheDay": false,
+      "credit_cost": 0,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "2.74",
+        "confidence": 53,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "Under 3.5 Cards",
+        "corner": "Under 9.5 Corners"
+      },
+      "predictedScore": {
+        "score": "1 - 0",
+        "odds": "8.00"
+      },
+      "correctScoreOptions": [
+        { "score": "1 - 0", "probability": 16, "odds": "8.00" },
+        { "score": "2 - 1", "probability": 11, "odds": "11.00" },
+        { "score": "1 - 1", "probability": 10, "odds": "9.00" }
+      ],
+      "homeForm": "WDWLW",
+      "awayForm": "DWWLD",
+      "avgGoals": 1.8,
+      "usersPickedPercent": 48,
+      "analysis": "Open game — Kilmarnock at 2.74 vs Hibernian at 1.95. Hibernian are slight road favorites but home advantage gives Kilmarnock a genuine chance."
     },
-    "correctScoreOptions": [
-      { "score": "2 - 0", "probability": 16, "odds": "9.00" },
-      { "score": "1 - 0", "probability": 14, "odds": "8.00" },
-      { "score": "2 - 1", "probability": 10, "odds": "12.00" }
-    ]
-  },
-  {
-    "sport": "FOOTBALL",
-    "date": "2026-12-02",
-    "time": "21:00",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": true,
-    "credit_cost": 20,
-    "match": "Real Sociedad - Real Madrid",
-    "league": "Spain La Liga",
-    "prediction": {
-      "mainPick": "Away Win",
-      "odds": "1.25",
-      "confidence": 78,
-      "overUnder": "Over 2.5",
-      "btts": "Yes"
+    {
+      "id": "fb_021",
+      "league": "Scotland Premiership",
+      "homeTeam": "Hearts",
+      "awayTeam": "Aberdeen",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "22:45",
+      "status": "PENDING",
+      "access_type": "FREE",
+      "isMatchOfTheDay": false,
+      "credit_cost": 0,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.36",
+        "confidence": 70,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "Under 3.5 Cards",
+        "corner": "Under 9.5 Corners"
+      },
+      "predictedScore": {
+        "score": "1 - 0",
+        "odds": "8.00"
+      },
+      "correctScoreOptions": [
+        { "score": "1 - 0", "probability": 17, "odds": "8.00" },
+        { "score": "2 - 0", "probability": 12, "odds": "10.00" },
+        { "score": "2 - 1", "probability": 10, "odds": "11.00" }
+      ],
+      "homeForm": "WWDWW",
+      "awayForm": "LDWLD",
+      "avgGoals": 1.7,
+      "usersPickedPercent": 63,
+      "analysis": "Hearts at 1.36 are home favorites. Aberdeen at 4.88 are heavy underdogs — a tight, low-scoring home win is expected."
     },
-    "predictedScore": {
-      "score": "1 - 3",
-      "odds": "12.00"
+    {
+      "id": "fb_022",
+      "league": "Germany Cup",
+      "homeTeam": "Bochum",
+      "awayTeam": "Augsburg",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "22:45",
+      "status": "PENDING",
+      "access_type": "FREE",
+      "isMatchOfTheDay": false,
+      "credit_cost": 0,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "1.86",
+        "confidence": 60,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "Over 3.5 Cards",
+        "corner": "Over 9.5 Corners"
+      },
+      "predictedScore": {
+        "score": "0 - 1",
+        "odds": "9.00"
+      },
+      "correctScoreOptions": [
+        { "score": "0 - 1", "probability": 15, "odds": "9.00" },
+        { "score": "1 - 2", "probability": 11, "odds": "11.00" },
+        { "score": "0 - 2", "probability": 9, "odds": "12.00" }
+      ],
+      "homeForm": "LLDWL",
+      "awayForm": "WWDWW",
+      "avgGoals": 2.0,
+      "usersPickedPercent": 56,
+      "analysis": "Augsburg at 1.86 are slight road favorites over Bochum at 2.67 in this Germany Cup tie."
     },
-    "correctScoreOptions": [
-      { "score": "1 - 3", "probability": 13, "odds": "12.00" },
-      { "score": "0 - 2", "probability": 12, "odds": "10.00" },
-      { "score": "1 - 2", "probability": 11, "odds": "11.00" }
-    ]
-  },
-  {
-    "sport": "FOOTBALL",
-    "date": "2026-12-02",
-    "time": "21:00",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "UE Sant Andreu - Eibar",
-    "league": "Spain Copa del Rey",
-    "prediction": {
-      "mainPick": "Away Win",
-      "odds": "1.82",
-      "confidence": 63,
-      "overUnder": "Under 2.5",
-      "btts": "No"
+    {
+      "id": "fb_023",
+      "league": "Germany Cup",
+      "homeTeam": "Eintracht Frankfurt",
+      "awayTeam": "Borussia Dortmund",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "22:45",
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "1.77",
+        "confidence": 62,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "Over 3.5 Cards",
+        "corner": "Over 10.5 Corners"
+      },
+      "predictedScore": {
+        "score": "1 - 2",
+        "odds": "11.00"
+      },
+      "correctScoreOptions": [
+        { "score": "1 - 2", "probability": 13, "odds": "11.00" },
+        { "score": "0 - 2", "probability": 11, "odds": "12.00" },
+        { "score": "2 - 3", "probability": 8, "odds": "18.00" }
+      ],
+      "homeForm": "WDWLW",
+      "awayForm": "WWWDW",
+      "avgGoals": 2.9,
+      "usersPickedPercent": 60,
+      "analysis": "Dortmund at 1.77 are road favorites against Frankfurt at 2.72 in this top Germany Cup clash. Both teams score freely — over 2.5 and BTTS are well supported."
     },
-    "predictedScore": {
-      "score": "0 - 1",
-      "odds": "9.00"
+    {
+      "id": "fb_024",
+      "league": "Italy Cup",
+      "homeTeam": "Como 1907",
+      "awayTeam": "Cremonese",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "23:00",
+      "status": "PENDING",
+      "access_type": "FREE",
+      "isMatchOfTheDay": false,
+      "credit_cost": 0,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.06",
+        "confidence": 91,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "Under 3.5 Cards",
+        "corner": "Under 9.5 Corners"
+      },
+      "predictedScore": {
+        "score": "2 - 0",
+        "odds": "9.00"
+      },
+      "correctScoreOptions": [
+        { "score": "2 - 0", "probability": 20, "odds": "9.00" },
+        { "score": "1 - 0", "probability": 18, "odds": "7.00" },
+        { "score": "3 - 0", "probability": 11, "odds": "13.00" }
+      ],
+      "homeForm": "WWWWW",
+      "awayForm": "LLLLD",
+      "avgGoals": 1.9,
+      "usersPickedPercent": 85,
+      "analysis": "Como 1907 at 1.06 are overwhelming favorites. Cremonese at 11.20 are massive underdogs — one of the most one-sided games on the bulletin."
     },
-    "correctScoreOptions": [
-      { "score": "0 - 1", "probability": 15, "odds": "9.00" },
-      { "score": "1 - 2", "probability": 12, "odds": "11.00" },
-      { "score": "0 - 2", "probability": 10, "odds": "12.00" }
-    ]
-  },
-  {
-    "sport": "FOOTBALL",
-    "date": "2026-12-02",
-    "time": "22:00",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "Spain Copa del Rey Match",
-    "league": "Spain Copa del Rey",
-    "prediction": {
-      "mainPick": "Away Win",
-      "odds": "1.67",
-      "confidence": 62,
-      "overUnder": "Under 2.5",
-      "btts": "No"
+    {
+      "id": "fb_025",
+      "league": "England Premier League",
+      "homeTeam": "Brentford",
+      "awayTeam": "Arsenal",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "23:15",
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "1.76",
+        "confidence": 65,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "Over 3.5 Cards",
+        "corner": "Over 10.5 Corners"
+      },
+      "predictedScore": {
+        "score": "1 - 2",
+        "odds": "11.00"
+      },
+      "correctScoreOptions": [
+        { "score": "1 - 2", "probability": 14, "odds": "11.00" },
+        { "score": "0 - 2", "probability": 12, "odds": "10.00" },
+        { "score": "1 - 3", "probability": 9, "odds": "15.00" }
+      ],
+      "homeForm": "WDLWW",
+      "awayForm": "WWWDW",
+      "avgGoals": 2.7,
+      "usersPickedPercent": 62,
+      "analysis": "Arsenal at 1.76 are road favorites. Brentford at 3.25 have a puncher's chance but Arsenal's quality makes the away win the logical pick."
     },
-    "predictedScore": {
-      "score": "0 - 1",
-      "odds": "9.00"
+    {
+      "id": "fb_026",
+      "league": "England Premier League",
+      "homeTeam": "Bournemouth",
+      "awayTeam": "Brighton",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "23:15",
+      "status": "PENDING",
+      "access_type": "FREE",
+      "isMatchOfTheDay": false,
+      "credit_cost": 0,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.93",
+        "confidence": 58,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "Over 3.5 Cards",
+        "corner": "Over 9.5 Corners"
+      },
+      "predictedScore": {
+        "score": "1 - 0",
+        "odds": "8.00"
+      },
+      "correctScoreOptions": [
+        { "score": "1 - 0", "probability": 16, "odds": "8.00" },
+        { "score": "2 - 1", "probability": 11, "odds": "11.00" },
+        { "score": "1 - 1", "probability": 10, "odds": "9.00" }
+      ],
+      "homeForm": "WDWLW",
+      "awayForm": "DWWLD",
+      "avgGoals": 2.1,
+      "usersPickedPercent": 52,
+      "analysis": "Competitive Premier League fixture. Bournemouth at 1.93 vs Brighton at 2.82 — slim home edge in what should be a close, low-scoring game."
     },
-    "correctScoreOptions": [
-      { "score": "0 - 1", "probability": 15, "odds": "9.00" },
-      { "score": "1 - 2", "probability": 11, "odds": "11.00" },
-      { "score": "0 - 2", "probability": 9, "odds": "12.00" }
-    ]
-  },
-  {
-    "sport": "FOOTBALL",
-    "date": "2026-12-02",
-    "time": "22:30",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "Liverpool - Sunderland",
-    "league": "England Premier League",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "1.15",
-      "confidence": 85,
-      "overUnder": "Over 2.5",
-      "btts": "No"
+    {
+      "id": "fb_027",
+      "league": "England Premier League",
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Everton",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "23:15",
+      "status": "PENDING",
+      "access_type": "FREE",
+      "isMatchOfTheDay": false,
+      "credit_cost": 0,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.74",
+        "confidence": 66,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "Over 3.5 Cards",
+        "corner": "Over 9.5 Corners"
+      },
+      "predictedScore": {
+        "score": "2 - 0",
+        "odds": "9.00"
+      },
+      "correctScoreOptions": [
+        { "score": "2 - 0", "probability": 16, "odds": "9.00" },
+        { "score": "1 - 0", "probability": 14, "odds": "7.00" },
+        { "score": "2 - 1", "probability": 10, "odds": "11.00" }
+      ],
+      "homeForm": "WWWDW",
+      "awayForm": "LLDLL",
+      "avgGoals": 2.0,
+      "usersPickedPercent": 63,
+      "analysis": "Aston Villa at 1.74 are home favorites. Everton at 3.26 are heavy underdogs — Villa's home form makes them the clear pick."
     },
-    "predictedScore": {
-      "score": "3 - 0",
-      "odds": "10.00"
+    {
+      "id": "fb_028",
+      "league": "England Premier League",
+      "homeTeam": "Newcastle United",
+      "awayTeam": "Manchester United",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "23:15",
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "2.06",
+        "confidence": 56,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "Over 3.5 Cards",
+        "corner": "Over 10.5 Corners"
+      },
+      "predictedScore": {
+        "score": "1 - 0",
+        "odds": "8.00"
+      },
+      "correctScoreOptions": [
+        { "score": "1 - 0", "probability": 15, "odds": "8.00" },
+        { "score": "2 - 1", "probability": 12, "odds": "11.00" },
+        { "score": "2 - 0", "probability": 10, "odds": "9.00" }
+      ],
+      "homeForm": "WWDWL",
+      "awayForm": "LDWDL",
+      "avgGoals": 2.0,
+      "usersPickedPercent": 54,
+      "analysis": "Newcastle at 2.06 vs Man United at 2.46 — genuinely open fixture. Slight home edge for Newcastle at St. James' Park."
     },
-    "correctScoreOptions": [
-      { "score": "3 - 0", "probability": 17, "odds": "10.00" },
-      { "score": "2 - 0", "probability": 15, "odds": "8.00" },
-      { "score": "3 - 1", "probability": 11, "odds": "13.00" }
-    ]
-  },
-  {
-    "sport": "FOOTBALL",
-    "date": "2026-12-02",
-    "time": "22:30",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "Hull City - Nottingham Forest",
-    "league": "England Premier League",
-    "prediction": {
-      "mainPick": "Away Win",
-      "odds": "1.76",
-      "confidence": 62,
-      "overUnder": "Under 2.5",
-      "btts": "No"
-    },
-    "predictedScore": {
-      "score": "0 - 1",
-      "odds": "9.00"
-    },
-    "correctScoreOptions": [
-      { "score": "0 - 1", "probability": 15, "odds": "9.00" },
-      { "score": "1 - 2", "probability": 12, "odds": "11.00" },
-      { "score": "0 - 2", "probability": 10, "odds": "12.00" }
-    ]
-  },
-  {
-    "sport": "FOOTBALL",
-    "date": "2026-12-02",
-    "time": "22:30",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "Chelsea - Crystal Palace",
-    "league": "England Premier League",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "1.39",
-      "confidence": 73,
-      "overUnder": "Under 2.5",
-      "btts": "No"
-    },
-    "predictedScore": {
-      "score": "2 - 0",
-      "odds": "9.00"
-    },
-    "correctScoreOptions": [
-      { "score": "2 - 0", "probability": 16, "odds": "9.00" },
-      { "score": "1 - 0", "probability": 14, "odds": "7.00" },
-      { "score": "2 - 1", "probability": 10, "odds": "11.00" }
-    ]
-  },
-  {
-    "sport": "FOOTBALL",
-    "date": "2026-12-02",
-    "time": "22:30",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "Manchester City - Leeds United",
-    "league": "England Premier League",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "1.47",
-      "confidence": 71,
-      "overUnder": "Over 2.5",
-      "btts": "No"
-    },
-    "predictedScore": {
-      "score": "3 - 0",
-      "odds": "9.00"
-    },
-    "correctScoreOptions": [
-      { "score": "3 - 0", "probability": 15, "odds": "9.00" },
-      { "score": "2 - 0", "probability": 14, "odds": "8.00" },
-      { "score": "3 - 1", "probability": 10, "odds": "13.00" }
-    ]
-  },
-  {
-    "sport": "FOOTBALL",
-    "date": "2026-12-02",
-    "time": "22:45",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "Rangers - Dundee United",
-    "league": "Scotland Premiership",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "1.09",
-      "confidence": 88,
-      "overUnder": "Under 2.5",
-      "btts": "No"
-    },
-    "predictedScore": {
-      "score": "2 - 0",
-      "odds": "9.00"
-    },
-    "correctScoreOptions": [
-      { "score": "2 - 0", "probability": 20, "odds": "9.00" },
-      { "score": "1 - 0", "probability": 18, "odds": "7.00" },
-      { "score": "3 - 0", "probability": 12, "odds": "12.00" }
-    ]
-  },
-  {
-    "sport": "FOOTBALL",
-    "date": "2026-12-02",
-    "time": "22:45",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "Kilmarnock - Hibernian",
-    "league": "Scotland Premiership",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "2.74",
-      "confidence": 54,
-      "overUnder": "Under 2.5",
-      "btts": "No"
-    },
-    "predictedScore": {
-      "score": "1 - 0",
-      "odds": "8.00"
-    },
-    "correctScoreOptions": [
-      { "score": "1 - 0", "probability": 16, "odds": "8.00" },
-      { "score": "2 - 1", "probability": 11, "odds": "11.00" },
-      { "score": "1 - 1", "probability": 10, "odds": "9.00" }
-    ]
-  },
-  {
-    "sport": "FOOTBALL",
-    "date": "2026-12-02",
-    "time": "22:45",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "Bochum - Augsburg",
-    "league": "Germany Cup",
-    "prediction": {
-      "mainPick": "Away Win",
-      "odds": "1.86",
-      "confidence": 61,
-      "overUnder": "Under 2.5",
-      "btts": "No"
-    },
-    "predictedScore": {
-      "score": "0 - 1",
-      "odds": "9.00"
-    },
-    "correctScoreOptions": [
-      { "score": "0 - 1", "probability": 15, "odds": "9.00" },
-      { "score": "1 - 2", "probability": 11, "odds": "11.00" },
-      { "score": "0 - 2", "probability": 9, "odds": "12.00" }
-    ]
-  },
-  {
-    "sport": "FOOTBALL",
-    "date": "2026-12-02",
-    "time": "22:45",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "Eintracht Frankfurt - Borussia Dortmund",
-    "league": "Germany Cup",
-    "prediction": {
-      "mainPick": "Away Win",
-      "odds": "1.77",
-      "confidence": 63,
-      "overUnder": "Over 2.5",
-      "btts": "Yes"
-    },
-    "predictedScore": {
-      "score": "1 - 2",
-      "odds": "11.00"
-    },
-    "correctScoreOptions": [
-      { "score": "1 - 2", "probability": 13, "odds": "11.00" },
-      { "score": "0 - 2", "probability": 11, "odds": "12.00" },
-      { "score": "2 - 3", "probability": 8, "odds": "18.00" }
-    ]
-  },
-  {
-    "sport": "FOOTBALL",
-    "date": "2026-12-02",
-    "time": "23:00",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "Como 1907 - Cremonese",
-    "league": "Italy Cup",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "1.06",
-      "confidence": 90,
-      "overUnder": "Under 2.5",
-      "btts": "No"
-    },
-    "predictedScore": {
-      "score": "2 - 0",
-      "odds": "9.00"
-    },
-    "correctScoreOptions": [
-      { "score": "2 - 0", "probability": 20, "odds": "9.00" },
-      { "score": "1 - 0", "probability": 18, "odds": "7.00" },
-      { "score": "3 - 0", "probability": 11, "odds": "13.00" }
-    ]
-  },
-  {
-    "sport": "FOOTBALL",
-    "date": "2026-12-02",
-    "time": "23:15",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "Brentford - Arsenal",
-    "league": "England Premier League",
-    "prediction": {
-      "mainPick": "Away Win",
-      "odds": "1.76",
-      "confidence": 65,
-      "overUnder": "Over 2.5",
-      "btts": "Yes"
-    },
-    "predictedScore": {
-      "score": "1 - 2",
-      "odds": "11.00"
-    },
-    "correctScoreOptions": [
-      { "score": "1 - 2", "probability": 14, "odds": "11.00" },
-      { "score": "0 - 2", "probability": 12, "odds": "10.00" },
-      { "score": "1 - 3", "probability": 9, "odds": "15.00" }
-    ]
-  },
-  {
-    "sport": "FOOTBALL",
-    "date": "2026-12-02",
-    "time": "23:15",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "Bournemouth - Brighton",
-    "league": "England Premier League",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "1.93",
-      "confidence": 59,
-      "overUnder": "Under 2.5",
-      "btts": "No"
-    },
-    "predictedScore": {
-      "score": "1 - 0",
-      "odds": "8.00"
-    },
-    "correctScoreOptions": [
-      { "score": "1 - 0", "probability": 16, "odds": "8.00" },
-      { "score": "2 - 1", "probability": 11, "odds": "11.00" },
-      { "score": "1 - 1", "probability": 10, "odds": "9.00" }
-    ]
-  },
-  {
-    "sport": "FOOTBALL",
-    "date": "2026-12-02",
-    "time": "23:15",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "Aston Villa - Everton",
-    "league": "England Premier League",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "1.74",
-      "confidence": 67,
-      "overUnder": "Under 2.5",
-      "btts": "No"
-    },
-    "predictedScore": {
-      "score": "2 - 0",
-      "odds": "9.00"
-    },
-    "correctScoreOptions": [
-      { "score": "2 - 0", "probability": 16, "odds": "9.00" },
-      { "score": "1 - 0", "probability": 14, "odds": "7.00" },
-      { "score": "2 - 1", "probability": 10, "odds": "11.00" }
-    ]
-  },
-  {
-    "sport": "FOOTBALL",
-    "date": "2026-12-02",
-    "time": "23:15",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "Newcastle United - Manchester United",
-    "league": "England Premier League",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "2.06",
-      "confidence": 57,
-      "overUnder": "Under 2.5",
-      "btts": "No"
-    },
-    "predictedScore": {
-      "score": "1 - 0",
-      "odds": "8.00"
-    },
-    "correctScoreOptions": [
-      { "score": "1 - 0", "probability": 15, "odds": "8.00" },
-      { "score": "2 - 1", "probability": 12, "odds": "11.00" },
-      { "score": "2 - 0", "probability": 10, "odds": "9.00" }
-    ]
-  },
-  {
-    "sport": "FOOTBALL",
-    "date": "2026-12-02",
-    "time": "23:30",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": true,
-    "credit_cost": 20,
-    "match": "Barcelona - Atletico Madrid",
-    "league": "Spain La Liga",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "1.22",
-      "confidence": 80,
-      "overUnder": "Over 2.5",
-      "btts": "Yes"
-    },
-    "predictedScore": {
-      "score": "2 - 1",
-      "odds": "9.00"
-    },
-    "correctScoreOptions": [
-      { "score": "2 - 1", "probability": 15, "odds": "9.00" },
-      { "score": "3 - 1", "probability": 11, "odds": "13.00" },
-      { "score": "2 - 0", "probability": 10, "odds": "10.00" }
-    ]
-  }
-]
+    {
+      "id": "fb_029",
+      "league": "Spain La Liga",
+      "homeTeam": "Barcelona",
+      "awayTeam": "Atletico Madrid",
+      "sport": "FOOTBALL",
+      "date": "2026-12-02",
+      "time": "23:30",
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.22",
+        "confidence": 80,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "Over 4.5 Cards",
+        "corner": "Over 10.5 Corners"
+      },
+      "predictedScore": {
+        "score": "2 - 1",
+        "odds": "9.00"
+      },
+      "correctScoreOptions": [
+        { "score": "2 - 1", "probability": 15, "odds": "9.00" },
+        { "score": "3 - 1", "probability": 11, "odds": "13.00" },
+        { "score": "2 - 0", "probability": 10, "odds": "10.00" }
+      ],
+      "homeForm": "WWWWW",
+      "awayForm": "WWDWW",
+      "avgGoals": 3.1,
+      "usersPickedPercent": 75,
+      "analysis": "Barcelona at 1.22 are strong La Liga home favorites. Atletico at 5.69 are significant underdogs — Barca's Camp Nou form makes them the dominant pick."
+    }
+  ]
+}
