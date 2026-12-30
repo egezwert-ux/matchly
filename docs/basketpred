@@ -1,6 +1,6 @@
 {
   "version": "v2.3.0",
-  "updated_at": "2026-12-30T00:39:17.324591+00:00",
+  "updated_at": "2026-12-30T08:29:45.612412+00:00",
   "summary": "Günün AI Destekli Basketbol Analizleri · 8 maç",
   "matches": [
     {
@@ -90,13 +90,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Away Win",
-        "odds": "1.48",
+        "odds": "1.49",
         "confidence": 64
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 229.2,
-      "analysis": "Chicago Bulls mac basina 115.5 sayi atip 118.7 sayi yiyor; Boston Celtics 114.8 atip 104.4 yiyor. Model beklenen skoru 112.5-116.8 buluyor (ev sahibi kazanma olasiligi %36, toplam 229.2 sayi).",
+      "avgGoals": 229.0,
+      "analysis": "Chicago Bulls mac basina 115.4 sayi atip 118.5 sayi yiyor; Boston Celtics 114.8 atip 104.4 yiyor. Model beklenen skoru 112.4-116.7 buluyor (ev sahibi kazanma olasiligi %36, toplam 229.0 sayi).",
       "result": {
         "finalScore": "",
         "isCorrect": null
@@ -125,13 +125,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Home Win",
-        "odds": "1.65",
-        "confidence": 58
+        "odds": "1.72",
+        "confidence": 55
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 226.8,
-      "analysis": "Phoenix Suns mac basina 111.9 sayi atip 113.5 sayi yiyor; Philadelphia 76ers 111.0 atip 112.2 yiyor. Model beklenen skoru 114.6-112.3 buluyor (ev sahibi kazanma olasiligi %58, toplam 226.8 sayi).",
+      "avgGoals": 226.7,
+      "analysis": "Phoenix Suns mac basina 111.9 sayi atip 113.5 sayi yiyor; Philadelphia 76ers 111.5 atip 111.4 yiyor. Model beklenen skoru 114.1-112.5 buluyor (ev sahibi kazanma olasiligi %55, toplam 226.7 sayi).",
       "result": {
         "finalScore": "",
         "isCorrect": null
@@ -139,7 +139,7 @@
       "espn_id": "401910223",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Phoenix Suns -2.3",
+      "spread": "Phoenix Suns -1.6",
       "totalPoints": "Over 225.5",
       "firstHalf": "Home Win"
     },
@@ -195,13 +195,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Away Win",
-        "odds": "1.67",
-        "confidence": 57
+        "odds": "1.71",
+        "confidence": 55
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 229.0,
-      "analysis": "Golden State Warriors mac basina 112.6 sayi atip 113.4 sayi yiyor; Houston Rockets 117.7 atip 109.4 yiyor. Model beklenen skoru 113.5-115.6 buluyor (ev sahibi kazanma olasiligi %43, toplam 229.0 sayi).",
+      "avgGoals": 229.3,
+      "analysis": "Golden State Warriors mac basina 112.6 sayi atip 113.4 sayi yiyor; Houston Rockets 117.6 atip 110.0 yiyor. Model beklenen skoru 113.8-115.5 buluyor (ev sahibi kazanma olasiligi %45, toplam 229.3 sayi).",
       "result": {
         "finalScore": "",
         "isCorrect": null
@@ -209,7 +209,7 @@
       "espn_id": "401910225",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Houston Rockets -2.1",
+      "spread": "Houston Rockets -1.6",
       "totalPoints": "Over 227.5",
       "firstHalf": "Away Win"
     },
@@ -230,13 +230,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Away Win",
-        "odds": "1.48",
-        "confidence": 64
+        "odds": "1.50",
+        "confidence": 63
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 220.1,
-      "analysis": "Charlotte Hornets mac basina 105.8 sayi atip 109.1 sayi yiyor; San Antonio Spurs 115.4 atip 104.9 yiyor. Model beklenen skoru 107.9-112.2 buluyor (ev sahibi kazanma olasiligi %36, toplam 220.1 sayi).",
+      "avgGoals": 219.6,
+      "analysis": "Charlotte Hornets mac basina 105.7 sayi atip 108.1 sayi yiyor; San Antonio Spurs 115.6 atip 104.9 yiyor. Model beklenen skoru 107.8-111.9 buluyor (ev sahibi kazanma olasiligi %37, toplam 219.6 sayi).",
       "result": {
         "finalScore": "",
         "isCorrect": null
@@ -244,7 +244,7 @@
       "espn_id": "401910226",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "San Antonio Spurs -4.4",
+      "spread": "San Antonio Spurs -4.1",
       "totalPoints": "Over 218.5",
       "firstHalf": "Away Win"
     },
@@ -266,12 +266,12 @@
       "prediction": {
         "mainPick": "Home Win",
         "odds": "1.24",
-        "confidence": 76
+        "confidence": 77
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 229.4,
-      "analysis": "Atlanta Hawks mac basina 113.4 sayi atip 112.1 sayi yiyor; Milwaukee Bucks 108.7 atip 119.7 yiyor. Model beklenen skoru 119.0-110.4 buluyor (ev sahibi kazanma olasiligi %76, toplam 229.4 sayi).",
+      "avgGoals": 229.3,
+      "analysis": "Atlanta Hawks mac basina 113.4 sayi atip 112.1 sayi yiyor; Milwaukee Bucks 108.5 atip 119.6 yiyor. Model beklenen skoru 119.0-110.3 buluyor (ev sahibi kazanma olasiligi %77, toplam 229.3 sayi).",
       "result": {
         "finalScore": "",
         "isCorrect": null
