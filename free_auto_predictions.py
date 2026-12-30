@@ -227,11 +227,17 @@ def fetch_basketball_standings(league: str = "nba"):
 
 def parse_competitor(comp: dict) -> dict:
     team = comp.get("team") or {}
+    logo = team.get("logo") or ""
+    if not logo:
+        logos = team.get("logos") or []
+        if logos and isinstance(logos[0], dict):
+            logo = logos[0].get("href") or ""
     return {
         "id": str(team.get("id") or ""),
         "name": team.get("displayName") or team.get("name") or "Unknown",
         "score": to_int(comp.get("score")),
         "form": (comp.get("form") or "").strip(),
+        "logo": logo,
     }
 
 
@@ -855,6 +861,8 @@ def build_match(parsed: dict, sport_code: str, league_code: str, league_name: st
         "league": league_name,
         "homeTeam": home["name"],
         "awayTeam": away["name"],
+        "homeLogo": home.get("logo") or "",
+        "awayLogo": away.get("logo") or "",
         "sport": sport,
         "date": parsed["date_key"],
         "time": parsed["time"],
