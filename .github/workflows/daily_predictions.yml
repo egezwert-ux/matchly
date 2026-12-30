@@ -17,7 +17,7 @@ permissions:
 
 concurrency:
   group: daily-predictions
-  cancel-in-progress: false
+  cancel-in-progress: true   # uzun/askida kalan calisma yeni tetiklemeyi bloklamasin
 
 jobs:
   update:
@@ -42,7 +42,7 @@ jobs:
           AI_API_KEY: ${{ secrets.AI_API_KEY }}
           AI_BASE_URL: ${{ secrets.AI_BASE_URL }}
           AI_MODEL: ${{ secrets.AI_MODEL }}
-          AI_DELAY: '3.5'
+          AI_DELAY: '6.5'
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python free_auto_predictions.py
 

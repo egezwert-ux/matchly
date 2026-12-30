@@ -53,7 +53,8 @@ MAX_BASKETBALL = 20
 PER_DAY_FOOTBALL = 8
 PER_DAY_BASKETBALL = 3
 AI_MAX_CALLS = 45       # calisma basina yeni AI cagrisi ust limiti (ucretsiz kota korumasi)
-AI_DELAY = 3.5          # Gemini ucretsiz katman RPM siniri icin istekler arasi bekleme
+AI_DELAY = 6.5          # Gemini ucretsiz katman ~10 RPM siniri icin istekler arasi bekleme
+AI_MAX_SECONDS = 420    # AI icin toplam sure butcesi; asilirsa kalan maclar modele duser (workflow tikanmasin)
 DEFAULT_LEAGUE_AVG = 1.35
 HOME_ADV = 1.10
 AWAY_ADV = 0.93
@@ -449,6 +450,8 @@ class AiClient:
         self.ok = 0
         self.failed = 0
         self.last_error = None
+        self.max_seconds = float(os.getenv("AI_MAX_SECONDS") or AI_MAX_SECONDS)
+        self.first_call_ts = None
 
     def status(self) -> dict:
         """Tanilama: workflow loguna erismeden (public docs JSON uzerinden) gorulebilsin."""
@@ -514,14 +517,14 @@ class AiClient:
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": 0.4, "responseMimeType": "application/json"},
         }
-        for model in candidates[:4]:
+        for model in candidates[:2]:
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-            for _attempt in range(3):
+            for _attempt in range(2):
                 try:
-                    r = requests.post(url, json=body, headers={"x-goog-api-key": self.gemini_key}, timeout=45)
+                    r = requests.post(url, json=body, headers={"x-goog-api-key": self.gemini_key}, timeout=25)
                 except Exception as e:  # noqa: BLE001
                     self.last_error = f"gemini {model}: {str(e)[:200]}"
-                    time.sleep(5)
+                    time.sleep(3)
                     continue
                 if r.status_code == 404:
                     self.last_error = f"gemini {model}: 404 (model yok)"
@@ -530,16 +533,16 @@ class AiClient:
                     self.last_error = f"gemini {model}: {r.status_code} {r.text[:160]}"
                     return None  # anahtar/istek hatasi; model degistirmek cozmez
                 if r.status_code == 429:
-                    wait = 0
                     try:
                         wait = int(float(r.headers.get("Retry-After") or 0))
                     except Exception:  # noqa: BLE001
                         wait = 0
-                    time.sleep(max(wait, 20))
+                    self.last_error = "gemini 429 kota limiti"
+                    time.sleep(max(wait, 15))
                     continue
                 if r.status_code >= 500:
                     self.last_error = f"gemini {model}: {r.status_code} (gecici)"
-                    time.sleep(8)
+                    time.sleep(3)
                     continue
                 try:
                     r.raise_for_status()
@@ -596,6 +599,13 @@ class AiClient:
     def analyse(self, prompt: str):
         """LLM'den {'analysis': ...} JSON'u ister; basarisizsa None."""
         if not self.enabled or self.consecutive_failures >= 3 or self.calls >= self.max_calls:
+            return None
+        now = time.time()
+        if self.first_call_ts is None:
+            self.first_call_ts = now
+        elif now - self.first_call_ts > self.max_seconds:
+            self.last_error = self.last_error or "AI sure butcesi doldu"
+            self.consecutive_failures = 3  # kalan maclar modele dussun
             return None
         if self.calls > 0:
             time.sleep(self.delay)
