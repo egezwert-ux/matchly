@@ -1,21 +1,24 @@
 {
   "version": "v2.4.0",
-  "updated_at": "2026-12-30T14:22:38.241697+00:00",
+  "updated_at": "2026-12-30T14:31:01.785704+00:00",
   "summary": "Daily AI Football Predictions · 48 matches",
   "ai": {
     "provider": "Gemini (gemini-2.5-flash)",
-    "calls": 7,
-    "ok": 3,
+    "calls": 6,
+    "ok": 2,
     "failed": 4,
-    "last_error": "gemini gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=25)",
+    "last_error": "gemini gemini-3.7-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
     "errors": [
-      "gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
-      "gemini gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+      "gemini gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=25)",
+      "gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=25)",
       "gemini gemini-3.7-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
       "gemini gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=25)",
-      "gemini gemini-flash-latest: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
-      "gemini gemini-3.7-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai"
+      "gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+      "gemini gemini-3.8-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai"
     ],
+    "model_ok": {
+      "gemini-3.6-flash": 2
+    },
     "models": [
       "gemini-flash-latest",
       "gemini-3.8-flash",
@@ -51,8 +54,8 @@
       "homeForm": "LDLLW",
       "awayForm": "DLWDD",
       "avgGoals": 3.31,
-      "analysis": "Form: Coventry City LDLLW , Brentford DLWDD. Coventry City average 1.06 goals scored and 2.18 conceded per game; Brentford average 1.71 scored and 1.00 conceded. The Poisson model projects 0.84-2.48 expected goals and gives Away Win a %73 probability (most likely score 0 - 2, BTTS %52, Over 2.5 %64).",
-      "analysis_source": "model",
+      "analysis": "Coventry City host Brentford in the Premier League, struggling defensively with an average of 2.18 goals conceded per match compared to Brentford's 1.71 goals scored. The Poisson model heavily favors an away win at 73% confidence, predicting an expected goals tally of 2.48 for Brentford against Coventry's 0.84. With a 0-2 result highlighted as the most likely scoreline, the data strongly points toward a comfortable away performance.",
+      "analysis_source": "ai",
       "result": {
         "finalScore": "",
         "isCorrect": null
@@ -406,8 +409,8 @@
       "homeForm": "WWWDD",
       "awayForm": "DWWDL",
       "avgGoals": 2.72,
-      "analysis": "Form: Aston Villa WWWDD , Liverpool DWWDL. Aston Villa average 1.82 goals scored and 1.35 conceded per game; Liverpool average 1.41 scored and 1.00 conceded. The Poisson model projects 1.44-1.28 expected goals and gives Home Win a %41 probability (most likely score 1 - 1, BTTS %55, Over 2.5 %51).",
-      "analysis_source": "model",
+      "analysis": "Aston Villa enter this Premier League fixture in strong form (WWWDD) averaging 1.82 goals per match, whereas Liverpool carry a DWWDL record into the game boasting a defense that concedes just 1.00 goal per match. The Poisson model favors an Aston Villa home win at 41% confidence with an expected goals margin of 1.44 to 1.28, although a 1-1 draw is the single most likely scoreline. A close encounter is expected, with a 55% chance of both teams scoring and a 51% probability of over 2.5 goals.",
+      "analysis_source": "ai",
       "result": {
         "finalScore": "",
         "isCorrect": null
