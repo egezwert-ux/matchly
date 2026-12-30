@@ -442,6 +442,7 @@ class AiClient:
         self.consecutive_failures = 0
         self.enabled = bool(self.gemini_key or self.openai_key or self.use_github)
         self._gemini_model_index = 0
+        self._discovered = None
         self.delay = float(os.getenv("AI_DELAY") or AI_DELAY)
         self.max_calls = int(os.getenv("AI_MAX_CALLS") or AI_MAX_CALLS)
         self.calls = 0
@@ -463,45 +464,91 @@ class AiClient:
             return f"GitHub Models ({self.github_model})"
         return "yok (istatistik tabanli sablon analiz)"
 
+    def _discover_gemini_models(self) -> list:
+        """Key ile erisilebilen guncel Gemini modellerini API'den bulur (model adlari zamanla degisiyor)."""
+        if self._discovered is not None:
+            return self._discovered
+        found: list = []
+        try:
+            r = requests.get("https://generativelanguage.googleapis.com/v1beta/models",
+                             headers={"x-goog-api-key": self.gemini_key}, params={"pageSize": 1000}, timeout=30)
+            if r.status_code == 200:
+                for m in r.json().get("models", []):
+                    name = (m.get("name") or "").replace("models/", "")
+                    methods = m.get("supportedGenerationMethods") or []
+                    if "generateContent" not in methods or "gemini" not in name:
+                        continue
+                    if any(bad in name for bad in ("embedding", "image", "tts", "audio", "live", "vision", "learnlm")):
+                        continue
+                    found.append(name)
+            else:
+                self.last_error = f"model listesi: {r.status_code}"
+        except Exception as e:  # noqa: BLE001
+            log(f"[warn] Gemini model listesi alinamadi: {e}")
+
+        def score(name: str) -> float:
+            s = 0.0
+            if "flash" in name:
+                s += 100
+            if "latest" in name:
+                s += 40
+            if "preview" in name:
+                s -= 25
+            if "lite" in name:
+                s -= 5
+            num = re.search(r"gemini-(\d+)(?:\.(\d+))?", name)
+            if num:
+                s += float(num.group(1) + "." + (num.group(2) or "0")) * 10
+            return -s
+
+        found.sort(key=score)
+        ordered = found + [m for m in self.gemini_models if m not in found]
+        self._discovered = ordered
+        return ordered
+
     def _gemini(self, prompt: str):
         if not self.gemini_key:
             return None
-        while self._gemini_model_index < len(self.gemini_models):
-            model = self.gemini_models[self._gemini_model_index]
+        candidates = self._discover_gemini_models()
+        body = {
+            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+            "generationConfig": {"temperature": 0.4, "responseMimeType": "application/json"},
+        }
+        for model in candidates[:4]:
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-            body = {
-                "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-                "generationConfig": {"temperature": 0.4, "responseMimeType": "application/json"},
-            }
-            try:
-                r = requests.post(url, json=body, headers={"x-goog-api-key": self.gemini_key}, timeout=45)
+            for _attempt in range(3):
+                try:
+                    r = requests.post(url, json=body, headers={"x-goog-api-key": self.gemini_key}, timeout=45)
+                except Exception as e:  # noqa: BLE001
+                    self.last_error = f"gemini {model}: {str(e)[:200]}"
+                    time.sleep(5)
+                    continue
                 if r.status_code == 404:
                     self.last_error = f"gemini {model}: 404 (model yok)"
-                    self._gemini_model_index += 1
-                    continue
-                # 429 = dakikalik/gunluk kota; hata sayilmaz, bekle ve tekrar dene
-                for _ in range(3):
-                    if r.status_code != 429:
-                        break
+                    break  # sonraki modele gec
+                if r.status_code in (400, 401, 403):
+                    self.last_error = f"gemini {model}: {r.status_code} {r.text[:160]}"
+                    return None  # anahtar/istek hatasi; model degistirmek cozmez
+                if r.status_code == 429:
                     wait = 0
                     try:
                         wait = int(float(r.headers.get("Retry-After") or 0))
                     except Exception:  # noqa: BLE001
                         wait = 0
                     time.sleep(max(wait, 20))
-                    r = requests.post(url, json=body, headers={"x-goog-api-key": self.gemini_key}, timeout=45)
-                if r.status_code == 429:
-                    self.last_error = "gemini 429 kota limiti"
-                    log(f"[warn] Gemini kota limiti (429), bu mac sablonla yazilacak")
-                    return None
-                r.raise_for_status()
-                data = r.json()
-                parts = data["candidates"][0]["content"]["parts"]
-                return "".join(p.get("text", "") for p in parts)
-            except Exception as e:  # noqa: BLE001
-                self.last_error = f"gemini {model}: {str(e)[:200]}"
-                log(f"[warn] Gemini hatasi ({model}): {e}")
-                return None
+                    continue
+                if r.status_code >= 500:
+                    self.last_error = f"gemini {model}: {r.status_code} (gecici)"
+                    time.sleep(8)
+                    continue
+                try:
+                    r.raise_for_status()
+                    parts = r.json()["candidates"][0]["content"]["parts"]
+                    return "".join(p.get("text", "") for p in parts)
+                except Exception as e:  # noqa: BLE001
+                    self.last_error = f"gemini {model}: {str(e)[:200]}"
+                    break
+            # bu model olmadi, sonraki modeli dene
         return None
 
     def _openai_compatible(self, base: str, key: str, model: str, prompt: str):
