@@ -1,7 +1,14 @@
 {
   "version": "v2.4.0",
-  "updated_at": "2026-12-30T13:39:23.701194+00:00",
+  "updated_at": "2026-12-30T13:41:36.594961+00:00",
   "summary": "Daily AI Football Predictions · 48 matches",
+  "ai": {
+    "provider": "yok (istatistik tabanli sablon analiz)",
+    "calls": 0,
+    "ok": 0,
+    "failed": 0,
+    "last_error": null
+  },
   "matches": [
     {
       "id": "espn_401878730",

@@ -445,6 +445,14 @@ class AiClient:
         self.delay = float(os.getenv("AI_DELAY") or AI_DELAY)
         self.max_calls = int(os.getenv("AI_MAX_CALLS") or AI_MAX_CALLS)
         self.calls = 0
+        self.ok = 0
+        self.failed = 0
+        self.last_error = None
+
+    def status(self) -> dict:
+        """Tanilama: workflow loguna erismeden (public docs JSON uzerinden) gorulebilsin."""
+        return {"provider": self.describe(), "calls": self.calls, "ok": self.ok,
+                "failed": self.failed, "last_error": self.last_error}
 
     def describe(self) -> str:
         if self.gemini_key:
@@ -468,6 +476,7 @@ class AiClient:
             try:
                 r = requests.post(url, json=body, headers={"x-goog-api-key": self.gemini_key}, timeout=45)
                 if r.status_code == 404:
+                    self.last_error = f"gemini {model}: 404 (model yok)"
                     self._gemini_model_index += 1
                     continue
                 # 429 = dakikalik/gunluk kota; hata sayilmaz, bekle ve tekrar dene
@@ -482,6 +491,7 @@ class AiClient:
                     time.sleep(max(wait, 20))
                     r = requests.post(url, json=body, headers={"x-goog-api-key": self.gemini_key}, timeout=45)
                 if r.status_code == 429:
+                    self.last_error = "gemini 429 kota limiti"
                     log(f"[warn] Gemini kota limiti (429), bu mac sablonla yazilacak")
                     return None
                 r.raise_for_status()
@@ -489,6 +499,7 @@ class AiClient:
                 parts = data["candidates"][0]["content"]["parts"]
                 return "".join(p.get("text", "") for p in parts)
             except Exception as e:  # noqa: BLE001
+                self.last_error = f"gemini {model}: {str(e)[:200]}"
                 log(f"[warn] Gemini hatasi ({model}): {e}")
                 return None
         return None
@@ -515,6 +526,7 @@ class AiClient:
             data = r.json()
             return data["choices"][0]["message"]["content"]
         except Exception as e:  # noqa: BLE001
+            self.last_error = f"{base}: {str(e)[:200]}"
             log(f"[warn] AI endpoint hatasi ({base}): {e}")
             return None
 
@@ -551,8 +563,12 @@ class AiClient:
             analysis = re.sub(r"```(?:json)?|```", "", text).strip()
         if analysis and len(analysis) > 20:
             self.consecutive_failures = 0
+            self.ok += 1
             return analysis.strip()
         self.consecutive_failures += 1
+        self.failed += 1
+        if not self.last_error:
+            self.last_error = "bos veya gecersiz yanit"
         return None
 
 
@@ -994,6 +1010,7 @@ def run() -> int:
             "version": VERSION,
             "updated_at": now_iso,
             "summary": f"Daily AI Football Predictions · {len(fb_matches)} matches",
+            "ai": ai.status(),
             "matches": fb_matches,
         }
         write_json_atomic(FOOTBALL_PATH, fb_payload)
@@ -1010,6 +1027,7 @@ def run() -> int:
             "version": VERSION,
             "updated_at": now_iso,
             "summary": f"Daily AI Basketball Predictions · {len(bb_matches)} matches",
+            "ai": ai.status(),
             "matches": bb_matches,
         }
         write_json_atomic(BASKETBALL_PATH, bb_payload)
