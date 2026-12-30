@@ -32,7 +32,8 @@ class MatchViewModel(application: Application) : AndroidViewModel(application) {
     private val auth = FirebaseAuth.getInstance()
     private val firestore = FirebaseFirestore.getInstance()
     private val dataStore = DataStoreManager(application)
-    private val deviceZone = ZoneId.systemDefault()
+    // Uygulama her zaman TR saatine gore calisir (cihaz ülkesi/saati fark etmez)
+    private val deviceZone: ZoneId = ZoneId.of("Europe/Istanbul")
     
     val billingManager = BillingManager(application)
 
@@ -158,11 +159,12 @@ class MatchViewModel(application: Application) : AndroidViewModel(application) {
         list.filter { it.access_type != AccessType.FREE && !it.is_match_of_the_day }
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
 
-    val historyMatches: StateFlow<List<Match>> = _allMatches.map { all ->
-        all.asSequence()
-            .filter { it.status == MatchStatus.WON || it.status == MatchStatus.LOST }
+    private val _remoteHistory = MutableStateFlow<List<Match>>(emptyList())
+
+    val historyMatches: StateFlow<List<Match>> = combine(_allMatches, _remoteHistory) { all, remoteHistory ->
+        (all.filter { it.status == MatchStatus.WON || it.status == MatchStatus.LOST } + remoteHistory)
+            .distinctBy { it.id }
             .sortedByDescending { it.kickoff_timestamp }
-            .toList()
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
 
     private val _combos = MutableStateFlow<List<Combo>>(emptyList())
@@ -606,6 +608,7 @@ class MatchViewModel(application: Application) : AndroidViewModel(application) {
             try {
                 val result = PredictionRepository.fetchRemoteData(currentLanguage.value.code)
                 _allMatches.value = result.matches
+                _remoteHistory.value = result.history
                 _stats.value = result.stats
             } catch (e: Exception) {
                 Log.e("Matchly", "Refresh Error", e)

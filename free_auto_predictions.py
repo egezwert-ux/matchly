@@ -38,7 +38,7 @@ FOOTBALL_PATH = DOCS_DIR / "predictions.json"
 BASKETBALL_PATH = DOCS_DIR / "basketpred"
 HISTORY_PATH = DOCS_DIR / "history.json"
 
-VERSION = "v2.3.0"
+VERSION = "v2.4.0"
 TR_TZ = timezone(timedelta(hours=3))  # Turkiye sabit UTC+3
 
 ESPN = "https://site.api.espn.com/apis/site/v2/sports"
@@ -47,15 +47,20 @@ ESPN_STANDINGS = "https://site.api.espn.com/apis/v2/sports"
 HEADERS = {"User-Agent": "Mozilla/5.0", "Accept": "application/json"}
 TIMEOUT = 20
 
-DAYS_AHEAD = 3          # bugun .. +3 gun (TR takvimi)
-MAX_FOOTBALL = 16       # AI cagrisini sinirli tutmak icin ust limit
-MAX_BASKETBALL = 8
+DAYS_AHEAD = 7          # bugun .. +7 gun (TR takvimi)
+MAX_FOOTBALL = 48       # gunluk AI cagrisini sinirli tutmak icin ust limit
+MAX_BASKETBALL = 20
+PER_DAY_FOOTBALL = 8
+PER_DAY_BASKETBALL = 3
+AI_MAX_CALLS = 45       # calisma basina yeni AI cagrisi ust limiti (ucretsiz kota korumasi)
+AI_DELAY = 3.5          # Gemini ucretsiz katman RPM siniri icin istekler arasi bekleme
 DEFAULT_LEAGUE_AVG = 1.35
 HOME_ADV = 1.10
 AWAY_ADV = 0.93
 NBA_HOME_COURT = 2.5
 NBA_MARGIN_SD = 12.0
 
+# Ust siralar once gelir; liglerin cogu sezon arasinda olsa da gunler bos kalmasin
 FOOTBALL_LEAGUES = {
     "eng.1": "Premier League",
     "esp.1": "La Liga",
@@ -65,8 +70,17 @@ FOOTBALL_LEAGUES = {
     "tur.1": "Süper Lig",
     "ned.1": "Eredivisie",
     "por.1": "Primeira Liga",
+    "eng.2": "Championship",
+    "sco.1": "Scottish Premiership",
+    "esp.2": "La Liga 2",
+    "ksa.1": "Saudi Pro League",
+    "eng.3": "League One",
+    "eng.4": "League Two",
+    "eng.5": "National League",
+    "fra.2": "Ligue 2",
+    "sco.2": "Scottish Championship",
 }
-BASKETBALL_LEAGUES = {"nba": "NBA"}
+BASKETBALL_LEAGUES = {"nba": "NBA", "nbl": "NBL"}
 
 FOOTBALL_PICKS = ("Home Win", "Draw", "Away Win", "Over 2.5", "Under 2.5")
 BASKETBALL_PICKS = ("Home Win", "Away Win")
@@ -428,6 +442,9 @@ class AiClient:
         self.consecutive_failures = 0
         self.enabled = bool(self.gemini_key or self.openai_key or self.use_github)
         self._gemini_model_index = 0
+        self.delay = float(os.getenv("AI_DELAY") or AI_DELAY)
+        self.max_calls = int(os.getenv("AI_MAX_CALLS") or AI_MAX_CALLS)
+        self.calls = 0
 
     def describe(self) -> str:
         if self.gemini_key:
@@ -453,9 +470,20 @@ class AiClient:
                 if r.status_code == 404:
                     self._gemini_model_index += 1
                     continue
-                if r.status_code == 429:
-                    time.sleep(8)
+                # 429 = dakikalik/gunluk kota; hata sayilmaz, bekle ve tekrar dene
+                for _ in range(3):
+                    if r.status_code != 429:
+                        break
+                    wait = 0
+                    try:
+                        wait = int(float(r.headers.get("Retry-After") or 0))
+                    except Exception:  # noqa: BLE001
+                        wait = 0
+                    time.sleep(max(wait, 20))
                     r = requests.post(url, json=body, headers={"x-goog-api-key": self.gemini_key}, timeout=45)
+                if r.status_code == 429:
+                    log(f"[warn] Gemini kota limiti (429), bu mac sablonla yazilacak")
+                    return None
                 r.raise_for_status()
                 data = r.json()
                 parts = data["candidates"][0]["content"]["parts"]
@@ -508,9 +536,11 @@ class AiClient:
 
     def analyse(self, prompt: str):
         """LLM'den {'analysis': ...} JSON'u ister; basarisizsa None."""
-        if not self.enabled or self.consecutive_failures >= 3:
+        if not self.enabled or self.consecutive_failures >= 3 or self.calls >= self.max_calls:
             return None
-        time.sleep(1.2)
+        if self.calls > 0:
+            time.sleep(self.delay)
+        self.calls += 1
         text = self._ask_llm(prompt)
         parsed = _extract_json(text) if text else None
         analysis = None
@@ -527,42 +557,42 @@ class AiClient:
 
 
 def build_football_prompt(league, home, away, kickoff_tr, form_h, form_a, model, stats_available: bool) -> str:
-    return f"""Asagidaki GERCEK futbol maci verilerine dayanarak kisa bir Turkce mac analizi yaz.
+    return f"""Write a short pre-match football analysis in ENGLISH based ONLY on these REAL match data.
 
-Mac: {home} - {away} ({league}), baslama: {kickoff_tr} (TR saati)
-Form (son maclar): {home}: {form_h or 'bilinmiyor'} | {away}: {form_a or 'bilinmiyor'}
-Sezon istatistikleri (mac basi):
-  {home}: {model['home_gf']:.2f} gol atiyor, {model['home_ga']:.2f} gol yiyor
-  {away}: {model['away_gf']:.2f} gol atiyor, {model['away_ga']:.2f} gol yiyor
-Poisson modeli:
-  Beklenen gol: {home} {model['lam_home']:.2f} - {model['lam_away']:.2f} {away}
-  Olasiliklar: Ev sahibi %{model['p_home']*100:.0f}, Beraberlik %{model['p_draw']*100:.0f}, Deplasman %{model['p_away']*100:.0f}
-  Iki takim da gol atar (KG): %{model['p_btts']*100:.0f} | 2.5 ust: %{model['p_over25']*100:.0f}
-  En olasi skor: {model['predicted_score']}
-  Model secimi: {model['main_pick']} (guven %{model['main_prob']*100:.0f})
+Match: {home} - {away} ({league}), kickoff: {kickoff_tr} (Turkey time, UTC+3)
+Recent form (most recent first): {home}: {form_h or 'unknown'} | {away}: {form_a or 'unknown'}
+Season stats (per match):
+  {home}: {model['home_gf']:.2f} goals scored, {model['home_ga']:.2f} goals conceded
+  {away}: {model['away_gf']:.2f} goals scored, {model['away_ga']:.2f} goals conceded
+Poisson model:
+  Expected goals: {home} {model['lam_home']:.2f} - {model['lam_away']:.2f} {away}
+  Probabilities: Home %{model['p_home']*100:.0f}, Draw %{model['p_draw']*100:.0f}, Away %{model['p_away']*100:.0f}
+  Both teams to score: %{model['p_btts']*100:.0f} | Over 2.5: %{model['p_over25']*100:.0f}
+  Most likely score: {model['predicted_score']}
+  Model pick: {model['main_pick']} (confidence %{model['main_prob']*100:.0f})
 
-Kurallar:
-- 2-3 cumle, Turkce, dogal ve analist dili; sadece yukaridaki sayilari kullan.
-- Oyuncu sakatligi, hava durumu, hakem gibi verilmeyen bilgileri UYDURMA.
-- "bahis oynayin" gibi tavsiye verme; olasi senaryoyu anlat.
-- Yanit SADECE su JSON olsun: {{"analysis": "..."}}"""
+Rules:
+- 2-3 sentences in natural English analyst tone; use ONLY the numbers above.
+- Do NOT invent injuries, weather, referees or any info not given.
+- Do not tell people to bet; describe the likely scenario.
+- Reply with ONLY this JSON: {{"analysis": "..."}}"""
 
 
 def build_basketball_prompt(league, home, away, kickoff_tr, form_h, form_a, model) -> str:
-    return f"""Asagidaki GERCEK basketbol maci verilerine dayanarak kisa bir Turkce mac analizi yaz.
+    return f"""Write a short pre-match basketball analysis in ENGLISH based ONLY on these REAL match data.
 
-Mac: {home} - {away} ({league}), baslama: {kickoff_tr} (TR saati)
-Sezon istatistikleri (mac basi ortalama sayi):
-  {home}: {model['home_pf']:.1f} atiyor, {model['home_pa']:.1f} yiyor
-  {away}: {model['away_pf']:.1f} atiyor, {model['away_pa']:.1f} yiyor
-Model: beklenen skor {home} {model['exp_home']:.1f} - {model['exp_away']:.1f} {away}
-  Ev sahibi kazanma olasiligi: %{model['p_home']*100:.0f}
-  Beklenen toplam sayi: {model['total']:.1f}
-  Model secimi: {model['main_pick']} (guven %{model['main_prob']*100:.0f})
+Match: {home} - {away} ({league}), kickoff: {kickoff_tr} (Turkey time, UTC+3)
+Season stats (points per game):
+  {home}: {model['home_pf']:.1f} scored, {model['home_pa']:.1f} allowed
+  {away}: {model['away_pf']:.1f} scored, {model['away_pa']:.1f} allowed
+Model: expected score {home} {model['exp_home']:.1f} - {model['exp_away']:.1f} {away}
+  Home win probability: %{model['p_home']*100:.0f}
+  Expected total points: {model['total']:.1f}
+  Model pick: {model['main_pick']} (confidence %{model['main_prob']*100:.0f})
 
-Kurallar:
-- 2-3 cumle, Turkce; sadece yukaridaki sayilari kullan, sakatlik/transfer gibi bilgileri UYDURMA.
-- Yanit SADECE su JSON olsun: {{"analysis": "..."}}"""
+Rules:
+- 2-3 sentences in English; use ONLY the numbers above, do NOT invent injuries or transfers.
+- Reply with ONLY this JSON: {{"analysis": "..."}}"""
 
 
 def fallback_football_analysis(home, away, form_h, form_a, model) -> str:
@@ -570,23 +600,23 @@ def fallback_football_analysis(home, away, form_h, form_a, model) -> str:
     if form_h or form_a:
         parts.append(f"Form: {home} {form_h or '-'} , {away} {form_a or '-'}.")
     parts.append(
-        f"{home} mac basina {model['home_gf']:.2f} gol atip {model['home_ga']:.2f} gol yiyor; "
-        f"{away} ise {model['away_gf']:.2f} gol atip {model['away_ga']:.2f} gol yiyor."
+        f"{home} average {model['home_gf']:.2f} goals scored and {model['home_ga']:.2f} conceded per game; "
+        f"{away} average {model['away_gf']:.2f} scored and {model['away_ga']:.2f} conceded."
     )
     parts.append(
-        f"Poisson modeli {model['lam_home']:.2f}-{model['lam_away']:.2f} beklenen gol hesapliyor ve "
-        f"{model['main_pick']} secenegini %{model['main_prob']*100:.0f} olasilikla one cikariyor "
-        f"(en olasi skor {model['predicted_score']}, KG %{model['p_btts']*100:.0f}, 2.5 ust %{model['p_over25']*100:.0f})."
+        f"The Poisson model projects {model['lam_home']:.2f}-{model['lam_away']:.2f} expected goals and gives "
+        f"{model['main_pick']} a %{model['main_prob']*100:.0f} probability "
+        f"(most likely score {model['predicted_score']}, BTTS %{model['p_btts']*100:.0f}, Over 2.5 %{model['p_over25']*100:.0f})."
     )
     return " ".join(parts)
 
 
 def fallback_basketball_analysis(home, away, model) -> str:
     return (
-        f"{home} mac basina {model['home_pf']:.1f} sayi atip {model['home_pa']:.1f} sayi yiyor; "
-        f"{away} {model['away_pf']:.1f} atip {model['away_pa']:.1f} yiyor. "
-        f"Model beklenen skoru {model['exp_home']:.1f}-{model['exp_away']:.1f} buluyor "
-        f"(ev sahibi kazanma olasiligi %{model['p_home']*100:.0f}, toplam {model['total']:.1f} sayi)."
+        f"{home} average {model['home_pf']:.1f} points scored and {model['home_pa']:.1f} allowed per game; "
+        f"{away} average {model['away_pf']:.1f} scored and {model['away_pa']:.1f} allowed. "
+        f"The model projects a {model['exp_home']:.1f}-{model['exp_away']:.1f} scoreline "
+        f"(home win probability %{model['p_home']*100:.0f}, total {model['total']:.1f} points)."
     )
 
 
@@ -656,7 +686,8 @@ def match_status_from_event(parsed: dict):
 
 
 def build_match(parsed: dict, sport_code: str, league_code: str, league_name: str,
-                sport: str, model: dict, analysis: str, is_match_of_the_day: bool) -> dict:
+                sport: str, model: dict, analysis: str, analysis_source: str,
+                is_match_of_the_day: bool) -> dict:
     home, away = parsed["home"], parsed["away"]
     kickoff: datetime = parsed["kickoff_utc"]
     base_status, h_score, a_score, finished = match_status_from_event(parsed)
@@ -704,6 +735,7 @@ def build_match(parsed: dict, sport_code: str, league_code: str, league_name: st
         "awayForm": away["form"],
         "avgGoals": avg_goals,
         "analysis": analysis,
+        "analysis_source": analysis_source,  # "ai" (LLM) veya "model" (istatistik sablonu)
         "result": {"finalScore": "", "isCorrect": None},
         # uygulamanin bilmedigi (ignoreUnknownKeys) yardimci alanlar - settlement icin
         "espn_id": parsed["espn_id"],
@@ -728,51 +760,37 @@ def build_match(parsed: dict, sport_code: str, league_code: str, league_name: st
     return match
 
 
-def collect_football_targets():
-    """(league_code, league_name, date_yyyymmdd) -> [(league, date, event)] toplar."""
+def _collect_targets(sport_path: str, leagues: dict, start_offset: int, tag: str):
+    """Scoreboard'lardan yaklasan (pre) maclari toplar. start_offset=-1 NBA'in TR sabahi maclari icin."""
     today_tr = datetime.now(TR_TZ).date()
-    dates = [(today_tr + timedelta(days=offset)) for offset in range(DAYS_AHEAD + 1)]
+    dates = [(today_tr + timedelta(days=offset)) for offset in range(start_offset, DAYS_AHEAD + 1)]
     events = []
-    for league_code, league_name in FOOTBALL_LEAGUES.items():
+    for league_code, league_name in leagues.items():
         for d in dates:
             ymd = d.strftime("%Y%m%d")
-            raw = fetch_scoreboard("soccer", league_code, ymd)
+            raw = fetch_scoreboard(sport_path, league_code, ymd)
             if not raw:
                 continue
             for ev in raw:
                 parsed = parse_event(ev)
-                if parsed:
+                # sadece henuz oynanmamis maclar listelenir; bitenler settlement adiminda islenir
+                if parsed and parsed["state"] == "pre" and not parsed["canceled"]:
                     events.append((league_code, league_name, parsed))
-            log(f"[fb] {league_code} {ymd}: {len(raw)} mac")
+            log(f"[{tag}] {league_code} {ymd}: {len(raw)} mac")
     return events, today_tr
+
+
+def collect_football_targets():
+    return _collect_targets("soccer", FOOTBALL_LEAGUES, 0, "fb")
 
 
 def collect_basketball_targets():
-    today_tr = datetime.now(TR_TZ).date()
-    dates = [(today_tr + timedelta(days=offset)) for offset in range(DAYS_AHEAD + 1)]
-    events = []
-    for league_code, league_name in BASKETBALL_LEAGUES.items():
-        for d in dates:
-            ymd = d.strftime("%Y%m%d")
-            raw = fetch_scoreboard("basketball", league_code, ymd)
-            if not raw:
-                continue
-            for ev in raw:
-                parsed = parse_event(ev)
-                if parsed:
-                    events.append((league_code, league_name, parsed))
-            log(f"[bb] {league_code} {ymd}: {len(raw)} mac")
-    return events, today_tr
+    return _collect_targets("basketball", BASKETBALL_LEAGUES, -1, "bb")
 
 
-def prioritize_and_cap(events, today_tr, cap: int):
-    """Bugunu oncele, sonra yakin gunleri al; toplam sayiyi sinirla."""
-    def sort_key(item):
-        league_code, league_name, parsed = item
-        d = datetime.strptime(parsed["date_key"], "%Y-%m-%d").date()
-        return (abs((d - today_tr).days), parsed["kickoff_utc"])
-    events = sorted(events, key=sort_key)
-    # ayni espn_id tekrarlanmasin
+def prioritize_and_cap(events, today_tr, cap: int, per_day: int = 10, league_rank: dict | None = None):
+    """Her gune en az bir mac dusurecek sekilde gunlere round-robin dagit; lig sirasi ve saatle sec."""
+    rank = league_rank or {}
     seen = set()
     unique = []
     for item in events:
@@ -781,7 +799,25 @@ def prioritize_and_cap(events, today_tr, cap: int):
             continue
         seen.add(eid)
         unique.append(item)
-    return unique[:cap]
+
+    by_day: dict[str, list] = {}
+    for item in unique:
+        by_day.setdefault(item[2]["date_key"], []).append(item)
+    for day in by_day:
+        by_day[day].sort(key=lambda it: (rank.get(it[0], 99), it[2]["kickoff_utc"]))
+
+    days = sorted(by_day)
+    picked = []
+    for n in range(per_day):
+        for day in days:
+            if len(picked) >= cap:
+                break
+            if n < len(by_day[day]):
+                picked.append(by_day[day][n])
+        if len(picked) >= cap:
+            break
+    picked.sort(key=lambda it: it[2]["kickoff_utc"])
+    return picked
 
 
 # --------------------------------------------------------------------------- #
@@ -823,20 +859,11 @@ def settle_existing(existing_payload: dict, sport_path: str, history_out: list) 
         if parsed["canceled"]:
             apply_result(match, 0, 0, canceled=True)
             settled_count += 1
+            history_out.append(match)
         elif parsed["state"] == "post" and parsed["home"]["score"] is not None and parsed["away"]["score"] is not None:
             apply_result(match, parsed["home"]["score"], parsed["away"]["score"])
             settled_count += 1
-            history_out.append({
-                "id": match.get("id"),
-                "date": match.get("date"),
-                "league": match.get("league"),
-                "homeTeam": match.get("homeTeam"),
-                "awayTeam": match.get("awayTeam"),
-                "sport": match.get("sport"),
-                "mainPick": (match.get("prediction") or {}).get("mainPick"),
-                "finalScore": (match.get("result") or {}).get("finalScore"),
-                "status": match.get("status"),
-            })
+            history_out.append(match)
     return settled_count
 
 
@@ -869,19 +896,31 @@ def run() -> int:
     bb_settled = settle_existing(existing_bb, "basketball", settled_new)
     log(f"[settle] Futbol: {fb_settled}, Basketbol: {bb_settled} mac sonuclandi")
 
+    # Ayni mac icin onceki AI analizini tekrar kullan (kota tasarrufu)
+    prev_ai: dict[str, str] = {}
+    for payload in (existing_fb, existing_bb):
+        for m in payload.get("matches") or []:
+            if m.get("id") and m.get("analysis_source") == "ai" and m.get("analysis"):
+                prev_ai[m["id"]] = m["analysis"]
+
+    football_rank = {code: i for i, code in enumerate(FOOTBALL_LEAGUES)}
+    basketball_rank = {code: i for i, code in enumerate(BASKETBALL_LEAGUES)}
+
     # 2) Futbol fiksturleri
     fb_events, today_tr = collect_football_targets()
-    fb_events = prioritize_and_cap(fb_events, today_tr, MAX_FOOTBALL)
+    fb_events = prioritize_and_cap(fb_events, today_tr, MAX_FOOTBALL, PER_DAY_FOOTBALL, football_rank)
     standings_cache: dict[str, tuple[dict, float]] = {}
     fb_matches: list[dict] = []
-    if fb_events:
-        for league_code, league_name, parsed in fb_events:
-            if league_code not in standings_cache:
-                standings_cache[league_code] = fetch_soccer_standings(league_code)
-            teams, league_avg = standings_cache[league_code]
-            home_stats = teams.get(parsed["home"]["id"])
-            away_stats = teams.get(parsed["away"]["id"])
-            model = football_model(home_stats, away_stats, league_avg)
+    for league_code, league_name, parsed in fb_events:
+        if league_code not in standings_cache:
+            standings_cache[league_code] = fetch_soccer_standings(league_code)
+        teams, league_avg = standings_cache[league_code]
+        home_stats = teams.get(parsed["home"]["id"])
+        away_stats = teams.get(parsed["away"]["id"])
+        model = football_model(home_stats, away_stats, league_avg)
+        match_id = f"espn_{parsed['espn_id']}"
+        analysis, source = prev_ai.get(match_id), "ai"
+        if not analysis:
             prompt = build_football_prompt(
                 league_name, parsed["home"]["name"], parsed["away"]["name"],
                 f"{parsed['date_key']} {parsed['time']}", parsed["home"]["form"], parsed["away"]["form"],
@@ -893,9 +932,11 @@ def run() -> int:
                     parsed["home"]["name"], parsed["away"]["name"],
                     parsed["home"]["form"], parsed["away"]["form"], model,
                 )
-            fb_matches.append(build_match(parsed, "soccer", league_code, league_name, "FOOTBALL", model, analysis, False))
+                source = "model"
+        fb_matches.append(build_match(parsed, "soccer", league_code, league_name, "FOOTBALL", model, analysis, source, False))
 
-        # gunun maci = bugunun en yuksek guvenli maci
+    if fb_matches:
+        # gunun maci = bugunun en yuksek guvenli maci (bugun yoksa en yakin gun)
         today_key = today_tr.strftime("%Y-%m-%d")
         today_matches = [m for m in fb_matches if m["date"] == today_key] or fb_matches
         motd = max(today_matches, key=lambda m: (m["prediction"]["confidence"], m["kickoff_timestamp"]))
@@ -905,18 +946,23 @@ def run() -> int:
 
     # 3) Basketbol fiksturleri
     bb_events, _ = collect_basketball_targets()
-    bb_events = prioritize_and_cap(bb_events, today_tr, MAX_BASKETBALL)
+    bb_events = prioritize_and_cap(bb_events, today_tr, MAX_BASKETBALL, PER_DAY_BASKETBALL, basketball_rank)
     bb_matches: list[dict] = []
-    if bb_events:
-        nba_teams = fetch_basketball_standings("nba")
-        for league_code, league_name, parsed in bb_events:
-            h_stats = nba_teams.get(parsed["home"]["id"])
-            a_stats = nba_teams.get(parsed["away"]["id"])
-            model = basketball_model(h_stats, a_stats)
-            model["home_pf"] = h_stats["pf"] if h_stats else 114.0
-            model["home_pa"] = h_stats["pa"] if h_stats else 114.0
-            model["away_pf"] = a_stats["pf"] if a_stats else 114.0
-            model["away_pa"] = a_stats["pa"] if a_stats else 114.0
+    bb_standings_cache: dict[str, dict] = {}
+    for league_code, league_name, parsed in bb_events:
+        if league_code not in bb_standings_cache:
+            bb_standings_cache[league_code] = fetch_basketball_standings(league_code)
+        teams = bb_standings_cache[league_code]
+        h_stats = teams.get(parsed["home"]["id"])
+        a_stats = teams.get(parsed["away"]["id"])
+        model = basketball_model(h_stats, a_stats)
+        model["home_pf"] = h_stats["pf"] if h_stats else 114.0
+        model["home_pa"] = h_stats["pa"] if h_stats else 114.0
+        model["away_pf"] = a_stats["pf"] if a_stats else 114.0
+        model["away_pa"] = a_stats["pa"] if a_stats else 114.0
+        match_id = f"espn_{parsed['espn_id']}"
+        analysis, source = prev_ai.get(match_id), "ai"
+        if not analysis:
             prompt = build_basketball_prompt(
                 league_name, parsed["home"]["name"], parsed["away"]["name"],
                 f"{parsed['date_key']} {parsed['time']}", parsed["home"]["form"], parsed["away"]["form"], model,
@@ -924,33 +970,19 @@ def run() -> int:
             analysis = ai.analyse(prompt)
             if not analysis:
                 analysis = fallback_basketball_analysis(parsed["home"]["name"], parsed["away"]["name"], model)
-            bb_matches.append(build_match(parsed, "basketball", league_code, league_name, "BASKETBALL", model, analysis, False))
+                source = "model"
+        bb_matches.append(build_match(parsed, "basketball", league_code, league_name, "BASKETBALL", model, analysis, source, False))
 
-    # 4) Biten maclari history'ye ekle
+    # 4) Biten maclari history'ye ekle (tam mac objesi - uygulama gecmis performans ekrani bunu okuyor)
     def add_history(match: dict):
-        if match.get("status") in ("WON", "LOST", "CANCELLED"):
-            hid = match.get("id")
-            if hid and hid not in history_by_id:
-                entry = {
-                    "id": hid,
-                    "date": match.get("date"),
-                    "league": match.get("league"),
-                    "homeTeam": match.get("homeTeam"),
-                    "awayTeam": match.get("awayTeam"),
-                    "sport": match.get("sport"),
-                    "mainPick": (match.get("prediction") or {}).get("mainPick"),
-                    "finalScore": (match.get("result") or {}).get("finalScore"),
-                    "status": match.get("status"),
-                }
-                history_by_id[hid] = entry
-                settled_new.append(entry)
+        if match.get("status") in ("WON", "LOST", "CANCELLED") and match.get("id"):
+            history_by_id[match["id"]] = match
     for m in fb_matches + bb_matches:
         add_history(m)
     for entry in settled_new:
-        if entry.get("id") and entry["id"] not in history_by_id:
-            history_by_id[entry["id"]] = entry
-    # eski history'den de yukle (settled_new icinde zaten olabilir)
-    all_history = list(history_by_id.values())
+        add_history(entry)
+    all_history = [h for h in history_by_id.values()
+                   if h.get("id") and h.get("prediction") and h.get("sport")]  # eski ozet formati at
     all_history.sort(key=lambda h: (h.get("date") or "", h.get("id") or ""), reverse=True)
     all_history = all_history[:500]
     write_json_atomic(HISTORY_PATH, {"updated_at": datetime.now(timezone.utc).isoformat(), "matches": all_history})
@@ -961,7 +993,7 @@ def run() -> int:
         fb_payload = {
             "version": VERSION,
             "updated_at": now_iso,
-            "summary": f"Günün AI Destekli Futbol Analizleri · {len(fb_matches)} maç",
+            "summary": f"Daily AI Football Predictions · {len(fb_matches)} matches",
             "matches": fb_matches,
         }
         write_json_atomic(FOOTBALL_PATH, fb_payload)
@@ -977,7 +1009,7 @@ def run() -> int:
         bb_payload = {
             "version": VERSION,
             "updated_at": now_iso,
-            "summary": f"Günün AI Destekli Basketbol Analizleri · {len(bb_matches)} maç",
+            "summary": f"Daily AI Basketball Predictions · {len(bb_matches)} matches",
             "matches": bb_matches,
         }
         write_json_atomic(BASKETBALL_PATH, bb_payload)

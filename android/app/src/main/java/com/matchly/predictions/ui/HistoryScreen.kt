@@ -20,6 +20,7 @@ import androidx.compose.ui.unit.sp
 import com.matchly.predictions.data.model.Match
 import com.matchly.predictions.data.model.MatchStatus
 import com.matchly.predictions.data.model.SportType
+import kotlin.math.roundToInt
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -77,12 +78,55 @@ fun HistoryScreen(
                     contentPadding = PaddingValues(16.dp),
                     verticalArrangement = Arrangement.spacedBy(12.dp)
                 ) {
+                    item { PerformanceSummaryCard(filteredHistory) }
                     items(filteredHistory) { match ->
                         HistoryCard(match = match, onClick = { onMatchClick(match) })
                     }
                 }
             }
         }
+    }
+}
+
+@Composable
+fun PerformanceSummaryCard(history: List<Match>) {
+    val settled = history.filter { it.status == MatchStatus.WON || it.status == MatchStatus.LOST }
+    val wins = settled.count { it.status == MatchStatus.WON }
+    val losses = settled.size - wins
+    val winRate = if (settled.isEmpty()) 0 else (wins * 100.0 / settled.size).roundToInt()
+    val odds = settled.mapNotNull { it.prediction.odds.toDoubleOrNull() }
+    val avgOdds = if (odds.isEmpty()) "-" else String.format(java.util.Locale.US, "%.2f", odds.average())
+    val recentForm = settled.sortedByDescending { it.kickoff_timestamp }.take(6)
+        .joinToString("") { if (it.status == MatchStatus.WON) "W" else "L" }
+
+    Card(
+        modifier = Modifier.fillMaxWidth(),
+        shape = RoundedCornerShape(20.dp),
+        colors = CardDefaults.cardColors(containerColor = Color(0xFF101A2E))
+    ) {
+        Column(modifier = Modifier.padding(16.dp)) {
+            Text("PAST PERFORMANCE", color = Color(0xFF00E676), fontSize = 10.sp, fontWeight = FontWeight.Black)
+            Spacer(modifier = Modifier.height(10.dp))
+            Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                SummaryStat("$winRate%", "WIN RATE")
+                SummaryStat("$wins - $losses", "W - L")
+                SummaryStat(avgOdds, "AVG ODDS")
+                SummaryStat("${settled.size}", "SETTLED")
+            }
+            if (recentForm.isNotEmpty()) {
+                Spacer(modifier = Modifier.height(10.dp))
+                Text("LAST RESULTS (new → old)", color = Color.White.copy(alpha = 0.4f), fontSize = 9.sp, fontWeight = FontWeight.Bold)
+                FormBadges(form = recentForm)
+            }
+        }
+    }
+}
+
+@Composable
+private fun SummaryStat(value: String, label: String) {
+    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+        Text(value, color = Color.White, fontSize = 18.sp, fontWeight = FontWeight.Black)
+        Text(label, color = Color.White.copy(alpha = 0.45f), fontSize = 8.sp, fontWeight = FontWeight.Bold)
     }
 }
 
@@ -109,7 +153,8 @@ fun HistoryCard(match: Match, onClick: () -> Unit) {
                 Text(match.league.uppercase(), color = sportColor, fontSize = 9.sp, fontWeight = FontWeight.Black)
                 Spacer(modifier = Modifier.height(4.dp))
                 Text("${match.home_team} vs ${match.away_team}", color = Color.White, fontWeight = FontWeight.Bold, fontSize = 14.sp)
-                Text(match.local_date_key, color = Color.White.copy(alpha = 0.4f), fontSize = 11.sp)
+                val scoreText = if (match.homeScore != null && match.awayScore != null) "  ·  ${match.homeScore} - ${match.awayScore}" else ""
+                Text(match.local_date_key + scoreText, color = Color.White.copy(alpha = 0.4f), fontSize = 11.sp)
             }
             
             Column(horizontalAlignment = Alignment.End) {

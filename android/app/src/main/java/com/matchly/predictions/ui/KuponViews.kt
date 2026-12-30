@@ -127,17 +127,23 @@ fun MatchCardBettingPro(
 
                 Spacer(modifier = Modifier.height(16.dp))
 
-                // Takımlar (Matchup Row)
+                // Takımlar (Matchup Row) + form seridi (W/D/L)
                 Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         TeamAvatar(name = match.home_team, color = sportColor)
                         Spacer(modifier = Modifier.width(12.dp))
-                        Text(match.home_team, color = Color.White, fontWeight = FontWeight.Black, fontSize = 16.sp, maxLines = 1)
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(match.home_team, color = Color.White, fontWeight = FontWeight.Black, fontSize = 16.sp, maxLines = 1)
+                            FormBadges(form = match.homeForm)
+                        }
                     }
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         TeamAvatar(name = match.away_team, color = Color(0xFF3B82F6))
                         Spacer(modifier = Modifier.width(12.dp))
-                        Text(match.away_team, color = Color.White, fontWeight = FontWeight.Black, fontSize = 16.sp, maxLines = 1)
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(match.away_team, color = Color.White, fontWeight = FontWeight.Black, fontSize = 16.sp, maxLines = 1)
+                            FormBadges(form = match.awayForm)
+                        }
                     }
                 }
 
@@ -223,6 +229,30 @@ fun MatchCardBettingPro(
         }
     }
 }
+/** Son maclar formu: W (yesil) / D (gri) / L (kirmizi). Ornek: "LLDLDW" */
+@Composable
+fun FormBadges(form: String, modifier: Modifier = Modifier) {
+    val letters = form.uppercase().filter { it in "WDL" }.take(6)
+    if (letters.isEmpty()) return
+    Row(modifier = modifier.padding(top = 4.dp), horizontalArrangement = Arrangement.spacedBy(3.dp)) {
+        letters.forEach { ch ->
+            val color = when (ch) {
+                'W' -> Color(0xFF00E676)
+                'L' -> Color(0xFFFF5252)
+                else -> Color(0xFF9E9E9E)
+            }
+            Box(
+                modifier = Modifier
+                    .size(16.dp)
+                    .background(color.copy(alpha = 0.2f), RoundedCornerShape(4.dp)),
+                contentAlignment = Alignment.Center
+            ) {
+                Text(ch.toString(), color = color, fontSize = 9.sp, fontWeight = FontWeight.Black)
+            }
+        }
+    }
+}
+
 @Composable
 fun TeamAvatar(name: String, color: Color) {
     val initial = name.firstOrNull()?.uppercase() ?: "T"

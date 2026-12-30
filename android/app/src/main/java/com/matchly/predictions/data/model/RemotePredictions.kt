@@ -23,7 +23,8 @@ data class RemoteFetchResult(
     val matches: List<Match>,
     val stats: PerformanceStats?,
     val monetization: MonetizationConfig?,
-    val winners: List<LeagueWinner>? = emptyList()
+    val winners: List<LeagueWinner>? = emptyList(),
+    val history: List<Match> = emptyList()
 )
 
 @Serializable

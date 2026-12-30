@@ -20,6 +20,8 @@ import kotlin.math.roundToInt
 object PredictionRepository {
     private const val FOOTBALL_URL = "https://raw.githubusercontent.com/egezwert-ux/matchly/main/docs/predictions.json"
     private const val BASKETBALL_URL = "https://raw.githubusercontent.com/egezwert-ux/matchly/refs/heads/main/docs/basketpred"
+    private const val HISTORY_URL = "https://raw.githubusercontent.com/egezwert-ux/matchly/main/docs/history.json"
+    private val TR_ZONE: TimeZone = TimeZone.getTimeZone("Europe/Istanbul")
     
     private lateinit var applicationContext: Context
     
@@ -59,6 +61,7 @@ object PredictionRepository {
         
         val footballResponse = fetchFromJsonUrl("$FOOTBALL_URL?t=$timestamp")
         val basketballResponse = fetchFromJsonUrl("$BASKETBALL_URL?t=$timestamp")
+        val historyResponse = fetchFromJsonUrl("$HISTORY_URL?t=$timestamp")
 
         val combinedMatches = mutableListOf<Match>()
         var finalStats: PerformanceStats? = null
@@ -79,18 +82,21 @@ object PredictionRepository {
             // Use stats from football as primary, or merge if needed
         }
 
+        val historyMatches = historyResponse?.let { processResponse(it, userLang, null).matches } ?: emptyList()
+
         if (combinedMatches.isEmpty()) {
             getCachedResponse()?.let { 
-                return@withContext processResponse(it, userLang, SportType.FOOTBALL) 
+                val cached = processResponse(it, userLang, SportType.FOOTBALL)
+                return@withContext cached.copy(history = historyMatches)
             } ?: run {
-                return@withContext getFallbackMockData()
+                return@withContext getFallbackMockData().copy(history = historyMatches)
             }
         } else {
             // Cache only football for now as legacy fallback
             footballResponse?.let { saveResponseToCache(it) }
         }
 
-        RemoteFetchResult(combinedMatches, finalStats, finalMonetization, finalWinners)
+        RemoteFetchResult(combinedMatches, finalStats, finalMonetization, finalWinners, historyMatches)
     }
 
     private fun fetchFromJsonUrl(url: String): PredictionResponse? {
@@ -127,10 +133,9 @@ object PredictionRepository {
                 Date()
             }
             
-            // 2. Kullanıcının Yerel Formatına Çevir
-            // ÖNEMLİ: localDateKey maçın yerel cihazdaki GÜNÜDÜR. Shifting olmaması için bu kilit.
-            val localDateKey = SimpleDateFormat("yyyy-MM-dd", Locale.US).format(dateObj)
-            val localTimeStr = SimpleDateFormat("HH:mm", Locale.US).format(dateObj)
+            // 2. Her zaman TR (Europe/Istanbul) saatine göre formatla; cihaz ülkesi/saati sonucu değiştirmez
+            val localDateKey = SimpleDateFormat("yyyy-MM-dd", Locale.US).apply { timeZone = TR_ZONE }.format(dateObj)
+            val localTimeStr = SimpleDateFormat("HH:mm", Locale.US).apply { timeZone = TR_ZONE }.format(dateObj)
 
             // Skor Tahminleri İşleme
             val processedCorrectScores = remote.correctScoreOptions?.map { opt ->
@@ -196,6 +201,10 @@ object PredictionRepository {
                 },
                 is_match_of_the_day = remote.isMatchOfTheDay,
                 analysis = remote.analysis ?: "",
+                homeForm = remote.homeForm ?: "",
+                awayForm = remote.awayForm ?: "",
+                avgGoals = remote.avgGoals ?: 0.0,
+                kickoff_utc = remote.kickoff_utc ?: "",
                 credit_cost = remote.credit_cost ?: 20,
                 
                 // Sport specific fields mapping
@@ -240,76 +249,17 @@ object PredictionRepository {
         )
     }
 
+    // Uydurma mac gosterme: internet/veri yoksa bos liste + sifir istatistik
     private fun getFallbackMockData(): RemoteFetchResult {
-        val todayStr = SimpleDateFormat("yyyy-MM-dd", Locale.US).format(Date())
-        val mockMatches = listOf(
-            Match(
-                id = "mock_fb_1",
-                league = "Premier League",
-                home_team = "Arsenal",
-                away_team = "Liverpool",
-                local_date_key = todayStr,
-                time = "20:30",
-                sport = SportType.FOOTBALL,
-                prediction = PredictionData(mainPick = "Home Win", odds = "1.95", confidence = 85, overUnder = "Over 2.5", btts = "Yes"),
-                predictedScore = PredictedScoreOption(score = "2 - 1", odds = "8.50"),
-                analysis = "Arsenal evinde yüksek gol temposuna sahip. Liverpool deplasmanda skora katkı veriyor.",
-                access_type = AccessType.FREE,
-                is_match_of_the_day = true
-            ),
-            Match(
-                id = "mock_fb_2",
-                league = "La Liga",
-                home_team = "Real Madrid",
-                away_team = "Barcelona",
-                local_date_key = todayStr,
-                time = "22:00",
-                sport = SportType.FOOTBALL,
-                prediction = PredictionData(mainPick = "Over 2.5", odds = "1.75", confidence = 80, overUnder = "Over 2.5", btts = "Yes"),
-                predictedScore = PredictedScoreOption(score = "2 - 2", odds = "12.00"),
-                analysis = "El Clasico mücadelesinde her iki takım da gol yollarında çok etkili.",
-                access_type = AccessType.CREDIT,
-                credit_cost = 20
-            ),
-            Match(
-                id = "mock_bb_1",
-                league = "NBA",
-                home_team = "LA Lakers",
-                away_team = "Boston Celtics",
-                local_date_key = todayStr,
-                time = "03:30",
-                sport = SportType.BASKETBALL,
-                prediction = PredictionData(mainPick = "Home Win", odds = "1.80", confidence = 78),
-                spread = "Lakers -3.5",
-                totalPoints = "Over 224.5",
-                analysis = "Lakers kendi sahasındaki tempolu hücum oyunuyla avantajlı.",
-                access_type = AccessType.CREDIT,
-                credit_cost = 25
-            ),
-            Match(
-                id = "mock_bb_2",
-                league = "EuroLeague",
-                home_team = "Anadolu Efes",
-                away_team = "Fenerbahçe Beko",
-                local_date_key = todayStr,
-                time = "19:30",
-                sport = SportType.BASKETBALL,
-                prediction = PredictionData(mainPick = "Over 162.5", odds = "1.85", confidence = 82),
-                spread = "Efes -2.5",
-                totalPoints = "Over 162.5",
-                analysis = "EuroLeague derbisinde yüksek skor beklenen bir mücadele.",
-                access_type = AccessType.FREE
-            )
-        )
-
         return RemoteFetchResult(
-            matches = mockMatches,
+            matches = emptyList(),
             stats = PerformanceStats(
-                total_win_rate = "85%",
-                avg_odds = "1.82",
-                total_predictions = mockMatches.size,
-                last_results = listOf(true, true, true, false, true),
-                yesterday_summary = "Bülten güncellendi."
+                win_rate = "0%",
+                total_win_rate = "0%",
+                avg_odds = "0.00",
+                total_predictions = 0,
+                last_results = emptyList(),
+                yesterday_summary = ""
             ),
             monetization = null
         )

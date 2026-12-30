@@ -2,8 +2,9 @@ name: Daily AI Predictions & Results
 
 on:
   schedule:
-    - cron: '30 1 * * *'   # 04:30 TR - gece biten maclarin sonucu + gunun fiksturu
-    - cron: '40 12 * * *'  # 15:40 TR - gunduz guncellemesi
+    - cron: '0 6 * * *'    # 09:00 TR - gece biten futbol + NBA sonuclari + gunun fiksturu
+    - cron: '0 10 * * *'   # 13:00 TR - gunduz guncellemesi
+    - cron: '0 16 * * *'   # 19:00 TR - aksam maclari oncesi son guncelleme
   workflow_dispatch:
   push:
     paths:
@@ -41,6 +42,7 @@ jobs:
           AI_API_KEY: ${{ secrets.AI_API_KEY }}
           AI_BASE_URL: ${{ secrets.AI_BASE_URL }}
           AI_MODEL: ${{ secrets.AI_MODEL }}
+          AI_DELAY: '3.5'
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python free_auto_predictions.py
 

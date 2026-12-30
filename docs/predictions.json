@@ -1,7 +1,7 @@
 {
-  "version": "v2.3.0",
-  "updated_at": "2026-12-30T08:29:45.612412+00:00",
-  "summary": "Günün AI Destekli Futbol Analizleri · 16 maç",
+  "version": "v2.4.0",
+  "updated_at": "2026-12-30T01:01:28.816162+00:00",
+  "summary": "Daily AI Football Predictions · 48 matches",
   "matches": [
     {
       "id": "espn_401878730",
@@ -30,7 +30,8 @@
       "homeForm": "LDLLW",
       "awayForm": "DLWDD",
       "avgGoals": 3.31,
-      "analysis": "Form: Coventry City LDLLW , Brentford DLWDD. Coventry City mac basina 1.06 gol atip 2.18 gol yiyor; Brentford ise 1.71 gol atip 1.00 gol yiyor. Poisson modeli 0.84-2.48 beklenen gol hesapliyor ve Away Win secenegini %73 olasilikla one cikariyor (en olasi skor 0 - 2, KG %52, 2.5 ust %64).",
+      "analysis": "Form: Coventry City LDLLW , Brentford DLWDD. Coventry City average 1.06 goals scored and 2.18 conceded per game; Brentford average 1.71 scored and 1.00 conceded. The Poisson model projects 0.84-2.48 expected goals and gives Away Win a %73 probability (most likely score 0 - 2, BTTS %52, Over 2.5 %64).",
+      "analysis_source": "model",
       "result": {
         "finalScore": "",
         "isCorrect": null
@@ -100,7 +101,8 @@
       "homeForm": "DDWWD",
       "awayForm": "LDLLL",
       "avgGoals": 3.43,
-      "analysis": "Form: Crystal Palace DDWWD , AFC Bournemouth LDLLL. Crystal Palace mac basina 1.35 gol atip 2.29 gol yiyor; AFC Bournemouth ise 1.29 gol atip 1.35 gol yiyor. Poisson modeli 1.45-1.98 beklenen gol hesapliyor ve Over 2.5 secenegini %67 olasilikla one cikariyor (en olasi skor 1 - 1, KG %66, 2.5 ust %67).",
+      "analysis": "Form: Crystal Palace DDWWD , AFC Bournemouth LDLLL. Crystal Palace average 1.35 goals scored and 2.29 conceded per game; AFC Bournemouth average 1.29 scored and 1.35 conceded. The Poisson model projects 1.45-1.98 expected goals and gives Over 2.5 a %67 probability (most likely score 1 - 1, BTTS %66, Over 2.5 %67).",
+      "analysis_source": "model",
       "result": {
         "finalScore": "",
         "isCorrect": null
@@ -170,7 +172,8 @@
       "homeForm": "DLLDD",
       "awayForm": "DWWLD",
       "avgGoals": 2.42,
-      "analysis": "Form: Fulham DLLDD , Arsenal DWWLD. Fulham mac basina 0.88 gol atip 1.59 gol yiyor; Arsenal ise 1.71 gol atip 0.88 gol yiyor. Poisson modeli 0.61-1.81 beklenen gol hesapliyor ve Away Win secenegini %66 olasilikla one cikariyor (en olasi skor 0 - 1, KG %38, 2.5 ust %44).",
+      "analysis": "Form: Fulham DLLDD , Arsenal DWWLD. Fulham average 0.88 goals scored and 1.59 conceded per game; Arsenal average 1.71 scored and 0.88 conceded. The Poisson model projects 0.61-1.81 expected goals and gives Away Win a %66 probability (most likely score 0 - 1, BTTS %38, Over 2.5 %44).",
+      "analysis_source": "model",
       "result": {
         "finalScore": "",
         "isCorrect": null
@@ -240,7 +243,8 @@
       "homeForm": "WLLDW",
       "awayForm": "WDLDL",
       "avgGoals": 2.86,
-      "analysis": "Form: Manchester United WLLDW , Sunderland WDLDL. Manchester United mac basina 1.35 gol atip 2.06 gol yiyor; Sunderland ise 0.94 gol atip 1.47 gol yiyor. Poisson modeli 1.57-1.29 beklenen gol hesapliyor ve Home Win secenegini %44 olasilikla one cikariyor (en olasi skor 1 - 1, KG %57, 2.5 ust %55).",
+      "analysis": "Form: Manchester United WLLDW , Sunderland WDLDL. Manchester United average 1.35 goals scored and 2.06 conceded per game; Sunderland average 0.94 scored and 1.47 conceded. The Poisson model projects 1.57-1.29 expected goals and gives Home Win a %44 probability (most likely score 1 - 1, BTTS %57, Over 2.5 %55).",
+      "analysis_source": "model",
       "result": {
         "finalScore": "",
         "isCorrect": null
@@ -310,7 +314,8 @@
       "homeForm": "LWWLW",
       "awayForm": "LWDDD",
       "avgGoals": 2.54,
-      "analysis": "Form: Newcastle United LWWLW , Nottingham Forest LWDDD. Newcastle United mac basina 1.53 gol atip 1.35 gol yiyor; Nottingham Forest ise 1.00 gol atip 1.35 gol yiyor. Poisson modeli 1.63-0.90 beklenen gol hesapliyor ve Home Win secenegini %55 olasilikla one cikariyor (en olasi skor 1 - 0, KG %48, 2.5 ust %47).",
+      "analysis": "Form: Newcastle United LWWLW , Nottingham Forest LWDDD. Newcastle United average 1.53 goals scored and 1.35 conceded per game; Nottingham Forest average 1.00 scored and 1.35 conceded. The Poisson model projects 1.63-0.90 expected goals and gives Home Win a %55 probability (most likely score 1 - 0, BTTS %48, Over 2.5 %47).",
+      "analysis_source": "model",
       "result": {
         "finalScore": "",
         "isCorrect": null
@@ -380,7 +385,8 @@
       "homeForm": "WWWDD",
       "awayForm": "DWWDL",
       "avgGoals": 2.72,
-      "analysis": "Form: Aston Villa WWWDD , Liverpool DWWDL. Aston Villa mac basina 1.82 gol atip 1.35 gol yiyor; Liverpool ise 1.41 gol atip 1.00 gol yiyor. Poisson modeli 1.44-1.28 beklenen gol hesapliyor ve Home Win secenegini %41 olasilikla one cikariyor (en olasi skor 1 - 1, KG %55, 2.5 ust %51).",
+      "analysis": "Form: Aston Villa WWWDD , Liverpool DWWDL. Aston Villa average 1.82 goals scored and 1.35 conceded per game; Liverpool average 1.41 scored and 1.00 conceded. The Poisson model projects 1.44-1.28 expected goals and gives Home Win a %41 probability (most likely score 1 - 1, BTTS %55, Over 2.5 %51).",
+      "analysis_source": "model",
       "result": {
         "finalScore": "",
         "isCorrect": null
@@ -450,7 +456,8 @@
       "homeForm": "DLLLL",
       "awayForm": "WLDWW",
       "avgGoals": 4.14,
-      "analysis": "Form: Ipswich Town DLLLL , Chelsea WLDWW. Ipswich Town mac basina 1.06 gol atip 2.06 gol yiyor; Chelsea ise 1.94 gol atip 1.76 gol yiyor. Poisson modeli 1.48-2.67 beklenen gol hesapliyor ve Over 2.5 secenegini %78 olasilikla one cikariyor (en olasi skor 1 - 2, KG %72, 2.5 ust %78).",
+      "analysis": "Form: Ipswich Town DLLLL , Chelsea WLDWW. Ipswich Town average 1.06 goals scored and 2.06 conceded per game; Chelsea average 1.94 scored and 1.76 conceded. The Poisson model projects 1.48-2.67 expected goals and gives Over 2.5 a %78 probability (most likely score 1 - 2, BTTS %72, Over 2.5 %78).",
+      "analysis_source": "model",
       "result": {
         "finalScore": "",
         "isCorrect": null
@@ -494,15 +501,370 @@
       ]
     },
     {
-      "id": "espn_401885356",
-      "league": "Primeira Liga",
-      "homeTeam": "Estoril",
-      "awayTeam": "Alverca",
+      "id": "espn_401900844",
+      "league": "Saudi Pro League",
+      "homeTeam": "Al Ettifaq",
+      "awayTeam": "Al Fayha",
       "sport": "FOOTBALL",
-      "date": "2026-12-30",
-      "time": "23:15",
-      "kickoff_utc": "2026-12-30T20:15:00Z",
-      "kickoff_timestamp": 1798661700,
+      "date": "2026-12-31",
+      "time": "16:10",
+      "kickoff_utc": "2026-12-31T13:10:00Z",
+      "kickoff_timestamp": 1798722600,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "MEDIUM",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.96",
+        "confidence": 47,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "LWLLD",
+      "awayForm": "LDWLW",
+      "avgGoals": 3.02,
+      "analysis": "Form: Al Ettifaq LWLLD , Al Fayha LDWLW. Al Ettifaq average 1.38 goals scored and 1.56 conceded per game; Al Fayha average 1.38 scored and 1.75 conceded. The Poisson model projects 1.72-1.30 expected goals and gives Home Win a %47 probability (most likely score 1 - 1, BTTS %60, Over 2.5 %58).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401900844",
+      "league_code": "ksa.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 1",
+        "odds": "7.79"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 1",
+          "probability": 11,
+          "odds": "7.79",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 1",
+          "probability": 9,
+          "odds": "9.05",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 0",
+          "probability": 8,
+          "odds": "10.12",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 0",
+          "probability": 7,
+          "odds": "11.76",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401900842",
+      "league": "Saudi Pro League",
+      "homeTeam": "Al Kholood",
+      "awayTeam": "Al Hazem",
+      "sport": "FOOTBALL",
+      "date": "2026-12-31",
+      "time": "18:10",
+      "kickoff_utc": "2026-12-31T15:10:00Z",
+      "kickoff_timestamp": 1798729800,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Over 2.5",
+        "odds": "1.22",
+        "confidence": 76,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "WDDWW",
+      "awayForm": "LLWLL",
+      "avgGoals": 4.0,
+      "analysis": "Form: Al Kholood WDDWW , Al Hazem LLWLL. Al Kholood average 1.69 goals scored and 2.00 conceded per game; Al Hazem average 1.38 scored and 1.94 conceded. The Poisson model projects 2.34-1.66 expected goals and gives Over 2.5 a %76 probability (most likely score 2 - 1, BTTS %73, Over 2.5 %76).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401900842",
+      "league_code": "ksa.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "2 - 1",
+        "odds": "10.21"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "2 - 1",
+          "probability": 8,
+          "odds": "10.21",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 1",
+          "probability": 7,
+          "odds": "11.94",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 2",
+          "probability": 7,
+          "odds": "12.28",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "3 - 1",
+          "probability": 6,
+          "odds": "13.10",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401900843",
+      "league": "Saudi Pro League",
+      "homeTeam": "Al Ittihad",
+      "awayTeam": "Al Taawoun",
+      "sport": "FOOTBALL",
+      "date": "2026-12-31",
+      "time": "20:00",
+      "kickoff_utc": "2026-12-31T17:00:00Z",
+      "kickoff_timestamp": 1798736400,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.23",
+        "confidence": 75,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "DWDLD",
+      "awayForm": "WDWWL",
+      "avgGoals": 2.55,
+      "analysis": "Form: Al Ittihad DWDLD , Al Taawoun WDWWL. Al Ittihad average 1.94 goals scored and 1.12 conceded per game; Al Taawoun average 0.69 scored and 1.50 conceded. The Poisson model projects 2.08-0.47 expected goals and gives Home Win a %75 probability (most likely score 2 - 0, BTTS %33, Over 2.5 %47).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401900843",
+      "league_code": "ksa.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "2 - 0",
+        "odds": "5.02"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "2 - 0",
+          "probability": 17,
+          "odds": "5.02",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 0",
+          "probability": 16,
+          "odds": "5.22",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "3 - 0",
+          "probability": 12,
+          "odds": "7.24",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 1",
+          "probability": 8,
+          "odds": "10.73",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401879660",
+      "league": "Championship",
+      "homeTeam": "Millwall",
+      "awayTeam": "Wolverhampton Wanderers",
+      "sport": "FOOTBALL",
+      "date": "2027-01-01",
+      "time": "15:30",
+      "kickoff_utc": "2027-01-01T12:30:00Z",
+      "kickoff_timestamp": 1798806600,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "MEDIUM",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "1.89",
+        "confidence": 49,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "WWDDD",
+      "awayForm": "DDLDW",
+      "avgGoals": 2.93,
+      "analysis": "Form: Millwall WWDDD , Wolverhampton Wanderers DDLDW. Millwall average 1.46 goals scored and 1.58 conceded per game; Wolverhampton Wanderers average 1.67 scored and 1.08 conceded. The Poisson model projects 1.22-1.72 expected goals and gives Away Win a %49 probability (most likely score 1 - 1, BTTS %58, Over 2.5 %56).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401879660",
+      "league_code": "eng.2",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 1",
+        "odds": "7.65"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 1",
+          "probability": 11,
+          "odds": "7.65",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 2",
+          "probability": 10,
+          "odds": "8.91",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 1",
+          "probability": 9,
+          "odds": "9.30",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 2",
+          "probability": 8,
+          "odds": "10.83",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401879665",
+      "league": "Championship",
+      "homeTeam": "Birmingham City",
+      "awayTeam": "Portsmouth",
+      "sport": "FOOTBALL",
+      "date": "2027-01-01",
+      "time": "18:00",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_timestamp": 1798815600,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "MEDIUM",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.65",
+        "confidence": 56,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "LWLWD",
+      "awayForm": "LDLLW",
+      "avgGoals": 2.78,
+      "analysis": "Form: Birmingham City LWLWD , Portsmouth LDLLW. Birmingham City average 1.75 goals scored and 1.25 conceded per game; Portsmouth average 1.21 scored and 1.33 conceded. The Poisson model projects 1.80-0.98 expected goals and gives Home Win a %56 probability (most likely score 1 - 0, BTTS %52, Over 2.5 %53).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401879665",
+      "league_code": "eng.2",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 0",
+        "odds": "7.62"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 0",
+          "probability": 11,
+          "odds": "7.62",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 1",
+          "probability": 11,
+          "odds": "7.75",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 0",
+          "probability": 10,
+          "odds": "8.49",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 1",
+          "probability": 10,
+          "odds": "8.63",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401879664",
+      "league": "Championship",
+      "homeTeam": "Bristol City",
+      "awayTeam": "West Ham United",
+      "sport": "FOOTBALL",
+      "date": "2027-01-01",
+      "time": "18:00",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_timestamp": 1798815600,
       "status": "PENDING",
       "access_type": "CREDIT",
       "riskLevel": "LOW",
@@ -510,54 +872,268 @@
       "credit_cost": 20,
       "prediction": {
         "mainPick": "Away Win",
-        "odds": "1.51",
-        "confidence": 62,
-        "overUnder": "Under 2.5",
-        "btts": "No",
+        "odds": "1.27",
+        "confidence": 73,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
         "card": "",
         "corner": ""
       },
-      "homeForm": "LWDLL",
-      "awayForm": "LLWWD",
-      "avgGoals": 2.42,
-      "analysis": "Form: Estoril LWDLL , Alverca LLWWD. Estoril mac basina 0.64 gol atip 1.86 gol yiyor; Alverca ise 1.40 gol atip 1.40 gol yiyor. Poisson modeli 0.70-1.71 beklenen gol hesapliyor ve Away Win secenegini %62 olasilikla one cikariyor (en olasi skor 0 - 1, KG %41, 2.5 ust %43).",
+      "homeForm": "DDLLL",
+      "awayForm": "WDWWL",
+      "avgGoals": 3.25,
+      "analysis": "Form: Bristol City DDLLL , West Ham United WDWWL. Bristol City average 0.88 goals scored and 1.88 conceded per game; West Ham United average 2.00 scored and 1.21 conceded. The Poisson model projects 0.81-2.44 expected goals and gives Away Win a %73 probability (most likely score 0 - 2, BTTS %51, Over 2.5 %63).",
+      "analysis_source": "model",
       "result": {
         "finalScore": "",
         "isCorrect": null
       },
-      "espn_id": "401885356",
-      "league_code": "por.1",
+      "espn_id": "401879664",
+      "league_code": "eng.2",
       "sport_code": "soccer",
       "predictedScore": {
-        "score": "0 - 1",
-        "odds": "5.55"
+        "score": "0 - 2",
+        "odds": "7.39"
       },
       "correctScoreOptions": [
         {
-          "score": "0 - 1",
-          "probability": 15,
-          "odds": "5.55",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
           "score": "0 - 2",
-          "probability": 13,
-          "odds": "6.48",
+          "probability": 12,
+          "odds": "7.39",
           "result": "PENDING",
           "isCorrect": false
         },
         {
-          "score": "1 - 1",
-          "probability": 11,
-          "odds": "7.91",
+          "score": "0 - 1",
+          "probability": 9,
+          "odds": "9.02",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "1 - 2",
           "probability": 9,
-          "odds": "9.23",
+          "odds": "9.08",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 3",
+          "probability": 9,
+          "odds": "9.08",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401879662",
+      "league": "Championship",
+      "homeTeam": "Derby County",
+      "awayTeam": "Blackburn Rovers",
+      "sport": "FOOTBALL",
+      "date": "2027-01-01",
+      "time": "18:00",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_timestamp": 1798815600,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "MEDIUM",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "2.07",
+        "confidence": 45,
+        "overUnder": "Under 2.5",
+        "btts": "Yes",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "DDDWW",
+      "awayForm": "DLLLD",
+      "avgGoals": 2.55,
+      "analysis": "Form: Derby County DDDWW , Blackburn Rovers DLLLD. Derby County average 0.96 goals scored and 1.67 conceded per game; Blackburn Rovers average 1.33 scored and 1.50 conceded. The Poisson model projects 1.11-1.45 expected goals and gives Away Win a %45 probability (most likely score 1 - 1, BTTS %51, Over 2.5 %47).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401879662",
+      "league_code": "eng.2",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 1",
+        "odds": "6.82"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 1",
+          "probability": 12,
+          "odds": "6.82",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 1",
+          "probability": 11,
+          "odds": "7.55",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 2",
+          "probability": 9,
+          "odds": "9.43",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 0",
+          "probability": 9,
+          "odds": "9.87",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401879661",
+      "league": "Championship",
+      "homeTeam": "Middlesbrough",
+      "awayTeam": "Preston North End",
+      "sport": "FOOTBALL",
+      "date": "2027-01-01",
+      "time": "18:00",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_timestamp": 1798815600,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.35",
+        "confidence": 69,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "DLWWW",
+      "awayForm": "WDDLL",
+      "avgGoals": 3.18,
+      "analysis": "Form: Middlesbrough DLWWW , Preston North End WDDLL. Middlesbrough average 1.83 goals scored and 1.12 conceded per game; Preston North End average 1.21 scored and 1.62 conceded. The Poisson model projects 2.29-0.88 expected goals and gives Home Win a %69 probability (most likely score 2 - 0, BTTS %53, Over 2.5 %62).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401879661",
+      "league_code": "eng.2",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "2 - 0",
+        "odds": "7.75"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "2 - 0",
+          "probability": 11,
+          "odds": "7.75",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 1",
+          "probability": 10,
+          "odds": "8.76",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 0",
+          "probability": 10,
+          "odds": "8.89",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 1",
+          "probability": 8,
+          "odds": "10.05",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401879659",
+      "league": "Championship",
+      "homeTeam": "Norwich City",
+      "awayTeam": "Lincoln City",
+      "sport": "FOOTBALL",
+      "date": "2027-01-01",
+      "time": "18:00",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_timestamp": 1798815600,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.32",
+        "confidence": 71,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "DDWDD",
+      "awayForm": "LDDDW",
+      "avgGoals": 3.18,
+      "analysis": "Form: Norwich City DDWDD , Lincoln City LDDDW. Norwich City average 1.92 goals scored and 1.42 conceded per game; Lincoln City average 0.92 scored and 1.58 conceded. The Poisson model projects 2.34-0.85 expected goals and gives Home Win a %71 probability (most likely score 2 - 0, BTTS %52, Over 2.5 %62).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401879659",
+      "league_code": "eng.2",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "2 - 0",
+        "odds": "7.50"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "2 - 0",
+          "probability": 11,
+          "odds": "7.50",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 0",
+          "probability": 10,
+          "odds": "8.76",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 1",
+          "probability": 10,
+          "odds": "8.87",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "3 - 0",
+          "probability": 9,
+          "odds": "9.62",
           "result": "PENDING",
           "isCorrect": false
         }
@@ -590,7 +1166,8 @@
       "homeForm": "WLWDW",
       "awayForm": "DLLWL",
       "avgGoals": 2.16,
-      "analysis": "Form: Leeds United WLWDW , Everton DLLWL. Leeds United mac basina 1.50 gol atip 0.78 gol yiyor; Everton ise 1.00 gol atip 1.39 gol yiyor. Poisson modeli 1.65-0.52 beklenen gol hesapliyor ve Home Win secenegini %65 olasilikla one cikariyor (en olasi skor 1 - 0, KG %33, 2.5 ust %37).",
+      "analysis": "Form: Leeds United WLWDW , Everton DLLWL. Leeds United average 1.50 goals scored and 0.78 conceded per game; Everton average 1.00 scored and 1.39 conceded. The Poisson model projects 1.65-0.52 expected goals and gives Home Win a %65 probability (most likely score 1 - 0, BTTS %33, Over 2.5 %37).",
+      "analysis_source": "model",
       "result": {
         "finalScore": "",
         "isCorrect": null
@@ -634,76 +1211,6 @@
       ]
     },
     {
-      "id": "espn_401875057",
-      "league": "Serie A",
-      "homeTeam": "Cagliari",
-      "awayTeam": "Genoa",
-      "sport": "FOOTBALL",
-      "date": "2027-01-02",
-      "time": "14:30",
-      "kickoff_utc": "2027-01-02T11:30:00Z",
-      "kickoff_timestamp": 1798889400,
-      "status": "PENDING",
-      "access_type": "CREDIT",
-      "riskLevel": "LOW",
-      "isMatchOfTheDay": false,
-      "credit_cost": 20,
-      "prediction": {
-        "mainPick": "Under 2.5",
-        "odds": "1.18",
-        "confidence": 79,
-        "overUnder": "Under 2.5",
-        "btts": "No",
-        "card": "",
-        "corner": ""
-      },
-      "homeForm": "LDLLL",
-      "awayForm": "LLDLL",
-      "avgGoals": 1.59,
-      "analysis": "Form: Cagliari LDLLL , Genoa LLDLL. Cagliari mac basina 0.69 gol atip 1.38 gol yiyor; Genoa ise 0.94 gol atip 1.69 gol yiyor. Poisson modeli 0.82-0.77 beklenen gol hesapliyor ve Under 2.5 secenegini %79 olasilikla one cikariyor (en olasi skor 0 - 0, KG %30, 2.5 ust %21).",
-      "result": {
-        "finalScore": "",
-        "isCorrect": null
-      },
-      "espn_id": "401875057",
-      "league_code": "ita.1",
-      "sport_code": "soccer",
-      "predictedScore": {
-        "score": "0 - 0",
-        "odds": "4.17"
-      },
-      "correctScoreOptions": [
-        {
-          "score": "0 - 0",
-          "probability": 20,
-          "odds": "4.17",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "1 - 0",
-          "probability": 17,
-          "odds": "5.08",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "0 - 1",
-          "probability": 16,
-          "odds": "5.41",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "1 - 1",
-          "probability": 13,
-          "odds": "6.60",
-          "result": "PENDING",
-          "isCorrect": false
-        }
-      ]
-    },
-    {
       "id": "espn_401878728",
       "league": "Premier League",
       "homeTeam": "Brighton & Hove Albion",
@@ -730,7 +1237,8 @@
       "homeForm": "DWWDW",
       "awayForm": "WLLDW",
       "avgGoals": 3.94,
-      "analysis": "Form: Brighton & Hove Albion DWWDW , Manchester United WLLDW. Brighton & Hove Albion mac basina 2.06 gol atip 0.67 gol yiyor; Manchester United ise 1.35 gol atip 2.06 gol yiyor. Poisson modeli 3.34-0.60 beklenen gol hesapliyor ve Home Win secenegini %88 olasilikla one cikariyor (en olasi skor 3 - 0, KG %44, 2.5 ust %75).",
+      "analysis": "Form: Brighton & Hove Albion DWWDW , Manchester United WLLDW. Brighton & Hove Albion average 2.06 goals scored and 0.67 conceded per game; Manchester United average 1.35 scored and 2.06 conceded. The Poisson model projects 3.34-0.60 expected goals and gives Home Win a %88 probability (most likely score 3 - 0, BTTS %44, Over 2.5 %75).",
+      "analysis_source": "model",
       "result": {
         "finalScore": "",
         "isCorrect": null
@@ -774,216 +1282,6 @@
       ]
     },
     {
-      "id": "espn_401882750",
-      "league": "La Liga",
-      "homeTeam": "Rayo Vallecano",
-      "awayTeam": "Atlético Madrid",
-      "sport": "FOOTBALL",
-      "date": "2027-01-02",
-      "time": "16:00",
-      "kickoff_utc": "2027-01-02T13:00:00Z",
-      "kickoff_timestamp": 1798894800,
-      "status": "PENDING",
-      "access_type": "CREDIT",
-      "riskLevel": "LOW",
-      "isMatchOfTheDay": false,
-      "credit_cost": 20,
-      "prediction": {
-        "mainPick": "Over 2.5",
-        "odds": "1.34",
-        "confidence": 69,
-        "overUnder": "Over 2.5",
-        "btts": "Yes",
-        "card": "",
-        "corner": ""
-      },
-      "homeForm": "WLLWL",
-      "awayForm": "WWDDL",
-      "avgGoals": 3.58,
-      "analysis": "Form: Rayo Vallecano WLLWL , Atlético Madrid WWDDL. Rayo Vallecano mac basina 1.24 gol atip 1.88 gol yiyor; Atlético Madrid ise 2.17 gol atip 1.22 gol yiyor. Poisson modeli 1.09-2.49 beklenen gol hesapliyor ve Over 2.5 secenegini %69 olasilikla one cikariyor (en olasi skor 1 - 2, KG %61, 2.5 ust %69).",
-      "result": {
-        "finalScore": "",
-        "isCorrect": null
-      },
-      "espn_id": "401882750",
-      "league_code": "esp.1",
-      "sport_code": "soccer",
-      "predictedScore": {
-        "score": "1 - 2",
-        "odds": "9.01"
-      },
-      "correctScoreOptions": [
-        {
-          "score": "1 - 2",
-          "probability": 9,
-          "odds": "9.01",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "0 - 2",
-          "probability": 9,
-          "odds": "9.83",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "1 - 3",
-          "probability": 8,
-          "odds": "10.86",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "1 - 1",
-          "probability": 8,
-          "odds": "11.22",
-          "result": "PENDING",
-          "isCorrect": false
-        }
-      ]
-    },
-    {
-      "id": "espn_401875014",
-      "league": "Serie A",
-      "homeTeam": "Fiorentina",
-      "awayTeam": "Lazio",
-      "sport": "FOOTBALL",
-      "date": "2027-01-02",
-      "time": "17:00",
-      "kickoff_utc": "2027-01-02T14:00:00Z",
-      "kickoff_timestamp": 1798898400,
-      "status": "PENDING",
-      "access_type": "CREDIT",
-      "riskLevel": "LOW",
-      "isMatchOfTheDay": false,
-      "credit_cost": 20,
-      "prediction": {
-        "mainPick": "Away Win",
-        "odds": "1.14",
-        "confidence": 82,
-        "overUnder": "Over 2.5",
-        "btts": "Yes",
-        "card": "",
-        "corner": ""
-      },
-      "homeForm": "LWLWL",
-      "awayForm": "WWWDW",
-      "avgGoals": 4.04,
-      "analysis": "Form: Fiorentina LWLWL , Lazio WWWDW. Fiorentina mac basina 1.31 gol atip 2.12 gol yiyor; Lazio ise 2.50 gol atip 0.94 gol yiyor. Poisson modeli 0.87-3.17 beklenen gol hesapliyor ve Away Win secenegini %82 olasilikla one cikariyor (en olasi skor 0 - 3, KG %56, 2.5 ust %77).",
-      "result": {
-        "finalScore": "",
-        "isCorrect": null
-      },
-      "espn_id": "401875014",
-      "league_code": "ita.1",
-      "sport_code": "soccer",
-      "predictedScore": {
-        "score": "0 - 3",
-        "odds": "9.05"
-      },
-      "correctScoreOptions": [
-        {
-          "score": "0 - 3",
-          "probability": 9,
-          "odds": "9.05",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "0 - 2",
-          "probability": 9,
-          "odds": "9.58",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "1 - 3",
-          "probability": 8,
-          "odds": "10.40",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "1 - 2",
-          "probability": 8,
-          "odds": "11.01",
-          "result": "PENDING",
-          "isCorrect": false
-        }
-      ]
-    },
-    {
-      "id": "espn_401875042",
-      "league": "Serie A",
-      "homeTeam": "Torino",
-      "awayTeam": "Venezia",
-      "sport": "FOOTBALL",
-      "date": "2027-01-02",
-      "time": "17:00",
-      "kickoff_utc": "2027-01-02T14:00:00Z",
-      "kickoff_timestamp": 1798898400,
-      "status": "PENDING",
-      "access_type": "CREDIT",
-      "riskLevel": "LOW",
-      "isMatchOfTheDay": false,
-      "credit_cost": 20,
-      "prediction": {
-        "mainPick": "Home Win",
-        "odds": "1.48",
-        "confidence": 63,
-        "overUnder": "Under 2.5",
-        "btts": "No",
-        "card": "",
-        "corner": ""
-      },
-      "homeForm": "WDDLL",
-      "awayForm": "LDWDL",
-      "avgGoals": 2.34,
-      "analysis": "Form: Torino WDDLL , Venezia LDWDL. Torino mac basina 1.38 gol atip 1.56 gol yiyor; Venezia ise 0.69 gol atip 1.75 gol yiyor. Poisson modeli 1.70-0.64 beklenen gol hesapliyor ve Home Win secenegini %63 olasilikla one cikariyor (en olasi skor 1 - 0, KG %39, 2.5 ust %42).",
-      "result": {
-        "finalScore": "",
-        "isCorrect": null
-      },
-      "espn_id": "401875042",
-      "league_code": "ita.1",
-      "sport_code": "soccer",
-      "predictedScore": {
-        "score": "1 - 0",
-        "odds": "5.20"
-      },
-      "correctScoreOptions": [
-        {
-          "score": "1 - 0",
-          "probability": 16,
-          "odds": "5.20",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "2 - 0",
-          "probability": 14,
-          "odds": "6.12",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "1 - 1",
-          "probability": 10,
-          "odds": "8.10",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "0 - 0",
-          "probability": 10,
-          "odds": "8.85",
-          "result": "PENDING",
-          "isCorrect": false
-        }
-      ]
-    },
-    {
       "id": "espn_401879185",
       "league": "Premier League",
       "homeTeam": "Arsenal",
@@ -1010,7 +1308,8 @@
       "homeForm": "DWWLD",
       "awayForm": "DLLLL",
       "avgGoals": 3.4,
-      "analysis": "Form: Arsenal DWWLD , Ipswich Town DLLLL. Arsenal mac basina 1.71 gol atip 0.88 gol yiyor; Ipswich Town ise 1.06 gol atip 2.06 gol yiyor. Poisson modeli 2.77-0.62 beklenen gol hesapliyor ve Home Win secenegini %82 olasilikla one cikariyor (en olasi skor 2 - 0, KG %43, 2.5 ust %66).",
+      "analysis": "Form: Arsenal DWWLD , Ipswich Town DLLLL. Arsenal average 1.71 goals scored and 0.88 conceded per game; Ipswich Town average 1.06 scored and 2.06 conceded. The Poisson model projects 2.77-0.62 expected goals and gives Home Win a %82 probability (most likely score 2 - 0, BTTS %43, Over 2.5 %66).",
+      "analysis_source": "model",
       "result": {
         "finalScore": "",
         "isCorrect": null
@@ -1080,7 +1379,8 @@
       "homeForm": "DLWDD",
       "awayForm": "DDWWD",
       "avgGoals": 3.99,
-      "analysis": "Form: Brentford DLWDD , Crystal Palace DDWWD. Brentford mac basina 1.71 gol atip 1.00 gol yiyor; Crystal Palace ise 1.35 gol atip 2.29 gol yiyor. Poisson modeli 3.09-0.90 beklenen gol hesapliyor ve Home Win secenegini %80 olasilikla one cikariyor (en olasi skor 3 - 0, KG %57, 2.5 ust %76).",
+      "analysis": "Form: Brentford DLWDD , Crystal Palace DDWWD. Brentford average 1.71 goals scored and 1.00 conceded per game; Crystal Palace average 1.35 scored and 2.29 conceded. The Poisson model projects 3.09-0.90 expected goals and gives Home Win a %80 probability (most likely score 3 - 0, BTTS %57, Over 2.5 %76).",
+      "analysis_source": "model",
       "result": {
         "finalScore": "",
         "isCorrect": null
@@ -1118,6 +1418,1994 @@
           "score": "2 - 1",
           "probability": 8,
           "odds": "10.64",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401879181",
+      "league": "Premier League",
+      "homeTeam": "Liverpool",
+      "awayTeam": "Coventry City",
+      "sport": "FOOTBALL",
+      "date": "2027-01-02",
+      "time": "18:00",
+      "kickoff_utc": "2027-01-02T15:00:00Z",
+      "kickoff_timestamp": 1798902000,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.23",
+        "confidence": 75,
+        "overUnder": "Over 2.5",
+        "btts": "No",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "DWWDL",
+      "awayForm": "LDLLW",
+      "avgGoals": 3.13,
+      "analysis": "Form: Liverpool DWWDL , Coventry City LDLLW. Liverpool average 1.41 goals scored and 1.00 conceded per game; Coventry City average 1.06 scored and 2.18 conceded. The Poisson model projects 2.43-0.71 expected goals and gives Home Win a %75 probability (most likely score 2 - 0, BTTS %46, Over 2.5 %61).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401879181",
+      "league_code": "eng.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "2 - 0",
+        "odds": "6.62"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "2 - 0",
+          "probability": 13,
+          "odds": "6.62",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 0",
+          "probability": 11,
+          "odds": "8.03",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "3 - 0",
+          "probability": 10,
+          "odds": "8.19",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 1",
+          "probability": 9,
+          "odds": "9.37",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401879179",
+      "league": "Premier League",
+      "homeTeam": "Nottingham Forest",
+      "awayTeam": "Fulham",
+      "sport": "FOOTBALL",
+      "date": "2027-01-02",
+      "time": "18:00",
+      "kickoff_utc": "2027-01-02T15:00:00Z",
+      "kickoff_timestamp": 1798902000,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Under 2.5",
+        "odds": "1.40",
+        "confidence": 66,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "LWDDD",
+      "awayForm": "DLLDD",
+      "avgGoals": 2.05,
+      "analysis": "Form: Nottingham Forest LWDDD , Fulham DLLDD. Nottingham Forest average 1.00 goals scored and 1.35 conceded per game; Fulham average 0.88 scored and 1.59 conceded. The Poisson model projects 1.25-0.80 expected goals and gives Under 2.5 a %66 probability (most likely score 1 - 0, BTTS %39, Over 2.5 %34).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401879179",
+      "league_code": "eng.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 0",
+        "odds": "5.27"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 0",
+          "probability": 16,
+          "odds": "5.27",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 0",
+          "probability": 13,
+          "odds": "6.61",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 1",
+          "probability": 13,
+          "odds": "6.61",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 1",
+          "probability": 10,
+          "odds": "8.29",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401879178",
+      "league": "Premier League",
+      "homeTeam": "Sunderland",
+      "awayTeam": "Hull City",
+      "sport": "FOOTBALL",
+      "date": "2027-01-02",
+      "time": "18:00",
+      "kickoff_utc": "2027-01-02T15:00:00Z",
+      "kickoff_timestamp": 1798902000,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Under 2.5",
+        "odds": "1.47",
+        "confidence": 63,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "WDLDL",
+      "awayForm": "LDLWW",
+      "avgGoals": 2.16,
+      "analysis": "Form: Sunderland WDLDL , Hull City LDLWW. Sunderland average 0.94 goals scored and 1.47 conceded per game; Hull City average 1.28 scored and 1.22 conceded. The Poisson model projects 0.91-1.25 expected goals and gives Under 2.5 a %63 probability (most likely score 0 - 1, BTTS %43, Over 2.5 %37).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401879178",
+      "league_code": "eng.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "0 - 1",
+        "odds": "5.89"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "0 - 1",
+          "probability": 14,
+          "odds": "5.89",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 1",
+          "probability": 13,
+          "odds": "6.49",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 0",
+          "probability": 12,
+          "odds": "7.39",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 0",
+          "probability": 10,
+          "odds": "8.14",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401878729",
+      "league": "Premier League",
+      "homeTeam": "AFC Bournemouth",
+      "awayTeam": "Aston Villa",
+      "sport": "FOOTBALL",
+      "date": "2027-01-02",
+      "time": "20:30",
+      "kickoff_utc": "2027-01-02T17:30:00Z",
+      "kickoff_timestamp": 1798911000,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "HIGH",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "2.12",
+        "confidence": 44,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "LDLLL",
+      "awayForm": "WWWDD",
+      "avgGoals": 3.03,
+      "analysis": "Form: AFC Bournemouth LDLLL , Aston Villa WWWDD. AFC Bournemouth average 1.29 goals scored and 1.35 conceded per game; Aston Villa average 1.82 scored and 1.35 conceded. The Poisson model projects 1.38-1.65 expected goals and gives Away Win a %44 probability (most likely score 1 - 1, BTTS %60, Over 2.5 %58).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401878729",
+      "league_code": "eng.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 1",
+        "odds": "7.72"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 1",
+          "probability": 11,
+          "odds": "7.72",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 2",
+          "probability": 9,
+          "odds": "9.38",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 1",
+          "probability": 8,
+          "odds": "10.68",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 1",
+          "probability": 8,
+          "odds": "11.17",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401882747",
+      "league": "La Liga",
+      "homeTeam": "Villarreal",
+      "awayTeam": "Sevilla",
+      "sport": "FOOTBALL",
+      "date": "2027-01-03",
+      "time": "16:00",
+      "kickoff_utc": "2027-01-03T13:00:00Z",
+      "kickoff_timestamp": 1798981200,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "HIGH",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "2.14",
+        "confidence": 43,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "DLWWW",
+      "awayForm": "WWDWW",
+      "avgGoals": 3.09,
+      "analysis": "Form: Villarreal DLWWW , Sevilla WWDWW. Villarreal average 1.71 goals scored and 1.24 conceded per game; Sevilla average 1.88 scored and 1.35 conceded. The Poisson model projects 1.67-1.42 expected goals and gives Home Win a %43 probability (most likely score 1 - 1, BTTS %61, Over 2.5 %60).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401882747",
+      "league_code": "esp.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 1",
+        "odds": "7.87"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 1",
+          "probability": 11,
+          "odds": "7.87",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 1",
+          "probability": 9,
+          "odds": "9.44",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 2",
+          "probability": 8,
+          "odds": "11.08",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 0",
+          "probability": 8,
+          "odds": "11.17",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401879183",
+      "league": "Premier League",
+      "homeTeam": "Chelsea",
+      "awayTeam": "Newcastle United",
+      "sport": "FOOTBALL",
+      "date": "2027-01-03",
+      "time": "17:00",
+      "kickoff_utc": "2027-01-03T14:00:00Z",
+      "kickoff_timestamp": 1798984800,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Over 2.5",
+        "odds": "1.25",
+        "confidence": 74,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "WLDWW",
+      "awayForm": "LWWLW",
+      "avgGoals": 3.88,
+      "analysis": "Form: Chelsea WLDWW , Newcastle United LWWLW. Chelsea average 1.94 goals scored and 1.76 conceded per game; Newcastle United average 1.53 scored and 1.35 conceded. The Poisson model projects 2.07-1.80 expected goals and gives Over 2.5 a %74 probability (most likely score 2 - 1, BTTS %73, Over 2.5 %74).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401879183",
+      "league_code": "eng.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "2 - 1",
+        "odds": "10.57"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "2 - 1",
+          "probability": 8,
+          "odds": "10.57",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 1",
+          "probability": 8,
+          "odds": "10.96",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 2",
+          "probability": 7,
+          "odds": "11.74",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 2",
+          "probability": 7,
+          "odds": "12.17",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401882749",
+      "league": "La Liga",
+      "homeTeam": "Real Madrid",
+      "awayTeam": "Getafe",
+      "sport": "FOOTBALL",
+      "date": "2027-01-03",
+      "time": "18:15",
+      "kickoff_utc": "2027-01-03T15:15:00Z",
+      "kickoff_timestamp": 1798989300,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.03",
+        "confidence": 90,
+        "overUnder": "Over 2.5",
+        "btts": "No",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "WWWWD",
+      "awayForm": "DWLWL",
+      "avgGoals": 3.14,
+      "analysis": "Form: Real Madrid WWWWD , Getafe DWLWL. Real Madrid average 2.61 goals scored and 0.78 conceded per game; Getafe average 0.53 scored and 1.53 conceded. The Poisson model projects 2.88-0.25 expected goals and gives Home Win a %90 probability (most likely score 2 - 0, BTTS %21, Over 2.5 %61).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401882749",
+      "league_code": "esp.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "2 - 0",
+        "odds": "4.69"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "2 - 0",
+          "probability": 18,
+          "odds": "4.69",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "3 - 0",
+          "probability": 17,
+          "odds": "4.88",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 0",
+          "probability": 13,
+          "odds": "6.77",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "4 - 0",
+          "probability": 13,
+          "odds": "6.77",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401879180",
+      "league": "Premier League",
+      "homeTeam": "Manchester City",
+      "awayTeam": "Tottenham Hotspur",
+      "sport": "FOOTBALL",
+      "date": "2027-01-03",
+      "time": "19:30",
+      "kickoff_utc": "2027-01-03T16:30:00Z",
+      "kickoff_timestamp": 1798993800,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "MEDIUM",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.79",
+        "confidence": 52,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "DWWWD",
+      "awayForm": "DWLLD",
+      "avgGoals": 2.35,
+      "analysis": "Form: Manchester City DWWWD , Tottenham Hotspur DWLLD. Manchester City average 1.89 goals scored and 1.22 conceded per game; Tottenham Hotspur average 1.06 scored and 1.00 conceded. The Poisson model projects 1.49-0.86 expected goals and gives Home Win a %52 probability (most likely score 1 - 0, BTTS %45, Over 2.5 %42).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401879180",
+      "league_code": "eng.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 0",
+        "odds": "5.99"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 0",
+          "probability": 14,
+          "odds": "5.99",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 1",
+          "probability": 12,
+          "odds": "6.96",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 0",
+          "probability": 11,
+          "odds": "8.04",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 0",
+          "probability": 10,
+          "odds": "8.94",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401882752",
+      "league": "La Liga",
+      "homeTeam": "Málaga",
+      "awayTeam": "Elche",
+      "sport": "FOOTBALL",
+      "date": "2027-01-03",
+      "time": "20:30",
+      "kickoff_utc": "2027-01-03T17:30:00Z",
+      "kickoff_timestamp": 1798997400,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "MEDIUM",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "1.91",
+        "confidence": 49,
+        "overUnder": "Under 2.5",
+        "btts": "Yes",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "LLLLW",
+      "awayForm": "LDLLL",
+      "avgGoals": 2.59,
+      "analysis": "Form: Málaga LLLLW , Elche LDLLL. Málaga average 0.88 goals scored and 2.53 conceded per game; Elche average 1.00 scored and 1.65 conceded. The Poisson model projects 1.05-1.54 expected goals and gives Away Win a %49 probability (most likely score 1 - 1, BTTS %51, Over 2.5 %48).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401882752",
+      "league_code": "esp.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 1",
+        "odds": "7.02"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 1",
+          "probability": 12,
+          "odds": "7.02",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 1",
+          "probability": 12,
+          "odds": "7.36",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 2",
+          "probability": 9,
+          "odds": "9.09",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 2",
+          "probability": 9,
+          "odds": "9.54",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401882751",
+      "league": "La Liga",
+      "homeTeam": "Racing Santander",
+      "awayTeam": "Athletic Club",
+      "sport": "FOOTBALL",
+      "date": "2027-01-03",
+      "time": "20:30",
+      "kickoff_utc": "2027-01-03T17:30:00Z",
+      "kickoff_timestamp": 1798997400,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Over 2.5",
+        "odds": "1.37",
+        "confidence": 68,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "LDLLW",
+      "awayForm": "WWDWD",
+      "avgGoals": 3.49,
+      "analysis": "Form: Racing Santander LDLLW , Athletic Club WWDWD. Racing Santander average 1.47 goals scored and 2.35 conceded per game; Athletic Club average 1.65 scored and 1.06 conceded. The Poisson model projects 1.12-2.37 expected goals and gives Over 2.5 a %68 probability (most likely score 1 - 2, BTTS %61, Over 2.5 %68).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401882751",
+      "league_code": "esp.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 2",
+        "odds": "8.85"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 2",
+          "probability": 10,
+          "odds": "8.85",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 2",
+          "probability": 9,
+          "odds": "9.95",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 1",
+          "probability": 8,
+          "odds": "10.47",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 3",
+          "probability": 8,
+          "odds": "11.22",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401883299",
+      "league": "La Liga 2",
+      "homeTeam": "Leganés",
+      "awayTeam": "RC Celta Fortuna",
+      "sport": "FOOTBALL",
+      "date": "2027-01-04",
+      "time": "21:00",
+      "kickoff_utc": "2027-01-04T18:00:00Z",
+      "kickoff_timestamp": 1799085600,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "HIGH",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "2.41",
+        "confidence": 39,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "LDLLD",
+      "awayForm": "LDLDD",
+      "avgGoals": 3.08,
+      "analysis": "Form: Leganés LDLLD , RC Celta Fortuna LDLDD. Leganés average 1.05 goals scored and 1.74 conceded per game; RC Celta Fortuna average 1.26 scored and 1.79 conceded. The Poisson model projects 1.55-1.53 expected goals and gives Home Win a %39 probability (most likely score 1 - 1, BTTS %62, Over 2.5 %59).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401883299",
+      "league_code": "esp.2",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 1",
+        "odds": "7.78"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 1",
+          "probability": 11,
+          "odds": "7.78",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 1",
+          "probability": 8,
+          "odds": "10.05",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 2",
+          "probability": 8,
+          "odds": "10.21",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 0",
+          "probability": 7,
+          "odds": "11.88",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401876664",
+      "league": "Ligue 2",
+      "homeTeam": "Annecy",
+      "awayTeam": "Saint-Étienne",
+      "sport": "FOOTBALL",
+      "date": "2027-01-04",
+      "time": "22:45",
+      "kickoff_utc": "2027-01-04T19:45:00Z",
+      "kickoff_timestamp": 1799091900,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Over 2.5",
+        "odds": "1.43",
+        "confidence": 65,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "WDDWW",
+      "awayForm": "WDDWW",
+      "avgGoals": 3.34,
+      "analysis": "Form: Annecy WDDWW , Saint-Étienne WDDWW. Annecy average 1.53 goals scored and 1.67 conceded per game; Saint-Étienne average 1.93 scored and 0.93 conceded. The Poisson model projects 1.15-2.19 expected goals and gives Over 2.5 a %65 probability (most likely score 1 - 2, BTTS %61, Over 2.5 %65).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401876664",
+      "league_code": "fra.2",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 2",
+        "odds": "8.70"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 2",
+          "probability": 10,
+          "odds": "8.70",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 1",
+          "probability": 9,
+          "odds": "9.54",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 2",
+          "probability": 8,
+          "odds": "10.02",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 1",
+          "probability": 8,
+          "odds": "10.98",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401876659",
+      "league": "Ligue 2",
+      "homeTeam": "Metz",
+      "awayTeam": "AS Nancy Lorraine",
+      "sport": "FOOTBALL",
+      "date": "2027-01-04",
+      "time": "22:45",
+      "kickoff_utc": "2027-01-04T19:45:00Z",
+      "kickoff_timestamp": 1799091900,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Under 2.5",
+        "odds": "1.49",
+        "confidence": 62,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "DWWLW",
+      "awayForm": "LDDWW",
+      "avgGoals": 2.19,
+      "analysis": "Form: Metz DWWLW , AS Nancy Lorraine LDDWW. Metz average 1.73 goals scored and 1.47 conceded per game; AS Nancy Lorraine average 1.27 scored and 0.67 conceded. The Poisson model projects 0.93-1.26 expected goals and gives Under 2.5 a %62 probability (most likely score 0 - 1, BTTS %43, Over 2.5 %38).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401876659",
+      "league_code": "fra.2",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "0 - 1",
+        "odds": "6.03"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "0 - 1",
+          "probability": 14,
+          "odds": "6.03",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 1",
+          "probability": 13,
+          "odds": "6.49",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 0",
+          "probability": 11,
+          "odds": "7.63",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 0",
+          "probability": 10,
+          "odds": "8.20",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401882756",
+      "league": "La Liga",
+      "homeTeam": "Real Betis",
+      "awayTeam": "Alavés",
+      "sport": "FOOTBALL",
+      "date": "2027-01-04",
+      "time": "23:00",
+      "kickoff_utc": "2027-01-04T20:00:00Z",
+      "kickoff_timestamp": 1799092800,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "MEDIUM",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "2.06",
+        "confidence": 45,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "LWDDW",
+      "awayForm": "WWDDW",
+      "avgGoals": 3.17,
+      "analysis": "Form: Real Betis LWDDW , Alavés WWDDW. Real Betis average 1.71 goals scored and 1.47 conceded per game; Alavés average 1.59 scored and 1.41 conceded. The Poisson model projects 1.74-1.43 expected goals and gives Home Win a %45 probability (most likely score 1 - 1, BTTS %63, Over 2.5 %61).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401882756",
+      "league_code": "esp.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 1",
+        "odds": "8.12"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 1",
+          "probability": 10,
+          "odds": "8.12",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 1",
+          "probability": 9,
+          "odds": "9.34",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 2",
+          "probability": 7,
+          "odds": "11.39",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 0",
+          "probability": 7,
+          "odds": "11.58",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401883076",
+      "league": "La Liga 2",
+      "homeTeam": "Eldense",
+      "awayTeam": "Ceuta",
+      "sport": "FOOTBALL",
+      "date": "2027-01-04",
+      "time": "23:00",
+      "kickoff_utc": "2027-01-04T20:00:00Z",
+      "kickoff_timestamp": 1799092800,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.34",
+        "confidence": 70,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "WLDLW",
+      "awayForm": "LDDLL",
+      "avgGoals": 3.09,
+      "analysis": "Form: Eldense WLDLW , Ceuta LDDLL. Eldense average 1.21 goals scored and 1.42 conceded per game; Ceuta average 0.84 scored and 2.26 conceded. The Poisson model projects 2.25-0.83 expected goals and gives Home Win a %70 probability (most likely score 2 - 0, BTTS %51, Over 2.5 %60).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401883076",
+      "league_code": "esp.2",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "2 - 0",
+        "odds": "7.32"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "2 - 0",
+          "probability": 12,
+          "odds": "7.32",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 0",
+          "probability": 10,
+          "odds": "8.25",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 1",
+          "probability": 10,
+          "odds": "8.80",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "3 - 0",
+          "probability": 9,
+          "odds": "9.75",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401885400",
+      "league": "Primeira Liga",
+      "homeTeam": "Estoril",
+      "awayTeam": "Maritimo",
+      "sport": "FOOTBALL",
+      "date": "2027-01-04",
+      "time": "23:15",
+      "kickoff_utc": "2027-01-04T20:15:00Z",
+      "kickoff_timestamp": 1799093700,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Under 2.5",
+        "odds": "1.48",
+        "confidence": 63,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "LWDLL",
+      "awayForm": "LDWLL",
+      "avgGoals": 2.18,
+      "analysis": "Form: Estoril LWDLL , Maritimo LDWLL. Estoril average 0.64 goals scored and 1.86 conceded per game; Maritimo average 0.93 scored and 2.07 conceded. The Poisson model projects 1.04-1.14 expected goals and gives Under 2.5 a %63 probability (most likely score 1 - 1, BTTS %44, Over 2.5 %37).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401885400",
+      "league_code": "por.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 1",
+        "odds": "6.34"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 1",
+          "probability": 13,
+          "odds": "6.34",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 1",
+          "probability": 13,
+          "odds": "6.57",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 0",
+          "probability": 12,
+          "odds": "7.25",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 0",
+          "probability": 11,
+          "odds": "7.51",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401875126",
+      "league": "Serie A",
+      "homeTeam": "Genoa",
+      "awayTeam": "Monza",
+      "sport": "FOOTBALL",
+      "date": "2027-01-05",
+      "time": "20:30",
+      "kickoff_utc": "2027-01-05T17:30:00Z",
+      "kickoff_timestamp": 1799170200,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "MEDIUM",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "2.03",
+        "confidence": 46,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "LLDLL",
+      "awayForm": "WWWLW",
+      "avgGoals": 2.92,
+      "analysis": "Form: Genoa LLDLL , Monza WWWLW. Genoa average 0.94 goals scored and 1.69 conceded per game; Monza average 1.62 scored and 1.94 conceded. The Poisson model projects 1.28-1.64 expected goals and gives Away Win a %46 probability (most likely score 1 - 1, BTTS %58, Over 2.5 %56).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401875126",
+      "league_code": "ita.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 1",
+        "odds": "7.51"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 1",
+          "probability": 11,
+          "odds": "7.51",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 2",
+          "probability": 9,
+          "odds": "9.17",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 1",
+          "probability": 9,
+          "odds": "9.64",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 1",
+          "probability": 7,
+          "odds": "11.70",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401879177",
+      "league": "Premier League",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Brentford",
+      "sport": "FOOTBALL",
+      "date": "2027-01-05",
+      "time": "22:30",
+      "kickoff_utc": "2027-01-05T19:30:00Z",
+      "kickoff_timestamp": 1799177400,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "MEDIUM",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "2.09",
+        "confidence": 45,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "DWWLD",
+      "awayForm": "DLWDD",
+      "avgGoals": 2.35,
+      "analysis": "Form: Arsenal DWWLD , Brentford DLWDD. Arsenal average 1.71 goals scored and 0.88 conceded per game; Brentford average 1.71 scored and 1.00 conceded. The Poisson model projects 1.35-1.00 expected goals and gives Home Win a %45 probability (most likely score 1 - 1, BTTS %47, Over 2.5 %42).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401879177",
+      "league_code": "eng.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 1",
+        "odds": "6.60"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 1",
+          "probability": 13,
+          "odds": "6.60",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 0",
+          "probability": 13,
+          "odds": "6.63",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 1",
+          "probability": 10,
+          "odds": "8.89",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 0",
+          "probability": 10,
+          "odds": "8.93",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401879176",
+      "league": "Premier League",
+      "homeTeam": "Brighton & Hove Albion",
+      "awayTeam": "AFC Bournemouth",
+      "sport": "FOOTBALL",
+      "date": "2027-01-05",
+      "time": "22:30",
+      "kickoff_utc": "2027-01-05T19:30:00Z",
+      "kickoff_timestamp": 1799177400,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.25",
+        "confidence": 75,
+        "overUnder": "Over 2.5",
+        "btts": "No",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "DWWDW",
+      "awayForm": "LDLLL",
+      "avgGoals": 2.77,
+      "analysis": "Form: Brighton & Hove Albion DWWDW , AFC Bournemouth LDLLL. Brighton & Hove Albion average 2.06 goals scored and 0.67 conceded per game; AFC Bournemouth average 1.29 scored and 1.35 conceded. The Poisson model projects 2.20-0.58 expected goals and gives Home Win a %75 probability (most likely score 2 - 0, BTTS %39, Over 2.5 %52).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401879176",
+      "league_code": "eng.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "2 - 0",
+        "odds": "5.63"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "2 - 0",
+          "probability": 15,
+          "odds": "5.63",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 0",
+          "probability": 14,
+          "odds": "6.19",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "3 - 0",
+          "probability": 11,
+          "odds": "7.70",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 1",
+          "probability": 9,
+          "odds": "9.78",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401879174",
+      "league": "Premier League",
+      "homeTeam": "Everton",
+      "awayTeam": "Aston Villa",
+      "sport": "FOOTBALL",
+      "date": "2027-01-05",
+      "time": "22:30",
+      "kickoff_utc": "2027-01-05T19:30:00Z",
+      "kickoff_timestamp": 1799177400,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "MEDIUM",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "1.79",
+        "confidence": 52,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "DLLWL",
+      "awayForm": "WWWDD",
+      "avgGoals": 2.76,
+      "analysis": "Form: Everton DLLWL , Aston Villa WWWDD. Everton average 1.00 goals scored and 1.39 conceded per game; Aston Villa average 1.82 scored and 1.35 conceded. The Poisson model projects 1.07-1.69 expected goals and gives Away Win a %52 probability (most likely score 1 - 1, BTTS %54, Over 2.5 %52).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401879174",
+      "league_code": "eng.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 1",
+        "odds": "7.43"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 1",
+          "probability": 11,
+          "odds": "7.43",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 1",
+          "probability": 11,
+          "odds": "7.94",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 2",
+          "probability": 10,
+          "odds": "8.79",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 2",
+          "probability": 9,
+          "odds": "9.39",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401879169",
+      "league": "Premier League",
+      "homeTeam": "Nottingham Forest",
+      "awayTeam": "Hull City",
+      "sport": "FOOTBALL",
+      "date": "2027-01-05",
+      "time": "22:30",
+      "kickoff_utc": "2027-01-05T19:30:00Z",
+      "kickoff_timestamp": 1799177400,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Under 2.5",
+        "odds": "1.44",
+        "confidence": 64,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "LWDDD",
+      "awayForm": "LDLWW",
+      "avgGoals": 2.12,
+      "analysis": "Form: Nottingham Forest LWDDD , Hull City LDLWW. Nottingham Forest average 1.00 goals scored and 1.35 conceded per game; Hull City average 1.28 scored and 1.22 conceded. The Poisson model projects 0.97-1.15 expected goals and gives Under 2.5 a %64 probability (most likely score 0 - 1, BTTS %42, Over 2.5 %36).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401879169",
+      "league_code": "eng.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "0 - 1",
+        "odds": "6.13"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "0 - 1",
+          "probability": 14,
+          "odds": "6.13",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 1",
+          "probability": 13,
+          "odds": "6.35",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 0",
+          "probability": 12,
+          "odds": "7.08",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 0",
+          "probability": 12,
+          "odds": "7.33",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401878727",
+      "league": "Premier League",
+      "homeTeam": "Sunderland",
+      "awayTeam": "Liverpool",
+      "sport": "FOOTBALL",
+      "date": "2027-01-05",
+      "time": "23:15",
+      "kickoff_utc": "2027-01-05T20:15:00Z",
+      "kickoff_timestamp": 1799180100,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Under 2.5",
+        "odds": "1.45",
+        "confidence": 64,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "WDLDL",
+      "awayForm": "DWWDL",
+      "avgGoals": 2.13,
+      "analysis": "Form: Sunderland WDLDL , Liverpool DWWDL. Sunderland average 0.94 goals scored and 1.47 conceded per game; Liverpool average 1.41 scored and 1.00 conceded. The Poisson model projects 0.74-1.39 expected goals and gives Under 2.5 a %64 probability (most likely score 0 - 1, BTTS %39, Over 2.5 %36).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401878727",
+      "league_code": "eng.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "0 - 1",
+        "odds": "5.16"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "0 - 1",
+          "probability": 16,
+          "odds": "5.16",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 1",
+          "probability": 12,
+          "odds": "6.94",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 0",
+          "probability": 12,
+          "odds": "7.15",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 2",
+          "probability": 11,
+          "odds": "7.44",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401875070",
+      "league": "Serie A",
+      "homeTeam": "Juventus",
+      "awayTeam": "Torino",
+      "sport": "FOOTBALL",
+      "date": "2027-01-06",
+      "time": "14:30",
+      "kickoff_utc": "2027-01-06T11:30:00Z",
+      "kickoff_timestamp": 1799235000,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.53",
+        "confidence": 61,
+        "overUnder": "Over 2.5",
+        "btts": "No",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "WLWWW",
+      "awayForm": "WDDLL",
+      "avgGoals": 2.74,
+      "analysis": "Form: Juventus WLWWW , Torino WDDLL. Juventus average 1.69 goals scored and 1.06 conceded per game; Torino average 1.38 scored and 1.56 conceded. The Poisson model projects 1.86-0.87 expected goals and gives Home Win a %61 probability (most likely score 1 - 0, BTTS %49, Over 2.5 %52).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401875070",
+      "league_code": "ita.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 0",
+        "odds": "7.04"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 0",
+          "probability": 12,
+          "odds": "7.04",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 0",
+          "probability": 11,
+          "odds": "7.55",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 1",
+          "probability": 11,
+          "odds": "8.06",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 1",
+          "probability": 10,
+          "odds": "8.65",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401875087",
+      "league": "Serie A",
+      "homeTeam": "Frosinone",
+      "awayTeam": "Bologna",
+      "sport": "FOOTBALL",
+      "date": "2027-01-06",
+      "time": "17:00",
+      "kickoff_utc": "2027-01-06T14:00:00Z",
+      "kickoff_timestamp": 1799244000,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Over 2.5",
+        "odds": "1.38",
+        "confidence": 68,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "LWDWL",
+      "awayForm": "WWLWD",
+      "avgGoals": 3.48,
+      "analysis": "Form: Frosinone LWDWL , Bologna WWLWD. Frosinone average 2.31 goals scored and 2.00 conceded per game; Bologna average 1.38 scored and 1.12 conceded. The Poisson model projects 1.84-1.64 expected goals and gives Over 2.5 a %68 probability (most likely score 1 - 1, BTTS %68, Over 2.5 %68).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401875087",
+      "league_code": "ita.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 1",
+        "odds": "9.15"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 1",
+          "probability": 9,
+          "odds": "9.15",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 1",
+          "probability": 9,
+          "odds": "9.95",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 2",
+          "probability": 8,
+          "odds": "11.13",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 2",
+          "probability": 7,
+          "odds": "12.11",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401879175",
+      "league": "Premier League",
+      "homeTeam": "Crystal Palace",
+      "awayTeam": "Chelsea",
+      "sport": "FOOTBALL",
+      "date": "2027-01-06",
+      "time": "22:30",
+      "kickoff_utc": "2027-01-06T19:30:00Z",
+      "kickoff_timestamp": 1799263800,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Over 2.5",
+        "odds": "1.08",
+        "confidence": 86,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "DDWWD",
+      "awayForm": "WLDWW",
+      "avgGoals": 4.86,
+      "analysis": "Form: Crystal Palace DDWWD , Chelsea WLDWW. Crystal Palace average 1.35 goals scored and 2.29 conceded per game; Chelsea average 1.94 scored and 1.76 conceded. The Poisson model projects 1.89-2.97 expected goals and gives Over 2.5 a %86 probability (most likely score 1 - 2, BTTS %80, Over 2.5 %86).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401879175",
+      "league_code": "eng.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 2",
+        "odds": "13.09"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 2",
+          "probability": 6,
+          "odds": "13.09",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 3",
+          "probability": 6,
+          "odds": "13.21",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 2",
+          "probability": 6,
+          "odds": "13.89",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 3",
+          "probability": 6,
+          "odds": "14.01",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401879173",
+      "league": "Premier League",
+      "homeTeam": "Fulham",
+      "awayTeam": "Tottenham Hotspur",
+      "sport": "FOOTBALL",
+      "date": "2027-01-06",
+      "time": "22:30",
+      "kickoff_utc": "2027-01-06T19:30:00Z",
+      "kickoff_timestamp": 1799263800,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Under 2.5",
+        "odds": "1.28",
+        "confidence": 73,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "DLLDD",
+      "awayForm": "DWLLD",
+      "avgGoals": 1.82,
+      "analysis": "Form: Fulham DLLDD , Tottenham Hotspur DWLLD. Fulham average 0.88 goals scored and 1.59 conceded per game; Tottenham Hotspur average 1.06 scored and 1.00 conceded. The Poisson model projects 0.70-1.12 expected goals and gives Under 2.5 a %73 probability (most likely score 0 - 1, BTTS %34, Over 2.5 %27).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401879173",
+      "league_code": "eng.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "0 - 1",
+        "odds": "4.67"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "0 - 1",
+          "probability": 18,
+          "odds": "4.67",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 0",
+          "probability": 16,
+          "odds": "5.22",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 1",
+          "probability": 13,
+          "odds": "6.70",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 0",
+          "probability": 11,
+          "odds": "7.50",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401879172",
+      "league": "Premier League",
+      "homeTeam": "Ipswich Town",
+      "awayTeam": "Coventry City",
+      "sport": "FOOTBALL",
+      "date": "2027-01-06",
+      "time": "22:30",
+      "kickoff_utc": "2027-01-06T19:30:00Z",
+      "kickoff_timestamp": 1799263800,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Over 2.5",
+        "odds": "1.46",
+        "confidence": 64,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "DLLLL",
+      "awayForm": "LDLLW",
+      "avgGoals": 3.28,
+      "analysis": "Form: Ipswich Town DLLLL , Coventry City LDLLW. Ipswich Town average 1.06 goals scored and 2.06 conceded per game; Coventry City average 1.06 scored and 2.18 conceded. The Poisson model projects 1.82-1.46 expected goals and gives Over 2.5 a %64 probability (most likely score 1 - 1, BTTS %64, Over 2.5 %64).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401879172",
+      "league_code": "eng.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 1",
+        "odds": "8.49"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 1",
+          "probability": 10,
+          "odds": "8.49",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 1",
+          "probability": 9,
+          "odds": "9.33",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 2",
+          "probability": 7,
+          "odds": "11.66",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 0",
+          "probability": 7,
+          "odds": "12.35",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401879171",
+      "league": "Premier League",
+      "homeTeam": "Leeds United",
+      "awayTeam": "Manchester City",
+      "sport": "FOOTBALL",
+      "date": "2027-01-06",
+      "time": "23:15",
+      "kickoff_utc": "2027-01-06T20:15:00Z",
+      "kickoff_timestamp": 1799266500,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "MEDIUM",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.94",
+        "confidence": 48,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "WLWDW",
+      "awayForm": "DWWWD",
+      "avgGoals": 2.43,
+      "analysis": "Form: Leeds United WLWDW , Manchester City DWWWD. Leeds United average 1.50 goals scored and 0.78 conceded per game; Manchester City average 1.89 scored and 1.22 conceded. The Poisson model projects 1.45-0.98 expected goals and gives Home Win a %48 probability (most likely score 1 - 0, BTTS %48, Over 2.5 %44).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401879171",
+      "league_code": "eng.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 0",
+        "odds": "6.66"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 0",
+          "probability": 13,
+          "odds": "6.66",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 1",
+          "probability": 13,
+          "odds": "6.79",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 0",
+          "probability": 9,
+          "odds": "9.20",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 1",
+          "probability": 9,
+          "odds": "9.38",
           "result": "PENDING",
           "isCorrect": false
         }

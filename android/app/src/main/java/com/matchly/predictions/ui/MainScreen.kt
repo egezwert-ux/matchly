@@ -45,7 +45,7 @@ fun MainScreen(
     streakCount: Int = 0,
     matchOfTheDay: Match? = null,
     isVip: Boolean = false,
-    selectedDate: LocalDate = LocalDate.now(),
+    selectedDate: LocalDate = LocalDate.now(java.time.ZoneId.of("Europe/Istanbul")),
     onDateSelected: (LocalDate) -> Unit = {}
 ) {
     var selectedSport by remember { mutableStateOf<SportType?>(SportType.FOOTBALL) }
@@ -277,8 +277,8 @@ fun MatchCardCompact(match: Match, isUnlocked: Boolean, onClick: () -> Unit) {
 
 @Composable
 fun DateSelectorRowBar(selectedDate: LocalDate, onDateSelected: (LocalDate) -> Unit) {
-    val today = remember { LocalDate.now() }
-    val dates = remember { (-1..5).map { today.plusDays(it.toLong()) } }
+    val today = remember { LocalDate.now(java.time.ZoneId.of("Europe/Istanbul")) }
+    val dates = remember { (-1..7).map { today.plusDays(it.toLong()) } }
 
     LazyRow(
         modifier = Modifier.fillMaxWidth(),

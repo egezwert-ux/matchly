@@ -148,7 +148,7 @@ fun MatchlyApp(viewModel: MatchViewModel, onGoogleLogin: () -> Unit) {
                                 if (match != null) {
                                     val profile by viewModel.userProfile.collectAsState()
                                     val dailyFreeMatchDate by viewModel.dailyFreeMatchDate.collectAsState()
-                                val today = java.time.LocalDate.now().toString()
+                                val today = java.time.LocalDate.now(java.time.ZoneId.of("Europe/Istanbul")).toString()
                                 val dailyFreeUsed = dailyFreeMatchDate == today
 
                                 MatchDetailScreen(
