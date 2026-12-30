@@ -1,15 +1,27 @@
 {
   "version": "v2.4.0",
-  "updated_at": "2026-12-30T14:16:00.691227+00:00",
+  "updated_at": "2026-12-30T14:22:38.241697+00:00",
   "summary": "Daily AI Football Predictions · 48 matches",
   "ai": {
-    "provider": "yok (istatistik tabanli sablon analiz)",
-    "calls": 0,
-    "ok": 0,
-    "failed": 0,
-    "last_error": null,
-    "errors": [],
-    "models": []
+    "provider": "Gemini (gemini-2.5-flash)",
+    "calls": 7,
+    "ok": 3,
+    "failed": 4,
+    "last_error": "gemini gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=25)",
+    "errors": [
+      "gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+      "gemini gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+      "gemini gemini-3.7-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+      "gemini gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=25)",
+      "gemini gemini-flash-latest: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
+      "gemini gemini-3.7-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai"
+    ],
+    "models": [
+      "gemini-flash-latest",
+      "gemini-3.8-flash",
+      "gemini-3.7-flash",
+      "gemini-3.6-flash"
+    ]
   },
   "matches": [
     {
@@ -110,8 +122,8 @@
       "homeForm": "DDWWD",
       "awayForm": "LDLLL",
       "avgGoals": 3.43,
-      "analysis": "Form: Crystal Palace DDWWD , AFC Bournemouth LDLLL. Crystal Palace average 1.35 goals scored and 2.29 conceded per game; AFC Bournemouth average 1.29 scored and 1.35 conceded. The Poisson model projects 1.45-1.98 expected goals and gives Over 2.5 a %67 probability (most likely score 1 - 1, BTTS %66, Over 2.5 %67).",
-      "analysis_source": "model",
+      "analysis": "Despite Crystal Palace coming into the match undefeated in their recent run (DDWWD) compared to AFC Bournemouth's poor form (LDLLL), Palace's defense has conceded 2.29 goals per match this season. The Poisson model favors Bournemouth with a 50% win probability and expected goals of 1.98 to Palace's 1.45. An open encounter is projected with a 67% chance of Over 2.5 goals and a 66% probability of both teams scoring, despite 1-1 being the single most likely scoreline.",
+      "analysis_source": "ai",
       "result": {
         "finalScore": "",
         "isCorrect": null
@@ -181,8 +193,8 @@
       "homeForm": "DLLDD",
       "awayForm": "DWWLD",
       "avgGoals": 2.42,
-      "analysis": "Form: Fulham DLLDD , Arsenal DWWLD. Fulham average 0.88 goals scored and 1.59 conceded per game; Arsenal average 1.71 scored and 0.88 conceded. The Poisson model projects 0.61-1.81 expected goals and gives Away Win a %66 probability (most likely score 0 - 1, BTTS %38, Over 2.5 %44).",
-      "analysis_source": "model",
+      "analysis": "Arsenal enter this Premier League clash averaging 1.71 goals scored and 0.88 conceded per match, while Fulham struggle with a 0.88 scoring average and a winless recent form of DLLDD. The Poisson model strongly favors an away victory with a 66% probability and expected goals of 1.81 for Arsenal compared to 0.61 for Fulham. With Both Teams to Score at just 38% and Over 2.5 goals at 44%, a tight 0-1 win for Arsenal stands out as the most likely scoreline.",
+      "analysis_source": "ai",
       "result": {
         "finalScore": "",
         "isCorrect": null
@@ -252,8 +264,8 @@
       "homeForm": "WLLDW",
       "awayForm": "WDLDL",
       "avgGoals": 2.86,
-      "analysis": "Form: Manchester United WLLDW , Sunderland WDLDL. Manchester United average 1.35 goals scored and 2.06 conceded per game; Sunderland average 0.94 scored and 1.47 conceded. The Poisson model projects 1.57-1.29 expected goals and gives Home Win a %44 probability (most likely score 1 - 1, BTTS %57, Over 2.5 %55).",
-      "analysis_source": "model",
+      "analysis": "Manchester United enter this fixture with a recent form of WLLDW, averaging 1.35 goals scored and 2.06 conceded per match, compared to Sunderland's WDLDL record and averages of 0.94 scored and 1.47 conceded. The Poisson model projects expected goals at 1.57 to 1.29 in favor of the hosts, indicating a 57% probability of both teams scoring and a 55% chance of over 2.5 goals. Manchester United hold a 44% home win probability as the model's pick, though a 1-1 outcome remains the most likely scoreline alongside a 25% draw and 31% away win chance.",
+      "analysis_source": "ai",
       "result": {
         "finalScore": "",
         "isCorrect": null

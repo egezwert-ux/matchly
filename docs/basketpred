@@ -1,15 +1,27 @@
 {
   "version": "v2.4.0",
-  "updated_at": "2026-12-30T14:16:00.691227+00:00",
+  "updated_at": "2026-12-30T14:22:38.241697+00:00",
   "summary": "Daily AI Basketball Predictions · 20 matches",
   "ai": {
-    "provider": "yok (istatistik tabanli sablon analiz)",
-    "calls": 0,
-    "ok": 0,
-    "failed": 0,
-    "last_error": null,
-    "errors": [],
-    "models": []
+    "provider": "Gemini (gemini-2.5-flash)",
+    "calls": 7,
+    "ok": 3,
+    "failed": 4,
+    "last_error": "gemini gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=25)",
+    "errors": [
+      "gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+      "gemini gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+      "gemini gemini-3.7-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+      "gemini gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=25)",
+      "gemini gemini-flash-latest: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
+      "gemini gemini-3.7-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai"
+    ],
+    "models": [
+      "gemini-flash-latest",
+      "gemini-3.8-flash",
+      "gemini-3.7-flash",
+      "gemini-3.6-flash"
+    ]
   },
   "matches": [
     {
