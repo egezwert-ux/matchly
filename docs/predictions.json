@@ -1,20 +1,20 @@
 {
   "version": "v2.4.0",
-  "updated_at": "2026-12-30T14:31:01.785704+00:00",
+  "updated_at": "2026-12-30T14:39:54.470607+00:00",
   "summary": "Daily AI Football Predictions · 48 matches",
   "ai": {
     "provider": "Gemini (gemini-2.5-flash)",
-    "calls": 6,
+    "calls": 7,
     "ok": 2,
-    "failed": 4,
+    "failed": 5,
     "last_error": "gemini gemini-3.7-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
     "errors": [
-      "gemini gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=25)",
-      "gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=25)",
-      "gemini gemini-3.7-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
-      "gemini gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=25)",
-      "gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
-      "gemini gemini-3.8-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai"
+      "gemini gemini-flash-latest: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
+      "gemini gemini-3.8-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
+      "gemini gemini-3.7-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
+      "gemini gemini-3.6-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+      "gemini gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)",
+      "gemini gemini-3.6-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai"
     ],
     "model_ok": {
       "gemini-3.6-flash": 2
@@ -480,8 +480,8 @@
       "homeForm": "DLLLL",
       "awayForm": "WLDWW",
       "avgGoals": 4.14,
-      "analysis": "Form: Ipswich Town DLLLL , Chelsea WLDWW. Ipswich Town average 1.06 goals scored and 2.06 conceded per game; Chelsea average 1.94 scored and 1.76 conceded. The Poisson model projects 1.48-2.67 expected goals and gives Over 2.5 a %78 probability (most likely score 1 - 2, BTTS %72, Over 2.5 %78).",
-      "analysis_source": "model",
+      "analysis": "Chelsea enter this Premier League fixture as 63% favorites given their recent form (WLDWW), while Ipswich Town struggle following four losses in their last five matches (DLLLL) and an average of 2.06 goals conceded per game. With expected goals standing at 1.48 for Ipswich and 2.67 for Chelsea, the statistical model heavily favors a high-scoring match, citing a 78% probability for Over 2.5 goals and a 72% chance of both teams scoring. Overall, the data points toward an open contest with 1-2 standing as the single most likely scoreline.",
+      "analysis_source": "ai",
       "result": {
         "finalScore": "",
         "isCorrect": null
@@ -622,8 +622,8 @@
       "homeForm": "WDDWW",
       "awayForm": "LLWLL",
       "avgGoals": 4.0,
-      "analysis": "Form: Al Kholood WDDWW , Al Hazem LLWLL. Al Kholood average 1.69 goals scored and 2.00 conceded per game; Al Hazem average 1.38 scored and 1.94 conceded. The Poisson model projects 2.34-1.66 expected goals and gives Over 2.5 a %76 probability (most likely score 2 - 1, BTTS %73, Over 2.5 %76).",
-      "analysis_source": "model",
+      "analysis": "Al Kholood come into this fixture in strong form (WDDWW) compared to Al Hazem's recent struggles (LLWLL), backed by season scoring averages of 1.69 and 1.38 goals per match, respectively. Given that both teams concede frequently—2.00 goals per match for Al Kholood and 1.94 for Al Hazem—the Poisson model projects an open game with expected goals of 2.34 to 1.66 and a 76% probability for Over 2.5 goals. Overall, Al Kholood hold a 53% win probability, with a 2-1 home victory cited as the most likely scoreline alongside a 73% chance of both teams finding the net.",
+      "analysis_source": "ai",
       "result": {
         "finalScore": "",
         "isCorrect": null
