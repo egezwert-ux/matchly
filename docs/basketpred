@@ -1,13 +1,13 @@
 {
   "version": "v2.4.0",
-  "updated_at": "2026-12-30T13:45:54.800456+00:00",
+  "updated_at": "2026-12-30T14:13:07.987511+00:00",
   "summary": "Daily AI Basketball Predictions · 20 matches",
   "ai": {
     "provider": "Gemini (gemini-2.5-flash)",
     "calls": 3,
     "ok": 0,
     "failed": 3,
-    "last_error": "gemini gemini-flash-latest: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent"
+    "last_error": "gemini 429 kota limiti"
   },
   "matches": [
     {
