@@ -99,6 +99,8 @@ data class Match(
     val correctScoreOptions: List<CorrectScoreOption>? = null,
     val homeForm: String = "",
     val awayForm: String = "",
+    val homeLogo: String = "",
+    val awayLogo: String = "",
     val avgGoals: Double = 0.0,
     val usersPickedPercent: Int = 50,
     val analysis: String = "",

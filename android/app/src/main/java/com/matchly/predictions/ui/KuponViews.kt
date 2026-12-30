@@ -23,6 +23,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.layout.ContentScale
+import coil.compose.AsyncImage
 import com.matchly.predictions.R
 import com.matchly.predictions.data.model.KuponItem
 import com.matchly.predictions.data.model.Match
@@ -130,7 +132,7 @@ fun MatchCardBettingPro(
                 // Takımlar (Matchup Row) + form seridi (W/D/L)
                 Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
-                        TeamAvatar(name = match.home_team, color = sportColor)
+                        TeamAvatar(name = match.home_team, color = sportColor, logoUrl = match.homeLogo)
                         Spacer(modifier = Modifier.width(12.dp))
                         Column(modifier = Modifier.weight(1f)) {
                             Text(match.home_team, color = Color.White, fontWeight = FontWeight.Black, fontSize = 16.sp, maxLines = 1)
@@ -138,7 +140,7 @@ fun MatchCardBettingPro(
                         }
                     }
                     Row(verticalAlignment = Alignment.CenterVertically) {
-                        TeamAvatar(name = match.away_team, color = Color(0xFF3B82F6))
+                        TeamAvatar(name = match.away_team, color = Color(0xFF3B82F6), logoUrl = match.awayLogo)
                         Spacer(modifier = Modifier.width(12.dp))
                         Column(modifier = Modifier.weight(1f)) {
                             Text(match.away_team, color = Color.White, fontWeight = FontWeight.Black, fontSize = 16.sp, maxLines = 1)
@@ -254,7 +256,7 @@ fun FormBadges(form: String, modifier: Modifier = Modifier) {
 }
 
 @Composable
-fun TeamAvatar(name: String, color: Color) {
+fun TeamAvatar(name: String, color: Color, logoUrl: String = "") {
     val initial = name.firstOrNull()?.uppercase() ?: "T"
     Box(
         modifier = Modifier
@@ -263,7 +265,16 @@ fun TeamAvatar(name: String, color: Color) {
             .border(1.dp, color.copy(alpha = 0.5f), CircleShape),
         contentAlignment = Alignment.Center
     ) {
-        Text(initial, color = Color.White, fontWeight = FontWeight.Black, fontSize = 11.sp)
+        if (logoUrl.isNotBlank()) {
+            AsyncImage(
+                model = logoUrl,
+                contentDescription = name,
+                modifier = Modifier.fillMaxSize().clip(CircleShape),
+                contentScale = ContentScale.Fit
+            )
+        } else {
+            Text(initial, color = Color.White, fontWeight = FontWeight.Black, fontSize = 11.sp)
+        }
     }
 }
 

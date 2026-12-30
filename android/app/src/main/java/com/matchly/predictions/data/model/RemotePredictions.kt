@@ -62,6 +62,8 @@ data class MatchPrediction(
     val correctScoreOptions: List<CorrectScoreOptionDetail>? = null,
     val homeForm: String? = null,
     val awayForm: String? = null,
+    val homeLogo: String? = null,
+    val awayLogo: String? = null,
     val analysis: String? = null,
     val kickoff_utc: String? = null,
     val avgGoals: Double? = null,

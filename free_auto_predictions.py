@@ -48,10 +48,10 @@ HEADERS = {"User-Agent": "Mozilla/5.0", "Accept": "application/json"}
 TIMEOUT = 20
 
 DAYS_AHEAD = 7          # bugun .. +7 gun (TR takvimi)
-MAX_FOOTBALL = 48       # gunluk AI cagrisini sinirli tutmak icin ust limit
-MAX_BASKETBALL = 20
-PER_DAY_FOOTBALL = 8
-PER_DAY_BASKETBALL = 3
+MAX_FOOTBALL = 80       # toplam futbol ust limiti (AI sadece AI_MAX_CALLS kadarina cagrilir)
+MAX_BASKETBALL = 35
+PER_DAY_FOOTBALL = 14
+PER_DAY_BASKETBALL = 6
 AI_MAX_CALLS = 30       # calisma basina yeni AI cagrisi ust limiti (ucretsiz kota korumasi)
 AI_DELAY = 6.0          # Gemini ucretsiz katman RPM siniri icin istekler arasi bekleme
 AI_MAX_SECONDS = 600    # AI icin toplam sure butcesi; asilirsa kalan maclar modele duser (workflow tikanmasin)

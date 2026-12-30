@@ -203,6 +203,8 @@ object PredictionRepository {
                 analysis = remote.analysis ?: "",
                 homeForm = remote.homeForm ?: "",
                 awayForm = remote.awayForm ?: "",
+                homeLogo = remote.homeLogo ?: "",
+                awayLogo = remote.awayLogo ?: "",
                 avgGoals = remote.avgGoals ?: 0.0,
                 kickoff_utc = remote.kickoff_utc ?: "",
                 credit_cost = remote.credit_cost ?: 20,

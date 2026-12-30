@@ -107,6 +107,7 @@ dependencies {
     implementation("androidx.datastore:datastore-preferences:1.1.1")
     implementation("com.valentinilk.shimmer:compose-shimmer:1.3.1")
     implementation("com.airbnb.android:lottie-compose:6.6.0")
+    implementation("io.coil-kt:coil-compose:2.7.0")
     implementation("com.onesignal:OneSignal:5.9.1")
     implementation("com.github.PhilJay:MPAndroidChart:3.1.0")
 
