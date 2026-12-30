@@ -1,237 +1,30 @@
 {
   "version": "v2.4.0",
-  "updated_at": "2026-12-30T21:37:35.688721+00:00",
-  "summary": "Daily AI Football Predictions · 78 matches",
+  "updated_at": "2026-12-30T23:17:31.473844+00:00",
+  "summary": "Daily AI Football Predictions · 75 matches",
   "ai": {
-    "provider": "yok (istatistik tabanli sablon analiz)",
-    "calls": 0,
+    "provider": "Gemini (gemini-2.5-flash)",
+    "calls": 3,
     "ok": 0,
-    "failed": 0,
-    "last_error": null,
-    "errors": [],
+    "failed": 3,
+    "last_error": "gemini gemini-3.6-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
+    "errors": [
+      "gemini gemini-flash-latest: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
+      "gemini gemini-3.8-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
+      "gemini gemini-3.7-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
+      "gemini gemini-3.6-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
+      "gemini gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)",
+      "gemini gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)"
+    ],
     "model_ok": {},
-    "models": []
+    "models": [
+      "gemini-flash-latest",
+      "gemini-3.8-flash",
+      "gemini-3.7-flash",
+      "gemini-3.6-flash"
+    ]
   },
   "matches": [
-    {
-      "id": "espn_401900844",
-      "league": "Saudi Pro League",
-      "homeTeam": "Al Ettifaq",
-      "awayTeam": "Al Fayha",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png",
-      "sport": "FOOTBALL",
-      "date": "2026-12-31",
-      "time": "16:10",
-      "kickoff_utc": "2026-12-31T13:10:00Z",
-      "kickoff_timestamp": 1798722600,
-      "status": "PENDING",
-      "access_type": "CREDIT",
-      "riskLevel": "MEDIUM",
-      "isMatchOfTheDay": false,
-      "credit_cost": 20,
-      "prediction": {
-        "mainPick": "Home Win",
-        "odds": "1.96",
-        "confidence": 47,
-        "overUnder": "Over 2.5",
-        "btts": "Yes",
-        "card": "",
-        "corner": ""
-      },
-      "homeForm": "LWLLD",
-      "awayForm": "LDWLW",
-      "avgGoals": 3.02,
-      "analysis": "Form: Al Ettifaq LWLLD , Al Fayha LDWLW. Al Ettifaq average 1.38 goals scored and 1.56 conceded per game; Al Fayha average 1.38 scored and 1.75 conceded. The Poisson model projects 1.72-1.30 expected goals and gives Home Win a %47 probability (most likely score 1 - 1, BTTS %60, Over 2.5 %58). Head-to-head: 1 meeting(s) between Al Ettifaq and Al Fayha (home wins 1, away wins 0, draws 0).",
-      "analysis_source": "model",
-      "result": {
-        "finalScore": "",
-        "isCorrect": null
-      },
-      "espn_id": "401900844",
-      "league_code": "ksa.1",
-      "sport_code": "soccer",
-      "predictedScore": {
-        "score": "1 - 1",
-        "odds": "7.79"
-      },
-      "correctScoreOptions": [
-        {
-          "score": "1 - 1",
-          "probability": 11,
-          "odds": "7.79",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "2 - 1",
-          "probability": 9,
-          "odds": "9.05",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "1 - 0",
-          "probability": 8,
-          "odds": "10.12",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "2 - 0",
-          "probability": 7,
-          "odds": "11.76",
-          "result": "PENDING",
-          "isCorrect": false
-        }
-      ]
-    },
-    {
-      "id": "espn_401900842",
-      "league": "Saudi Pro League",
-      "homeTeam": "Al Kholood",
-      "awayTeam": "Al Hazem",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png",
-      "sport": "FOOTBALL",
-      "date": "2026-12-31",
-      "time": "18:10",
-      "kickoff_utc": "2026-12-31T15:10:00Z",
-      "kickoff_timestamp": 1798729800,
-      "status": "PENDING",
-      "access_type": "FREE",
-      "riskLevel": "LOW",
-      "isMatchOfTheDay": true,
-      "credit_cost": 20,
-      "prediction": {
-        "mainPick": "Over 2.5",
-        "odds": "1.22",
-        "confidence": 76,
-        "overUnder": "Over 2.5",
-        "btts": "Yes",
-        "card": "",
-        "corner": ""
-      },
-      "homeForm": "WDDWW",
-      "awayForm": "LLWLL",
-      "avgGoals": 4.0,
-      "analysis": "Form: Al Kholood WDDWW , Al Hazem LLWLL. Al Kholood average 1.69 goals scored and 2.00 conceded per game; Al Hazem average 1.38 scored and 1.94 conceded. The Poisson model projects 2.34-1.66 expected goals and gives Over 2.5 a %76 probability (most likely score 2 - 1, BTTS %73, Over 2.5 %76). Head-to-head: 1 meeting(s) between Al Kholood and Al Hazem (home wins 1, away wins 0, draws 0).",
-      "analysis_source": "model",
-      "result": {
-        "finalScore": "",
-        "isCorrect": null
-      },
-      "espn_id": "401900842",
-      "league_code": "ksa.1",
-      "sport_code": "soccer",
-      "predictedScore": {
-        "score": "2 - 1",
-        "odds": "10.21"
-      },
-      "correctScoreOptions": [
-        {
-          "score": "2 - 1",
-          "probability": 8,
-          "odds": "10.21",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "1 - 1",
-          "probability": 7,
-          "odds": "11.94",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "2 - 2",
-          "probability": 7,
-          "odds": "12.28",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "3 - 1",
-          "probability": 6,
-          "odds": "13.10",
-          "result": "PENDING",
-          "isCorrect": false
-        }
-      ]
-    },
-    {
-      "id": "espn_401900843",
-      "league": "Saudi Pro League",
-      "homeTeam": "Al Ittihad",
-      "awayTeam": "Al Taawoun",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png",
-      "sport": "FOOTBALL",
-      "date": "2026-12-31",
-      "time": "20:00",
-      "kickoff_utc": "2026-12-31T17:00:00Z",
-      "kickoff_timestamp": 1798736400,
-      "status": "PENDING",
-      "access_type": "CREDIT",
-      "riskLevel": "LOW",
-      "isMatchOfTheDay": false,
-      "credit_cost": 20,
-      "prediction": {
-        "mainPick": "Home Win",
-        "odds": "1.23",
-        "confidence": 75,
-        "overUnder": "Under 2.5",
-        "btts": "No",
-        "card": "",
-        "corner": ""
-      },
-      "homeForm": "DWDLD",
-      "awayForm": "WDWWL",
-      "avgGoals": 2.55,
-      "analysis": "Form: Al Ittihad DWDLD , Al Taawoun WDWWL. Al Ittihad average 1.94 goals scored and 1.12 conceded per game; Al Taawoun average 0.69 scored and 1.50 conceded. The Poisson model projects 2.08-0.47 expected goals and gives Home Win a %75 probability (most likely score 2 - 0, BTTS %33, Over 2.5 %47). Head-to-head: 1 meeting(s) between Al Ittihad and Al Taawoun (home wins 1, away wins 0, draws 0).",
-      "analysis_source": "model",
-      "result": {
-        "finalScore": "",
-        "isCorrect": null
-      },
-      "espn_id": "401900843",
-      "league_code": "ksa.1",
-      "sport_code": "soccer",
-      "predictedScore": {
-        "score": "2 - 0",
-        "odds": "5.02"
-      },
-      "correctScoreOptions": [
-        {
-          "score": "2 - 0",
-          "probability": 17,
-          "odds": "5.02",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "1 - 0",
-          "probability": 16,
-          "odds": "5.22",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "3 - 0",
-          "probability": 12,
-          "odds": "7.24",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "2 - 1",
-          "probability": 8,
-          "odds": "10.73",
-          "result": "PENDING",
-          "isCorrect": false
-        }
-      ]
-    },
     {
       "id": "espn_401879660",
       "league": "Championship",
@@ -1200,7 +993,7 @@
       "credit_cost": 20,
       "prediction": {
         "mainPick": "Home Win",
-        "odds": "1.43",
+        "odds": "1.44",
         "confidence": 65,
         "overUnder": "Under 2.5",
         "btts": "No",
@@ -1209,8 +1002,8 @@
       },
       "homeForm": "WLWDW",
       "awayForm": "DLLWL",
-      "avgGoals": 2.16,
-      "analysis": "Form: Leeds United WLWDW , Everton DLLWL. Leeds United average 1.50 goals scored and 0.78 conceded per game; Everton average 1.00 scored and 1.39 conceded. The Poisson model projects 1.64-0.52 expected goals and gives Home Win a %65 probability (most likely score 1 - 0, BTTS %33, Over 2.5 %37). Head-to-head: 1 meeting(s) between Leeds United and Everton (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 2.14,
+      "analysis": "Form: Leeds United WLWDW , Everton DLLWL. Leeds United average 1.50 goals scored and 0.78 conceded per game; Everton average 1.00 scored and 1.39 conceded. The Poisson model projects 1.62-0.51 expected goals and gives Home Win a %65 probability (most likely score 1 - 0, BTTS %32, Over 2.5 %36). Head-to-head: 1 meeting(s) between Leeds United and Everton (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -1221,34 +1014,34 @@
       "sport_code": "soccer",
       "predictedScore": {
         "score": "1 - 0",
-        "odds": "4.49"
+        "odds": "4.43"
       },
       "correctScoreOptions": [
         {
           "score": "1 - 0",
           "probability": 19,
-          "odds": "4.49",
+          "odds": "4.43",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "2 - 0",
           "probability": 16,
-          "odds": "5.47",
+          "odds": "5.46",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "0 - 0",
           "probability": 12,
-          "odds": "7.37",
+          "odds": "7.20",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "1 - 1",
           "probability": 10,
-          "odds": "8.66",
+          "odds": "8.65",
           "result": "PENDING",
           "isCorrect": false
         }
@@ -1355,8 +1148,8 @@
       },
       "homeForm": "DWWDW",
       "awayForm": "WWLLD",
-      "avgGoals": 3.77,
-      "analysis": "Form: Brighton & Hove Albion DWWDW , Manchester United WWLLD. Brighton & Hove Albion average 2.06 goals scored and 0.67 conceded per game; Manchester United average 1.39 scored and 1.94 conceded. The Poisson model projects 3.15-0.62 expected goals and gives Home Win a %86 probability (most likely score 3 - 0, BTTS %44, Over 2.5 %72). Head-to-head: 1 meeting(s) between Brighton & Hove Albion and Manchester United (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 3.73,
+      "analysis": "Form: Brighton & Hove Albion DWWDW , Manchester United WWLLD. Brighton & Hove Albion average 2.06 goals scored and 0.67 conceded per game; Manchester United average 1.39 scored and 1.94 conceded. The Poisson model projects 3.12-0.61 expected goals and gives Home Win a %86 probability (most likely score 3 - 0, BTTS %44, Over 2.5 %72). Head-to-head: 1 meeting(s) between Brighton & Hove Albion and Manchester United (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -1367,34 +1160,34 @@
       "sport_code": "soccer",
       "predictedScore": {
         "score": "3 - 0",
-        "odds": "7.02"
+        "odds": "6.97"
       },
       "correctScoreOptions": [
         {
           "score": "3 - 0",
           "probability": 12,
-          "odds": "7.02",
+          "odds": "6.97",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "2 - 0",
           "probability": 12,
-          "odds": "7.37",
+          "odds": "7.23",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "4 - 0",
           "probability": 10,
-          "odds": "8.92",
+          "odds": "8.94",
           "result": "PENDING",
           "isCorrect": false
         },
         {
-          "score": "3 - 1",
-          "probability": 7,
-          "odds": "11.38",
+          "score": "1 - 0",
+          "probability": 8,
+          "odds": "11.27",
           "result": "PENDING",
           "isCorrect": false
         }
@@ -1638,17 +1431,17 @@
       "credit_cost": 20,
       "prediction": {
         "mainPick": "Home Win",
-        "odds": "1.13",
-        "confidence": 82,
+        "odds": "1.10",
+        "confidence": 84,
         "overUnder": "Over 2.5",
         "btts": "No",
         "card": "",
         "corner": ""
       },
       "homeForm": "WDWWL",
-      "awayForm": "DLLLL",
-      "avgGoals": 3.42,
-      "analysis": "Form: Arsenal WDWWL , Ipswich Town DLLLL. Arsenal average 1.72 goals scored and 0.89 conceded per game; Ipswich Town average 1.06 scored and 2.06 conceded. The Poisson model projects 2.79-0.63 expected goals and gives Home Win a %82 probability (most likely score 2 - 0, BTTS %44, Over 2.5 %66). Head-to-head: 1 meeting(s) between Arsenal and Ipswich Town (home wins 1, away wins 0, draws 0).",
+      "awayForm": "LDLLL",
+      "avgGoals": 3.49,
+      "analysis": "Form: Arsenal WDWWL , Ipswich Town LDLLL. Arsenal average 1.72 goals scored and 0.89 conceded per game; Ipswich Town average 1.00 scored and 2.17 conceded. The Poisson model projects 2.91-0.59 expected goals and gives Home Win a %84 probability (most likely score 2 - 0, BTTS %42, Over 2.5 %68). Head-to-head: 1 meeting(s) between Arsenal and Ipswich Town (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -1659,34 +1452,34 @@
       "sport_code": "soccer",
       "predictedScore": {
         "score": "2 - 0",
-        "odds": "6.65"
+        "odds": "6.60"
       },
       "correctScoreOptions": [
         {
           "score": "2 - 0",
           "probability": 13,
-          "odds": "6.65",
+          "odds": "6.60",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "3 - 0",
           "probability": 12,
-          "odds": "7.14",
+          "odds": "6.80",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "4 - 0",
+          "probability": 9,
+          "odds": "9.36",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "1 - 0",
           "probability": 9,
-          "odds": "9.29",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "4 - 0",
-          "probability": 8,
-          "odds": "10.22",
+          "odds": "9.59",
           "result": "PENDING",
           "isCorrect": false
         }
@@ -1720,8 +1513,8 @@
       },
       "homeForm": "WDLWD",
       "awayForm": "LDDWW",
-      "avgGoals": 4.04,
-      "analysis": "Form: Brentford WDLWD , Crystal Palace LDDWW. Brentford average 1.78 goals scored and 1.00 conceded per game; Crystal Palace average 1.28 scored and 2.28 conceded. The Poisson model projects 3.19-0.85 expected goals and gives Home Win a %82 probability (most likely score 3 - 0, BTTS %55, Over 2.5 %77). Head-to-head: 1 meeting(s) between Brentford and Crystal Palace (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 4.0,
+      "analysis": "Form: Brentford WDLWD , Crystal Palace LDDWW. Brentford average 1.78 goals scored and 1.00 conceded per game; Crystal Palace average 1.28 scored and 2.28 conceded. The Poisson model projects 3.16-0.84 expected goals and gives Home Win a %82 probability (most likely score 3 - 0, BTTS %54, Over 2.5 %76). Head-to-head: 1 meeting(s) between Brentford and Crystal Palace (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -1732,20 +1525,20 @@
       "sport_code": "soccer",
       "predictedScore": {
         "score": "3 - 0",
-        "odds": "8.89"
+        "odds": "8.80"
       },
       "correctScoreOptions": [
         {
           "score": "3 - 0",
           "probability": 10,
-          "odds": "8.89",
+          "odds": "8.80",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "2 - 0",
           "probability": 9,
-          "odds": "9.45",
+          "odds": "9.25",
           "result": "PENDING",
           "isCorrect": false
         },
@@ -1759,7 +1552,7 @@
         {
           "score": "2 - 1",
           "probability": 8,
-          "odds": "11.11",
+          "odds": "10.99",
           "result": "PENDING",
           "isCorrect": false
         }
@@ -1784,17 +1577,17 @@
       "credit_cost": 20,
       "prediction": {
         "mainPick": "Home Win",
-        "odds": "1.22",
-        "confidence": 76,
+        "odds": "1.16",
+        "confidence": 80,
         "overUnder": "Over 2.5",
         "btts": "No",
         "card": "",
         "corner": ""
       },
-      "homeForm": "DWWDL",
+      "homeForm": "WDWWD",
       "awayForm": "LLDLL",
-      "avgGoals": 3.18,
-      "analysis": "Form: Liverpool DWWDL , Coventry City LLDLL. Liverpool average 1.41 goals scored and 1.00 conceded per game; Coventry City average 1.06 scored and 2.22 conceded. The Poisson model projects 2.47-0.70 expected goals and gives Home Win a %76 probability (most likely score 2 - 0, BTTS %46, Over 2.5 %61). Head-to-head: 1 meeting(s) between Liverpool and Coventry City (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 3.53,
+      "analysis": "Form: Liverpool WDWWD , Coventry City LLDLL. Liverpool average 1.61 goals scored and 1.06 conceded per game; Coventry City average 1.06 scored and 2.22 conceded. The Poisson model projects 2.79-0.73 expected goals and gives Home Win a %80 probability (most likely score 2 - 0, BTTS %49, Over 2.5 %68). Head-to-head: 1 meeting(s) between Liverpool and Coventry City (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -1805,34 +1598,34 @@
       "sport_code": "soccer",
       "predictedScore": {
         "score": "2 - 0",
-        "odds": "6.65"
+        "odds": "7.39"
       },
       "correctScoreOptions": [
         {
           "score": "2 - 0",
-          "probability": 13,
-          "odds": "6.65",
+          "probability": 11,
+          "odds": "7.39",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "3 - 0",
           "probability": 11,
-          "odds": "8.07",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "1 - 0",
-          "probability": 10,
-          "odds": "8.22",
+          "odds": "7.95",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "2 - 1",
-          "probability": 9,
-          "odds": "9.46",
+          "probability": 8,
+          "odds": "10.07",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 0",
+          "probability": 8,
+          "odds": "10.32",
           "result": "PENDING",
           "isCorrect": false
         }
@@ -1857,8 +1650,8 @@
       "credit_cost": 20,
       "prediction": {
         "mainPick": "Under 2.5",
-        "odds": "1.47",
-        "confidence": 63,
+        "odds": "1.46",
+        "confidence": 64,
         "overUnder": "Under 2.5",
         "btts": "No",
         "card": "",
@@ -1866,8 +1659,8 @@
       },
       "homeForm": "DLWDD",
       "awayForm": "LLLLD",
-      "avgGoals": 2.16,
-      "analysis": "Form: Nottingham Forest DLWDD , Fulham LLLLD. Nottingham Forest average 1.06 goals scored and 1.39 conceded per game; Fulham average 0.89 scored and 1.61 conceded. The Poisson model projects 1.34-0.82 expected goals and gives Under 2.5 a %63 probability (most likely score 1 - 0, BTTS %41, Over 2.5 %37). Head-to-head: 1 meeting(s) between Nottingham Forest and Fulham (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 2.14,
+      "analysis": "Form: Nottingham Forest DLWDD , Fulham LLLLD. Nottingham Forest average 1.06 goals scored and 1.39 conceded per game; Fulham average 0.89 scored and 1.61 conceded. The Poisson model projects 1.33-0.81 expected goals and gives Under 2.5 a %64 probability (most likely score 1 - 0, BTTS %41, Over 2.5 %36). Head-to-head: 1 meeting(s) between Nottingham Forest and Fulham (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -1878,34 +1671,34 @@
       "sport_code": "soccer",
       "predictedScore": {
         "score": "1 - 0",
-        "odds": "5.51"
+        "odds": "5.45"
       },
       "correctScoreOptions": [
         {
           "score": "1 - 0",
-          "probability": 15,
-          "odds": "5.51",
+          "probability": 16,
+          "odds": "5.45",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "1 - 1",
           "probability": 13,
-          "odds": "6.70",
+          "odds": "6.69",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "0 - 0",
           "probability": 12,
-          "odds": "7.39",
+          "odds": "7.22",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "2 - 0",
           "probability": 10,
-          "odds": "8.23",
+          "odds": "8.22",
           "result": "PENDING",
           "isCorrect": false
         }
@@ -1930,8 +1723,8 @@
       "credit_cost": 20,
       "prediction": {
         "mainPick": "Under 2.5",
-        "odds": "1.45",
-        "confidence": 64,
+        "odds": "1.44",
+        "confidence": 65,
         "overUnder": "Under 2.5",
         "btts": "No",
         "card": "",
@@ -1939,8 +1732,8 @@
       },
       "homeForm": "LWDLD",
       "awayForm": "LDLWW",
-      "avgGoals": 2.13,
-      "analysis": "Form: Sunderland LWDLD , Hull City LDLWW. Sunderland average 0.89 goals scored and 1.50 conceded per game; Hull City average 1.28 scored and 1.22 conceded. The Poisson model projects 0.86-1.28 expected goals and gives Under 2.5 a %64 probability (most likely score 0 - 1, BTTS %41, Over 2.5 %36). Head-to-head: 1 meeting(s) between Sunderland and Hull City (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 2.11,
+      "analysis": "Form: Sunderland LWDLD , Hull City LDLWW. Sunderland average 0.89 goals scored and 1.50 conceded per game; Hull City average 1.28 scored and 1.22 conceded. The Poisson model projects 0.85-1.26 expected goals and gives Under 2.5 a %65 probability (most likely score 0 - 1, BTTS %41, Over 2.5 %35). Head-to-head: 1 meeting(s) between Sunderland and Hull City (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -1951,34 +1744,34 @@
       "sport_code": "soccer",
       "predictedScore": {
         "score": "0 - 1",
-        "odds": "5.62"
+        "odds": "5.55"
       },
       "correctScoreOptions": [
         {
           "score": "0 - 1",
           "probability": 15,
-          "odds": "5.62",
+          "odds": "5.55",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "1 - 1",
           "probability": 13,
-          "odds": "6.56",
+          "odds": "6.55",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "0 - 0",
           "probability": 12,
-          "odds": "7.17",
+          "odds": "7.01",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "1 - 0",
           "probability": 10,
-          "odds": "8.38",
+          "odds": "8.28",
           "result": "PENDING",
           "isCorrect": false
         }
@@ -2075,18 +1868,18 @@
       "isMatchOfTheDay": false,
       "credit_cost": 20,
       "prediction": {
-        "mainPick": "Away Win",
-        "odds": "2.28",
-        "confidence": 41,
+        "mainPick": "Home Win",
+        "odds": "2.34",
+        "confidence": 40,
         "overUnder": "Over 2.5",
         "btts": "Yes",
         "card": "",
         "corner": ""
       },
       "homeForm": "WLDLL",
-      "awayForm": "WWWDD",
-      "avgGoals": 2.97,
-      "analysis": "Form: AFC Bournemouth WLDLL , Aston Villa WWWDD. AFC Bournemouth average 1.33 goals scored and 1.28 conceded per game; Aston Villa average 1.82 scored and 1.35 conceded. The Poisson model projects 1.42-1.55 expected goals and gives Away Win a %41 probability (most likely score 1 - 1, BTTS %60, Over 2.5 %57). Head-to-head: 1 meeting(s) between AFC Bournemouth and Aston Villa (home wins 1, away wins 0, draws 0).",
+      "awayForm": "LWWWD",
+      "avgGoals": 3.16,
+      "analysis": "Form: AFC Bournemouth WLDLL , Aston Villa LWWWD. AFC Bournemouth average 1.33 goals scored and 1.28 conceded per game; Aston Villa average 1.83 scored and 1.56 conceded. The Poisson model projects 1.62-1.54 expected goals and gives Home Win a %40 probability (most likely score 1 - 1, BTTS %63, Over 2.5 %61). Head-to-head: 1 meeting(s) between AFC Bournemouth and Aston Villa (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -2097,34 +1890,34 @@
       "sport_code": "soccer",
       "predictedScore": {
         "score": "1 - 1",
-        "odds": "7.54"
+        "odds": "8.03"
       },
       "correctScoreOptions": [
         {
           "score": "1 - 1",
           "probability": 11,
-          "odds": "7.54",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "1 - 2",
-          "probability": 9,
-          "odds": "9.71",
+          "odds": "8.03",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "2 - 1",
-          "probability": 8,
-          "odds": "10.60",
+          "probability": 9,
+          "odds": "9.93",
           "result": "PENDING",
           "isCorrect": false
         },
         {
-          "score": "0 - 1",
+          "score": "1 - 2",
           "probability": 8,
-          "odds": "10.71",
+          "odds": "10.40",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 0",
+          "probability": 7,
+          "odds": "12.40",
           "result": "PENDING",
           "isCorrect": false
         }
@@ -2289,9 +2082,9 @@
       "kickoff_utc": "2027-01-03T11:30:00Z",
       "kickoff_timestamp": 1798975800,
       "status": "PENDING",
-      "access_type": "CREDIT",
+      "access_type": "FREE",
       "riskLevel": "LOW",
-      "isMatchOfTheDay": false,
+      "isMatchOfTheDay": true,
       "credit_cost": 20,
       "prediction": {
         "mainPick": "Over 2.5",
@@ -2441,17 +2234,17 @@
       "credit_cost": 20,
       "prediction": {
         "mainPick": "Over 2.5",
-        "odds": "1.23",
+        "odds": "1.24",
         "confidence": 75,
         "overUnder": "Over 2.5",
         "btts": "Yes",
         "card": "",
         "corner": ""
       },
-      "homeForm": "WLDWW",
+      "homeForm": "WWLDW",
       "awayForm": "DLWWL",
-      "avgGoals": 3.95,
-      "analysis": "Form: Chelsea WLDWW , Newcastle United DLWWL. Chelsea average 1.94 goals scored and 1.76 conceded per game; Newcastle United average 1.56 scored and 1.39 conceded. The Poisson model projects 2.12-1.83 expected goals and gives Over 2.5 a %75 probability (most likely score 2 - 1, BTTS %74, Over 2.5 %75). Head-to-head: 1 meeting(s) between Chelsea and Newcastle United (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 3.93,
+      "analysis": "Form: Chelsea WWLDW , Newcastle United DLWWL. Chelsea average 2.06 goals scored and 1.67 conceded per game; Newcastle United average 1.56 scored and 1.39 conceded. The Poisson model projects 2.23-1.71 expected goals and gives Over 2.5 a %75 probability (most likely score 2 - 1, BTTS %73, Over 2.5 %75). Head-to-head: 1 meeting(s) between Chelsea and Newcastle United (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -2462,34 +2255,34 @@
       "sport_code": "soccer",
       "predictedScore": {
         "score": "2 - 1",
-        "odds": "10.73"
+        "odds": "10.26"
       },
       "correctScoreOptions": [
         {
           "score": "2 - 1",
           "probability": 8,
-          "odds": "10.73",
+          "odds": "10.26",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "1 - 1",
           "probability": 7,
-          "odds": "11.39",
+          "odds": "11.42",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "2 - 2",
           "probability": 7,
-          "odds": "11.73",
+          "odds": "12.01",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "1 - 2",
-          "probability": 7,
-          "odds": "12.46",
+          "probability": 6,
+          "odds": "13.37",
           "result": "PENDING",
           "isCorrect": false
         }
@@ -2879,7 +2672,7 @@
       "credit_cost": 20,
       "prediction": {
         "mainPick": "Home Win",
-        "odds": "1.79",
+        "odds": "1.80",
         "confidence": 52,
         "overUnder": "Under 2.5",
         "btts": "No",
@@ -2888,8 +2681,8 @@
       },
       "homeForm": "DWWWD",
       "awayForm": "DWLLD",
-      "avgGoals": 2.35,
-      "analysis": "Form: Manchester City DWWWD , Tottenham Hotspur DWLLD. Manchester City average 1.89 goals scored and 1.22 conceded per game; Tottenham Hotspur average 1.06 scored and 1.00 conceded. The Poisson model projects 1.49-0.86 expected goals and gives Home Win a %52 probability (most likely score 1 - 0, BTTS %45, Over 2.5 %42). Head-to-head: 1 meeting(s) between Manchester City and Tottenham Hotspur (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 2.32,
+      "analysis": "Form: Manchester City DWWWD , Tottenham Hotspur DWLLD. Manchester City average 1.89 goals scored and 1.22 conceded per game; Tottenham Hotspur average 1.06 scored and 1.00 conceded. The Poisson model projects 1.47-0.85 expected goals and gives Home Win a %52 probability (most likely score 1 - 0, BTTS %44, Over 2.5 %41). Head-to-head: 1 meeting(s) between Manchester City and Tottenham Hotspur (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -2900,34 +2693,34 @@
       "sport_code": "soccer",
       "predictedScore": {
         "score": "1 - 0",
-        "odds": "5.97"
+        "odds": "5.89"
       },
       "correctScoreOptions": [
         {
           "score": "1 - 0",
           "probability": 14,
-          "odds": "5.97",
+          "odds": "5.89",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "1 - 1",
           "probability": 12,
-          "odds": "6.95",
+          "odds": "6.93",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "2 - 0",
           "probability": 11,
-          "odds": "8.03",
+          "odds": "8.00",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "0 - 0",
           "probability": 10,
-          "odds": "8.89",
+          "odds": "8.67",
           "result": "PENDING",
           "isCorrect": false
         }
@@ -3762,10 +3555,10 @@
         "card": "",
         "corner": ""
       },
-      "homeForm": "LWDLL",
+      "homeForm": "DLWDL",
       "awayForm": "LDWLL",
-      "avgGoals": 2.18,
-      "analysis": "Form: Estoril LWDLL , Maritimo LDWLL. Estoril average 0.64 goals scored and 1.86 conceded per game; Maritimo average 0.93 scored and 2.07 conceded. The Poisson model projects 1.04-1.14 expected goals and gives Under 2.5 a %63 probability (most likely score 1 - 1, BTTS %44, Over 2.5 %37). Head-to-head: 1 meeting(s) between Estoril and Maritimo (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 2.19,
+      "analysis": "Form: Estoril DLWDL , Maritimo LDWLL. Estoril average 0.67 goals scored and 1.80 conceded per game; Maritimo average 0.93 scored and 2.07 conceded. The Poisson model projects 1.08-1.11 expected goals and gives Under 2.5 a %63 probability (most likely score 1 - 1, BTTS %44, Over 2.5 %37). Head-to-head: 1 meeting(s) between Estoril and Maritimo (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -3776,34 +3569,34 @@
       "sport_code": "soccer",
       "predictedScore": {
         "score": "1 - 1",
-        "odds": "6.34"
+        "odds": "6.33"
       },
       "correctScoreOptions": [
         {
           "score": "1 - 1",
           "probability": 13,
-          "odds": "6.34",
+          "odds": "6.33",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "0 - 1",
-          "probability": 13,
-          "odds": "6.57",
+          "probability": 12,
+          "odds": "6.82",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "1 - 0",
           "probability": 12,
-          "odds": "7.25",
+          "odds": "7.03",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "0 - 0",
           "probability": 11,
-          "odds": "7.51",
+          "odds": "7.57",
           "result": "PENDING",
           "isCorrect": false
         }
@@ -3983,8 +3776,8 @@
       },
       "homeForm": "WDWWL",
       "awayForm": "WDLWD",
-      "avgGoals": 2.41,
-      "analysis": "Form: Arsenal WDWWL , Brentford WDLWD. Arsenal average 1.72 goals scored and 0.89 conceded per game; Brentford average 1.78 scored and 1.00 conceded. The Poisson model projects 1.36-1.05 expected goals and gives Home Win a %44 probability (most likely score 1 - 1, BTTS %48, Over 2.5 %43). Head-to-head: 1 meeting(s) between Arsenal and Brentford (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 2.38,
+      "analysis": "Form: Arsenal WDWWL , Brentford WDLWD. Arsenal average 1.72 goals scored and 0.89 conceded per game; Brentford average 1.78 scored and 1.00 conceded. The Poisson model projects 1.34-1.04 expected goals and gives Home Win a %44 probability (most likely score 1 - 1, BTTS %48, Over 2.5 %43). Head-to-head: 1 meeting(s) between Arsenal and Brentford (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -3995,34 +3788,34 @@
       "sport_code": "soccer",
       "predictedScore": {
         "score": "1 - 1",
-        "odds": "6.62"
+        "odds": "6.59"
       },
       "correctScoreOptions": [
         {
           "score": "1 - 1",
           "probability": 13,
-          "odds": "6.62",
+          "odds": "6.59",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "1 - 0",
           "probability": 12,
-          "odds": "6.97",
+          "odds": "6.87",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "0 - 1",
-          "probability": 9,
-          "odds": "8.99",
+          "probability": 10,
+          "odds": "8.85",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "0 - 0",
           "probability": 9,
-          "odds": "9.46",
+          "odds": "9.22",
           "result": "PENDING",
           "isCorrect": false
         }
@@ -4047,7 +3840,7 @@
       "credit_cost": 20,
       "prediction": {
         "mainPick": "Home Win",
-        "odds": "1.29",
+        "odds": "1.30",
         "confidence": 72,
         "overUnder": "Under 2.5",
         "btts": "No",
@@ -4056,8 +3849,8 @@
       },
       "homeForm": "DWWDW",
       "awayForm": "WLDLL",
-      "avgGoals": 2.66,
-      "analysis": "Form: Brighton & Hove Albion DWWDW , AFC Bournemouth WLDLL. Brighton & Hove Albion average 2.06 goals scored and 0.67 conceded per game; AFC Bournemouth average 1.33 scored and 1.28 conceded. The Poisson model projects 2.07-0.59 expected goals and gives Home Win a %72 probability (most likely score 2 - 0, BTTS %39, Over 2.5 %50). Head-to-head: 1 meeting(s) between Brighton & Hove Albion and AFC Bournemouth (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 2.63,
+      "analysis": "Form: Brighton & Hove Albion DWWDW , AFC Bournemouth WLDLL. Brighton & Hove Albion average 2.06 goals scored and 0.67 conceded per game; AFC Bournemouth average 1.33 scored and 1.28 conceded. The Poisson model projects 2.05-0.59 expected goals and gives Home Win a %72 probability (most likely score 2 - 0, BTTS %39, Over 2.5 %49). Head-to-head: 1 meeting(s) between Brighton & Hove Albion and AFC Bournemouth (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -4068,34 +3861,34 @@
       "sport_code": "soccer",
       "predictedScore": {
         "score": "2 - 0",
-        "odds": "5.68"
+        "odds": "5.64"
       },
       "correctScoreOptions": [
         {
           "score": "2 - 0",
           "probability": 15,
-          "odds": "5.68",
+          "odds": "5.64",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "1 - 0",
-          "probability": 14,
-          "odds": "5.88",
+          "probability": 15,
+          "odds": "5.78",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "3 - 0",
           "probability": 10,
-          "odds": "8.24",
+          "odds": "8.27",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "2 - 1",
           "probability": 9,
-          "odds": "9.60",
+          "odds": "9.63",
           "result": "PENDING",
           "isCorrect": false
         }
@@ -4120,17 +3913,17 @@
       "credit_cost": 20,
       "prediction": {
         "mainPick": "Away Win",
-        "odds": "1.79",
-        "confidence": 52,
+        "odds": "1.93",
+        "confidence": 48,
         "overUnder": "Over 2.5",
         "btts": "Yes",
         "card": "",
         "corner": ""
       },
       "homeForm": "DLLWL",
-      "awayForm": "WWWDD",
-      "avgGoals": 2.75,
-      "analysis": "Form: Everton DLLWL , Aston Villa WWWDD. Everton average 1.00 goals scored and 1.39 conceded per game; Aston Villa average 1.82 scored and 1.35 conceded. The Poisson model projects 1.07-1.69 expected goals and gives Away Win a %52 probability (most likely score 1 - 1, BTTS %53, Over 2.5 %52). Head-to-head: 1 meeting(s) between Everton and Aston Villa (home wins 1, away wins 0, draws 0).",
+      "awayForm": "LWWWD",
+      "avgGoals": 2.89,
+      "analysis": "Form: Everton DLLWL , Aston Villa LWWWD. Everton average 1.00 goals scored and 1.39 conceded per game; Aston Villa average 1.83 scored and 1.56 conceded. The Poisson model projects 1.21-1.68 expected goals and gives Away Win a %48 probability (most likely score 1 - 1, BTTS %57, Over 2.5 %55). Head-to-head: 1 meeting(s) between Everton and Aston Villa (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -4141,34 +3934,34 @@
       "sport_code": "soccer",
       "predictedScore": {
         "score": "1 - 1",
-        "odds": "7.42"
+        "odds": "7.52"
       },
       "correctScoreOptions": [
         {
           "score": "1 - 1",
           "probability": 11,
-          "odds": "7.42",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "0 - 1",
-          "probability": 11,
-          "odds": "7.91",
+          "odds": "7.52",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "1 - 2",
-          "probability": 10,
-          "odds": "8.79",
+          "probability": 9,
+          "odds": "8.96",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 1",
+          "probability": 9,
+          "odds": "9.12",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "0 - 2",
-          "probability": 9,
-          "odds": "9.37",
+          "probability": 8,
+          "odds": "10.87",
           "result": "PENDING",
           "isCorrect": false
         }
@@ -4193,8 +3986,8 @@
       "credit_cost": 20,
       "prediction": {
         "mainPick": "Under 2.5",
-        "odds": "1.49",
-        "confidence": 62,
+        "odds": "1.48",
+        "confidence": 63,
         "overUnder": "Under 2.5",
         "btts": "No",
         "card": "",
@@ -4202,8 +3995,8 @@
       },
       "homeForm": "DLWDD",
       "awayForm": "LDLWW",
-      "avgGoals": 2.2,
-      "analysis": "Form: Nottingham Forest DLWDD , Hull City LDLWW. Nottingham Forest average 1.06 goals scored and 1.39 conceded per game; Hull City average 1.28 scored and 1.22 conceded. The Poisson model projects 1.02-1.18 expected goals and gives Under 2.5 a %62 probability (most likely score 1 - 1, BTTS %44, Over 2.5 %38). Head-to-head: 1 meeting(s) between Nottingham Forest and Hull City (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 2.18,
+      "analysis": "Form: Nottingham Forest DLWDD , Hull City LDLWW. Nottingham Forest average 1.06 goals scored and 1.39 conceded per game; Hull City average 1.28 scored and 1.22 conceded. The Poisson model projects 1.01-1.17 expected goals and gives Under 2.5 a %63 probability (most likely score 1 - 1, BTTS %44, Over 2.5 %37). Head-to-head: 1 meeting(s) between Nottingham Forest and Hull City (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -4214,34 +4007,34 @@
       "sport_code": "soccer",
       "predictedScore": {
         "score": "1 - 1",
-        "odds": "6.38"
+        "odds": "6.36"
       },
       "correctScoreOptions": [
         {
           "score": "1 - 1",
           "probability": 13,
-          "odds": "6.38",
+          "odds": "6.36",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "0 - 1",
           "probability": 13,
-          "odds": "6.48",
+          "odds": "6.40",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "1 - 0",
           "probability": 11,
-          "odds": "7.54",
+          "odds": "7.44",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "0 - 0",
           "probability": 11,
-          "odds": "7.66",
+          "odds": "7.48",
           "result": "PENDING",
           "isCorrect": false
         }
@@ -4553,22 +4346,22 @@
       "kickoff_timestamp": 1799180100,
       "status": "PENDING",
       "access_type": "CREDIT",
-      "riskLevel": "LOW",
+      "riskLevel": "MEDIUM",
       "isMatchOfTheDay": false,
       "credit_cost": 20,
       "prediction": {
-        "mainPick": "Under 2.5",
-        "odds": "1.44",
-        "confidence": 65,
+        "mainPick": "Away Win",
+        "odds": "1.60",
+        "confidence": 58,
         "overUnder": "Under 2.5",
         "btts": "No",
         "card": "",
         "corner": ""
       },
       "homeForm": "LWDLD",
-      "awayForm": "DWWDL",
-      "avgGoals": 2.11,
-      "analysis": "Form: Sunderland LWDLD , Liverpool DWWDL. Sunderland average 0.89 goals scored and 1.50 conceded per game; Liverpool average 1.41 scored and 1.00 conceded. The Poisson model projects 0.70-1.41 expected goals and gives Under 2.5 a %65 probability (most likely score 0 - 1, BTTS %38, Over 2.5 %35). Head-to-head: 1 meeting(s) between Sunderland and Liverpool (home wins 1, away wins 0, draws 0).",
+      "awayForm": "WDWWD",
+      "avgGoals": 2.32,
+      "analysis": "Form: Sunderland LWDLD , Liverpool WDWWD. Sunderland average 0.89 goals scored and 1.50 conceded per game; Liverpool average 1.61 scored and 1.06 conceded. The Poisson model projects 0.73-1.59 expected goals and gives Away Win a %58 probability (most likely score 0 - 1, BTTS %41, Over 2.5 %41). Head-to-head: 1 meeting(s) between Sunderland and Liverpool (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -4579,34 +4372,34 @@
       "sport_code": "soccer",
       "predictedScore": {
         "score": "0 - 1",
-        "odds": "4.98"
+        "odds": "5.45"
       },
       "correctScoreOptions": [
         {
           "score": "0 - 1",
-          "probability": 17,
-          "odds": "4.98",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "0 - 0",
-          "probability": 12,
-          "odds": "7.02",
+          "probability": 16,
+          "odds": "5.45",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "0 - 2",
           "probability": 12,
-          "odds": "7.05",
+          "odds": "6.85",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "1 - 1",
-          "probability": 12,
-          "odds": "7.10",
+          "probability": 11,
+          "odds": "7.46",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 0",
+          "probability": 10,
+          "odds": "8.68",
           "result": "PENDING",
           "isCorrect": false
         }
@@ -4931,9 +4724,9 @@
         "corner": ""
       },
       "homeForm": "LDDWW",
-      "awayForm": "WLDWW",
-      "avgGoals": 4.72,
-      "analysis": "Form: Crystal Palace LDDWW , Chelsea WLDWW. Crystal Palace average 1.28 goals scored and 2.28 conceded per game; Chelsea average 1.94 scored and 1.76 conceded. The Poisson model projects 1.78-2.95 expected goals and gives Over 2.5 a %85 probability (most likely score 1 - 2, BTTS %79, Over 2.5 %85). Head-to-head: 1 meeting(s) between Crystal Palace and Chelsea (home wins 1, away wins 0, draws 0).",
+      "awayForm": "WWLDW",
+      "avgGoals": 4.75,
+      "analysis": "Form: Crystal Palace LDDWW , Chelsea WWLDW. Crystal Palace average 1.28 goals scored and 2.28 conceded per game; Chelsea average 2.06 scored and 1.67 conceded. The Poisson model projects 1.66-3.09 expected goals and gives Over 2.5 a %85 probability (most likely score 1 - 3, BTTS %77, Over 2.5 %85). Head-to-head: 1 meeting(s) between Crystal Palace and Chelsea (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -4943,35 +4736,35 @@
       "league_code": "eng.1",
       "sport_code": "soccer",
       "predictedScore": {
-        "score": "1 - 2",
-        "odds": "12.35"
+        "score": "1 - 3",
+        "odds": "11.98"
       },
       "correctScoreOptions": [
         {
-          "score": "1 - 2",
-          "probability": 7,
-          "odds": "12.35",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
           "score": "1 - 3",
           "probability": 7,
-          "odds": "12.58",
+          "odds": "11.98",
           "result": "PENDING",
           "isCorrect": false
         },
         {
-          "score": "2 - 2",
-          "probability": 6,
-          "odds": "13.91",
+          "score": "1 - 2",
+          "probability": 7,
+          "odds": "12.32",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "2 - 3",
           "probability": 6,
-          "odds": "14.16",
+          "odds": "14.43",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 2",
+          "probability": 6,
+          "odds": "14.85",
           "result": "PENDING",
           "isCorrect": false
         }
@@ -4996,8 +4789,8 @@
       "credit_cost": 20,
       "prediction": {
         "mainPick": "Under 2.5",
-        "odds": "1.29",
-        "confidence": 72,
+        "odds": "1.28",
+        "confidence": 73,
         "overUnder": "Under 2.5",
         "btts": "No",
         "card": "",
@@ -5005,8 +4798,8 @@
       },
       "homeForm": "LLLLD",
       "awayForm": "DWLLD",
-      "avgGoals": 1.83,
-      "analysis": "Form: Fulham LLLLD , Tottenham Hotspur DWLLD. Fulham average 0.89 goals scored and 1.61 conceded per game; Tottenham Hotspur average 1.06 scored and 1.00 conceded. The Poisson model projects 0.70-1.13 expected goals and gives Under 2.5 a %72 probability (most likely score 0 - 1, BTTS %34, Over 2.5 %28). Head-to-head: 1 meeting(s) between Fulham and Tottenham Hotspur (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 1.81,
+      "analysis": "Form: Fulham LLLLD , Tottenham Hotspur DWLLD. Fulham average 0.89 goals scored and 1.61 conceded per game; Tottenham Hotspur average 1.06 scored and 1.00 conceded. The Poisson model projects 0.69-1.12 expected goals and gives Under 2.5 a %73 probability (most likely score 0 - 1, BTTS %34, Over 2.5 %27). Head-to-head: 1 meeting(s) between Fulham and Tottenham Hotspur (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -5017,34 +4810,34 @@
       "sport_code": "soccer",
       "predictedScore": {
         "score": "0 - 1",
-        "odds": "4.69"
+        "odds": "4.65"
       },
       "correctScoreOptions": [
         {
           "score": "0 - 1",
           "probability": 18,
-          "odds": "4.69",
+          "odds": "4.65",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "0 - 0",
           "probability": 16,
-          "odds": "5.32",
+          "odds": "5.21",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "1 - 1",
           "probability": 13,
-          "odds": "6.70",
+          "odds": "6.71",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "1 - 0",
           "probability": 11,
-          "odds": "7.59",
+          "odds": "7.52",
           "result": "PENDING",
           "isCorrect": false
         }
@@ -5069,17 +4862,17 @@
       "credit_cost": 20,
       "prediction": {
         "mainPick": "Over 2.5",
-        "odds": "1.45",
-        "confidence": 64,
+        "odds": "1.48",
+        "confidence": 63,
         "overUnder": "Over 2.5",
         "btts": "Yes",
         "card": "",
         "corner": ""
       },
-      "homeForm": "DLLLL",
+      "homeForm": "LDLLL",
       "awayForm": "LLDLL",
-      "avgGoals": 3.3,
-      "analysis": "Form: Ipswich Town DLLLL , Coventry City LLDLL. Ipswich Town average 1.06 goals scored and 2.06 conceded per game; Coventry City average 1.06 scored and 2.22 conceded. The Poisson model projects 1.85-1.45 expected goals and gives Over 2.5 a %64 probability (most likely score 1 - 1, BTTS %65, Over 2.5 %64). Head-to-head: 1 meeting(s) between Ipswich Town and Coventry City (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 3.24,
+      "analysis": "Form: Ipswich Town LDLLL , Coventry City LLDLL. Ipswich Town average 1.00 goals scored and 2.17 conceded per game; Coventry City average 1.06 scored and 2.22 conceded. The Poisson model projects 1.73-1.51 expected goals and gives Over 2.5 a %63 probability (most likely score 1 - 1, BTTS %64, Over 2.5 %63). Head-to-head: 1 meeting(s) between Ipswich Town and Coventry City (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -5090,34 +4883,34 @@
       "sport_code": "soccer",
       "predictedScore": {
         "score": "1 - 1",
-        "odds": "8.60"
+        "odds": "8.31"
       },
       "correctScoreOptions": [
         {
           "score": "1 - 1",
           "probability": 10,
-          "odds": "8.60",
+          "odds": "8.31",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "2 - 1",
           "probability": 9,
-          "odds": "9.28",
+          "odds": "9.59",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "1 - 2",
-          "probability": 7,
-          "odds": "11.88",
+          "probability": 8,
+          "odds": "11.02",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "1 - 0",
           "probability": 7,
-          "odds": "12.45",
+          "odds": "12.52",
           "result": "PENDING",
           "isCorrect": false
         }
@@ -5215,7 +5008,7 @@
       "credit_cost": 20,
       "prediction": {
         "mainPick": "Home Win",
-        "odds": "1.94",
+        "odds": "1.95",
         "confidence": 48,
         "overUnder": "Under 2.5",
         "btts": "No",
@@ -5224,8 +5017,8 @@
       },
       "homeForm": "WLWDW",
       "awayForm": "DWWWD",
-      "avgGoals": 2.42,
-      "analysis": "Form: Leeds United WLWDW , Manchester City DWWWD. Leeds United average 1.50 goals scored and 0.78 conceded per game; Manchester City average 1.89 scored and 1.22 conceded. The Poisson model projects 1.44-0.98 expected goals and gives Home Win a %48 probability (most likely score 1 - 0, BTTS %48, Over 2.5 %44). Head-to-head: 1 meeting(s) between Leeds United and Manchester City (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 2.4,
+      "analysis": "Form: Leeds United WLWDW , Manchester City DWWWD. Leeds United average 1.50 goals scored and 0.78 conceded per game; Manchester City average 1.89 scored and 1.22 conceded. The Poisson model projects 1.43-0.97 expected goals and gives Home Win a %48 probability (most likely score 1 - 0, BTTS %47, Over 2.5 %43). Head-to-head: 1 meeting(s) between Leeds United and Manchester City (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -5236,34 +5029,34 @@
       "sport_code": "soccer",
       "predictedScore": {
         "score": "1 - 0",
-        "odds": "6.64"
+        "odds": "6.54"
       },
       "correctScoreOptions": [
         {
           "score": "1 - 0",
           "probability": 13,
-          "odds": "6.64",
+          "odds": "6.54",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "1 - 1",
           "probability": 13,
-          "odds": "6.78",
+          "odds": "6.75",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "2 - 0",
           "probability": 9,
-          "odds": "9.19",
+          "odds": "9.15",
           "result": "PENDING",
           "isCorrect": false
         },
         {
-          "score": "2 - 1",
+          "score": "0 - 0",
           "probability": 9,
-          "odds": "9.39",
+          "odds": "9.34",
           "result": "PENDING",
           "isCorrect": false
         }
@@ -5653,8 +5446,8 @@
       "credit_cost": 20,
       "prediction": {
         "mainPick": "Over 2.5",
-        "odds": "1.36",
-        "confidence": 69,
+        "odds": "1.37",
+        "confidence": 68,
         "overUnder": "Over 2.5",
         "btts": "Yes",
         "card": "",
@@ -5662,8 +5455,8 @@
       },
       "homeForm": "WWLLD",
       "awayForm": "DLWWL",
-      "avgGoals": 3.53,
-      "analysis": "Form: Manchester United WWLLD , Newcastle United DLWWL. Manchester United average 1.39 goals scored and 1.94 conceded per game; Newcastle United average 1.56 scored and 1.39 conceded. The Poisson model projects 1.52-2.01 expected goals and gives Over 2.5 a %69 probability (most likely score 1 - 2, BTTS %68, Over 2.5 %69). Head-to-head: 1 meeting(s) between Manchester United and Newcastle United (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 3.5,
+      "analysis": "Form: Manchester United WWLLD , Newcastle United DLWWL. Manchester United average 1.39 goals scored and 1.94 conceded per game; Newcastle United average 1.56 scored and 1.39 conceded. The Poisson model projects 1.50-1.99 expected goals and gives Over 2.5 a %68 probability (most likely score 1 - 1, BTTS %67, Over 2.5 %68). Head-to-head: 1 meeting(s) between Manchester United and Newcastle United (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -5673,35 +5466,35 @@
       "league_code": "eng.1",
       "sport_code": "soccer",
       "predictedScore": {
-        "score": "1 - 2",
-        "odds": "9.44"
+        "score": "1 - 1",
+        "odds": "9.36"
       },
       "correctScoreOptions": [
         {
-          "score": "1 - 2",
-          "probability": 9,
-          "odds": "9.44",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
           "score": "1 - 1",
           "probability": 9,
-          "odds": "9.51",
+          "odds": "9.36",
           "result": "PENDING",
           "isCorrect": false
         },
         {
-          "score": "2 - 2",
-          "probability": 7,
-          "odds": "12.43",
+          "score": "1 - 2",
+          "probability": 9,
+          "odds": "9.39",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "2 - 1",
           "probability": 7,
-          "odds": "12.52",
+          "odds": "12.45",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 2",
+          "probability": 7,
+          "odds": "12.49",
           "result": "PENDING",
           "isCorrect": false
         }

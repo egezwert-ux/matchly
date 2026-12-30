@@ -1,16 +1,28 @@
 {
   "version": "v2.4.0",
-  "updated_at": "2026-12-30T21:37:35.688721+00:00",
+  "updated_at": "2026-12-30T23:17:31.473844+00:00",
   "summary": "Daily AI Basketball Predictions · 35 matches",
   "ai": {
-    "provider": "yok (istatistik tabanli sablon analiz)",
-    "calls": 0,
+    "provider": "Gemini (gemini-2.5-flash)",
+    "calls": 3,
     "ok": 0,
-    "failed": 0,
-    "last_error": null,
-    "errors": [],
+    "failed": 3,
+    "last_error": "gemini gemini-3.6-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
+    "errors": [
+      "gemini gemini-flash-latest: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
+      "gemini gemini-3.8-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
+      "gemini gemini-3.7-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
+      "gemini gemini-3.6-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
+      "gemini gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)",
+      "gemini gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)"
+    ],
     "model_ok": {},
-    "models": []
+    "models": [
+      "gemini-flash-latest",
+      "gemini-3.8-flash",
+      "gemini-3.7-flash",
+      "gemini-3.6-flash"
+    ]
   },
   "matches": [
     {
