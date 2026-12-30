@@ -634,11 +634,56 @@ class AiClient:
         return None
 
 
-def build_football_prompt(league, home, away, kickoff_tr, form_h, form_a, model, stats_available: bool) -> str:
+def head_to_head_text(events, history_matches, home_name, away_name) -> str:
+    """Event listesinden ve history'ten iki takim arasinda olan yonlu mac sayilarini der."""
+    if not events and not history_matches:
+        return ""
+    id_by_name: dict[str, str] = {}
+    for ev in events:
+        id_by_name.setdefault(ev["home"]["name"], ev["home"]["id"])
+        id_by_name.setdefault(ev["away"]["name"], ev["away"]["id"])
+    h_id = id_by_name.get(home_name)
+    a_id = id_by_name.get(away_name)
+    if h_id is None or a_id is None:
+        return ""
+    total = home_wins = away_wins = draws = 0
+    for ev in events:
+        h, a = ev["home"]["id"], ev["away"]["id"]
+        if {h, a} != {h_id, a_id}:
+            continue
+        total += 1
+        if h == h_id and a == a_id:
+            home_wins += 1
+        elif h == a_id and a == h_id:
+            away_wins += 1
+    for hm in history_matches:
+        h_name = hm.get("homeTeam") or ""
+        a_name = hm.get("awayTeam") or ""
+        if {h_name, a_name} != {home_name, away_name}:
+            continue
+        parts = (hm.get("result") or {}).get("finalScore") or ""
+        bits = [p.strip() for p in parts.split("-")]
+        if len(bits) != 2 or not bits[0] or not bits[1]:
+            continue
+        total += 1
+        if bits[0] == bits[1]:
+            draws += 1
+        elif (bits[0] > bits[1]) == (h_name == home_name):
+            home_wins += 1
+        else:
+            away_wins += 1
+    if not total:
+        return ""
+    return (f"Head-to-head: {total} meeting(s) between {home_name} and {away_name} "
+            f"(home wins {home_wins}, away wins {away_wins}, draws {draws}).")
+
+
+def build_football_prompt(league, home, away, kickoff_tr, form_h, form_a, model, stats_available: bool, h2h: str = "") -> str:
     return f"""Write a short pre-match football analysis in ENGLISH based ONLY on these REAL match data.
 
 Match: {home} - {away} ({league}), kickoff: {kickoff_tr} (Turkey time, UTC+3)
 Recent form (most recent first): {home}: {form_h or 'unknown'} | {away}: {form_a or 'unknown'}
+{h2h if h2h else 'none'}
 Season stats (per match):
   {home}: {model['home_gf']:.2f} goals scored, {model['home_ga']:.2f} goals conceded
   {away}: {model['away_gf']:.2f} goals scored, {model['away_ga']:.2f} goals conceded
@@ -653,13 +698,16 @@ Rules:
 - 2-3 sentences in natural English analyst tone; use ONLY the numbers above.
 - Do NOT invent injuries, weather, referees or any info not given.
 - Do not tell people to bet; describe the likely scenario.
+- If a head-to-head record is provided above, reference it in the analysis.
 - Reply with ONLY this JSON: {{"analysis": "..."}}"""
 
 
-def build_basketball_prompt(league, home, away, kickoff_tr, form_h, form_a, model) -> str:
+def build_basketball_prompt(league, home, away, kickoff_tr, form_h, form_a, model, h2h: str = "") -> str:
     return f"""Write a short pre-match basketball analysis in ENGLISH based ONLY on these REAL match data.
 
 Match: {home} - {away} ({league}), kickoff: {kickoff_tr} (Turkey time, UTC+3)
+Recent form (most recent first): {home}: {form_h or 'unknown'} | {away}: {form_a or 'unknown'}
+{h2h if h2h else 'none'}
 Season stats (points per game):
   {home}: {model['home_pf']:.1f} scored, {model['home_pa']:.1f} allowed
   {away}: {model['away_pf']:.1f} scored, {model['away_pa']:.1f} allowed
@@ -670,10 +718,11 @@ Model: expected score {home} {model['exp_home']:.1f} - {model['exp_away']:.1f} {
 
 Rules:
 - 2-3 sentences in English; use ONLY the numbers above, do NOT invent injuries or transfers.
+- If a head-to-head record is provided above, reference it in the analysis.
 - Reply with ONLY this JSON: {{"analysis": "..."}}"""
 
 
-def fallback_football_analysis(home, away, form_h, form_a, model) -> str:
+def fallback_football_analysis(home, away, form_h, form_a, model, h2h: str = "") -> str:
     parts = []
     if form_h or form_a:
         parts.append(f"Form: {home} {form_h or '-'} , {away} {form_a or '-'}.")
@@ -686,16 +735,24 @@ def fallback_football_analysis(home, away, form_h, form_a, model) -> str:
         f"{model['main_pick']} a %{model['main_prob']*100:.0f} probability "
         f"(most likely score {model['predicted_score']}, BTTS %{model['p_btts']*100:.0f}, Over 2.5 %{model['p_over25']*100:.0f})."
     )
+    if h2h:
+        parts.append(h2h)
     return " ".join(parts)
 
 
-def fallback_basketball_analysis(home, away, model) -> str:
-    return (
+def fallback_basketball_analysis(home, away, form_h, form_a, model, h2h: str = "") -> str:
+    parts = []
+    if form_h or form_a:
+        parts.append(f"Form: {home} {form_h or '-'} , {away} {form_a or '-'}.")
+    parts.append(
         f"{home} average {model['home_pf']:.1f} points scored and {model['home_pa']:.1f} allowed per game; "
         f"{away} average {model['away_pf']:.1f} scored and {model['away_pa']:.1f} allowed. "
         f"The model projects a {model['exp_home']:.1f}-{model['exp_away']:.1f} scoreline "
         f"(home win probability %{model['p_home']*100:.0f}, total {model['total']:.1f} points)."
     )
+    if h2h:
+        parts.append(h2h)
+    return " ".join(parts)
 
 
 # --------------------------------------------------------------------------- #
@@ -986,6 +1043,9 @@ def run() -> int:
 
     # 2) Futbol fiksturleri
     fb_events, today_tr = collect_football_targets()
+    fb_h2h_events: dict[str, list] = {}
+    for league_code, league_name, parsed in fb_events:
+        fb_h2h_events.setdefault(league_code, []).append(parsed)
     fb_events = prioritize_and_cap(fb_events, today_tr, MAX_FOOTBALL, PER_DAY_FOOTBALL, football_rank)
     standings_cache: dict[str, tuple[dict, float]] = {}
     fb_matches: list[dict] = []
@@ -997,18 +1057,21 @@ def run() -> int:
         away_stats = teams.get(parsed["away"]["id"])
         model = football_model(home_stats, away_stats, league_avg)
         match_id = f"espn_{parsed['espn_id']}"
+        h2h = head_to_head_text(fb_h2h_events.get(league_code, []), history_entries,
+                                parsed["home"]["name"], parsed["away"]["name"])
         analysis, source = prev_ai.get(match_id), "ai"
         if not analysis:
             prompt = build_football_prompt(
                 league_name, parsed["home"]["name"], parsed["away"]["name"],
                 f"{parsed['date_key']} {parsed['time']}", parsed["home"]["form"], parsed["away"]["form"],
                 model, bool(home_stats and away_stats),
+                h2h,
             )
             analysis = ai.analyse(prompt)
             if not analysis:
                 analysis = fallback_football_analysis(
                     parsed["home"]["name"], parsed["away"]["name"],
-                    parsed["home"]["form"], parsed["away"]["form"], model,
+                    parsed["home"]["form"], parsed["away"]["form"], model, h2h,
                 )
                 source = "model"
         fb_matches.append(build_match(parsed, "soccer", league_code, league_name, "FOOTBALL", model, analysis, source, False))
@@ -1024,6 +1087,9 @@ def run() -> int:
 
     # 3) Basketbol fiksturleri
     bb_events, _ = collect_basketball_targets()
+    bb_h2h_events: dict[str, list] = {}
+    for league_code, league_name, parsed in bb_events:
+        bb_h2h_events.setdefault(league_code, []).append(parsed)
     bb_events = prioritize_and_cap(bb_events, today_tr, MAX_BASKETBALL, PER_DAY_BASKETBALL, basketball_rank)
     bb_matches: list[dict] = []
     bb_standings_cache: dict[str, dict] = {}
@@ -1039,15 +1105,20 @@ def run() -> int:
         model["away_pf"] = a_stats["pf"] if a_stats else 114.0
         model["away_pa"] = a_stats["pa"] if a_stats else 114.0
         match_id = f"espn_{parsed['espn_id']}"
+        h2h = head_to_head_text(bb_h2h_events.get(league_code, []), history_entries,
+                                parsed["home"]["name"], parsed["away"]["name"])
         analysis, source = prev_ai.get(match_id), "ai"
         if not analysis:
             prompt = build_basketball_prompt(
                 league_name, parsed["home"]["name"], parsed["away"]["name"],
                 f"{parsed['date_key']} {parsed['time']}", parsed["home"]["form"], parsed["away"]["form"], model,
+                h2h,
             )
             analysis = ai.analyse(prompt)
             if not analysis:
-                analysis = fallback_basketball_analysis(parsed["home"]["name"], parsed["away"]["name"], model)
+                analysis = fallback_basketball_analysis(parsed["home"]["name"], parsed["away"]["name"],
+                                                         parsed["home"]["form"], parsed["away"]["form"],
+                                                         model, h2h)
                 source = "model"
         bb_matches.append(build_match(parsed, "basketball", league_code, league_name, "BASKETBALL", model, analysis, source, False))
 

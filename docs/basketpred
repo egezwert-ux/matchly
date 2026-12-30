@@ -1,30 +1,16 @@
 {
   "version": "v2.4.0",
-  "updated_at": "2026-12-30T14:39:54.470607+00:00",
+  "updated_at": "2026-12-30T15:48:07.774979+00:00",
   "summary": "Daily AI Basketball Predictions · 20 matches",
   "ai": {
-    "provider": "Gemini (gemini-2.5-flash)",
-    "calls": 7,
-    "ok": 2,
-    "failed": 5,
-    "last_error": "gemini gemini-3.7-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
-    "errors": [
-      "gemini gemini-flash-latest: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
-      "gemini gemini-3.8-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
-      "gemini gemini-3.7-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
-      "gemini gemini-3.6-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
-      "gemini gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)",
-      "gemini gemini-3.6-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai"
-    ],
-    "model_ok": {
-      "gemini-3.6-flash": 2
-    },
-    "models": [
-      "gemini-flash-latest",
-      "gemini-3.8-flash",
-      "gemini-3.7-flash",
-      "gemini-3.6-flash"
-    ]
+    "provider": "yok (istatistik tabanli sablon analiz)",
+    "calls": 0,
+    "ok": 0,
+    "failed": 0,
+    "last_error": null,
+    "errors": [],
+    "model_ok": {},
+    "models": []
   },
   "matches": [
     {
@@ -50,7 +36,7 @@
       "homeForm": "",
       "awayForm": "",
       "avgGoals": 227.0,
-      "analysis": "Detroit Pistons average 111.2 points scored and 107.9 allowed per game; New Orleans Pelicans average 111.8 scored and 118.1 allowed. The model projects a 117.2-109.8 scoreline (home win probability %73, total 227.0 points).",
+      "analysis": "Detroit Pistons average 111.2 points scored and 107.9 allowed per game; New Orleans Pelicans average 111.8 scored and 118.1 allowed. The model projects a 117.2-109.8 scoreline (home win probability %73, total 227.0 points). Head-to-head: 1 meeting(s) between Detroit Pistons and New Orleans Pelicans (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -86,7 +72,7 @@
       "homeForm": "",
       "awayForm": "",
       "avgGoals": 225.5,
-      "analysis": "Toronto Raptors average 110.3 points scored and 111.3 allowed per game; Washington Wizards average 109.2 scored and 115.2 allowed. The model projects a 115.3-110.2 scoreline (home win probability %66, total 225.5 points).",
+      "analysis": "Toronto Raptors average 110.3 points scored and 111.3 allowed per game; Washington Wizards average 109.2 scored and 115.2 allowed. The model projects a 115.3-110.2 scoreline (home win probability %66, total 225.5 points). Head-to-head: 1 meeting(s) between Toronto Raptors and Washington Wizards (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -122,7 +108,7 @@
       "homeForm": "",
       "awayForm": "",
       "avgGoals": 229.0,
-      "analysis": "Chicago Bulls average 115.4 points scored and 118.5 allowed per game; Boston Celtics average 114.8 scored and 104.4 allowed. The model projects a 112.4-116.7 scoreline (home win probability %36, total 229.0 points).",
+      "analysis": "Chicago Bulls average 115.4 points scored and 118.5 allowed per game; Boston Celtics average 114.8 scored and 104.4 allowed. The model projects a 112.4-116.7 scoreline (home win probability %36, total 229.0 points). Head-to-head: 1 meeting(s) between Chicago Bulls and Boston Celtics (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -158,7 +144,7 @@
       "homeForm": "",
       "awayForm": "",
       "avgGoals": 229.1,
-      "analysis": "Minnesota Timberwolves average 114.9 points scored and 108.3 allowed per game; Denver Nuggets average 115.9 scored and 114.2 allowed. The model projects a 117.0-112.1 scoreline (home win probability %66, total 229.1 points).",
+      "analysis": "Minnesota Timberwolves average 114.9 points scored and 108.3 allowed per game; Denver Nuggets average 115.9 scored and 114.2 allowed. The model projects a 117.0-112.1 scoreline (home win probability %66, total 229.1 points). Head-to-head: 1 meeting(s) between Minnesota Timberwolves and Denver Nuggets (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -194,7 +180,7 @@
       "homeForm": "",
       "awayForm": "",
       "avgGoals": 227.6,
-      "analysis": "Sacramento Kings average 106.4 points scored and 119.1 allowed per game; Brooklyn Nets average 110.1 scored and 114.6 allowed. The model projects a 113.0-114.6 scoreline (home win probability %45, total 227.6 points).",
+      "analysis": "Sacramento Kings average 106.4 points scored and 119.1 allowed per game; Brooklyn Nets average 110.1 scored and 114.6 allowed. The model projects a 113.0-114.6 scoreline (home win probability %45, total 227.6 points). Head-to-head: 1 meeting(s) between Sacramento Kings and Brooklyn Nets (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -230,7 +216,7 @@
       "homeForm": "",
       "awayForm": "",
       "avgGoals": 232.1,
-      "analysis": "New Orleans Pelicans average 111.8 points scored and 118.1 allowed per game; Los Angeles Lakers average 116.9 scored and 112.4 allowed. The model projects a 114.6-117.5 scoreline (home win probability %40, total 232.1 points).",
+      "analysis": "New Orleans Pelicans average 111.8 points scored and 118.1 allowed per game; Los Angeles Lakers average 116.9 scored and 112.4 allowed. The model projects a 114.6-117.5 scoreline (home win probability %40, total 232.1 points). Head-to-head: 1 meeting(s) between New Orleans Pelicans and Los Angeles Lakers (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -266,7 +252,7 @@
       "homeForm": "",
       "awayForm": "",
       "avgGoals": 225.0,
-      "analysis": "Washington Wizards average 109.2 points scored and 115.2 allowed per game; San Antonio Spurs average 115.6 scored and 104.9 allowed. The model projects a 109.5-115.4 scoreline (home win probability %31, total 225.0 points).",
+      "analysis": "Washington Wizards average 109.2 points scored and 115.2 allowed per game; San Antonio Spurs average 115.6 scored and 104.9 allowed. The model projects a 109.5-115.4 scoreline (home win probability %31, total 225.0 points). Head-to-head: 1 meeting(s) between Washington Wizards and San Antonio Spurs (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -302,7 +288,7 @@
       "homeForm": "",
       "awayForm": "",
       "avgGoals": 220.0,
-      "analysis": "Detroit Pistons average 111.2 points scored and 107.9 allowed per game; Orlando Magic average 108.2 scored and 107.7 allowed. The model projects a 111.9-108.1 scoreline (home win probability %63, total 220.0 points).",
+      "analysis": "Detroit Pistons average 111.2 points scored and 107.9 allowed per game; Orlando Magic average 108.2 scored and 107.7 allowed. The model projects a 111.9-108.1 scoreline (home win probability %63, total 220.0 points). Head-to-head: 1 meeting(s) between Detroit Pistons and Orlando Magic (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -338,7 +324,7 @@
       "homeForm": "",
       "awayForm": "",
       "avgGoals": 225.8,
-      "analysis": "Toronto Raptors average 110.3 points scored and 111.3 allowed per game; LA Clippers average 108.7 scored and 116.2 allowed. The model projects a 115.8-110.0 scoreline (home win probability %69, total 225.8 points).",
+      "analysis": "Toronto Raptors average 110.3 points scored and 111.3 allowed per game; LA Clippers average 108.7 scored and 116.2 allowed. The model projects a 115.8-110.0 scoreline (home win probability %69, total 225.8 points). Head-to-head: 1 meeting(s) between Toronto Raptors and LA Clippers (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -374,7 +360,7 @@
       "homeForm": "",
       "awayForm": "",
       "avgGoals": 225.3,
-      "analysis": "Denver Nuggets average 115.9 points scored and 114.2 allowed per game; New York Knicks average 108.8 scored and 106.8 allowed. The model projects a 113.8-111.5 scoreline (home win probability %58, total 225.3 points).",
+      "analysis": "Denver Nuggets average 115.9 points scored and 114.2 allowed per game; New York Knicks average 108.8 scored and 106.8 allowed. The model projects a 113.8-111.5 scoreline (home win probability %58, total 225.3 points). Head-to-head: 1 meeting(s) between Denver Nuggets and New York Knicks (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -410,7 +396,7 @@
       "homeForm": "",
       "awayForm": "",
       "avgGoals": 227.6,
-      "analysis": "Indiana Pacers average 113.7 points scored and 113.3 allowed per game; Minnesota Timberwolves average 114.9 scored and 108.3 allowed. The model projects a 113.5-114.1 scoreline (home win probability %48, total 227.6 points).",
+      "analysis": "Indiana Pacers average 113.7 points scored and 113.3 allowed per game; Minnesota Timberwolves average 114.9 scored and 108.3 allowed. The model projects a 113.5-114.1 scoreline (home win probability %48, total 227.6 points). Head-to-head: 1 meeting(s) between Indiana Pacers and Minnesota Timberwolves (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -446,7 +432,7 @@
       "homeForm": "",
       "awayForm": "",
       "avgGoals": 234.7,
-      "analysis": "New Orleans Pelicans average 111.8 points scored and 118.1 allowed per game; Miami Heat average 117.0 scored and 117.5 allowed. The model projects a 117.1-117.6 scoreline (home win probability %49, total 234.7 points).",
+      "analysis": "New Orleans Pelicans average 111.8 points scored and 118.1 allowed per game; Miami Heat average 117.0 scored and 117.5 allowed. The model projects a 117.1-117.6 scoreline (home win probability %49, total 234.7 points). Head-to-head: 1 meeting(s) between New Orleans Pelicans and Miami Heat (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -482,7 +468,7 @@
       "homeForm": "",
       "awayForm": "",
       "avgGoals": 227.1,
-      "analysis": "Denver Nuggets average 115.9 points scored and 114.2 allowed per game; Detroit Pistons average 111.2 scored and 107.9 allowed. The model projects a 114.4-112.7 scoreline (home win probability %56, total 227.1 points).",
+      "analysis": "Denver Nuggets average 115.9 points scored and 114.2 allowed per game; Detroit Pistons average 111.2 scored and 107.9 allowed. The model projects a 114.4-112.7 scoreline (home win probability %56, total 227.1 points). Head-to-head: 1 meeting(s) between Denver Nuggets and Detroit Pistons (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -518,7 +504,7 @@
       "homeForm": "",
       "awayForm": "",
       "avgGoals": 223.4,
-      "analysis": "Milwaukee Bucks average 108.5 points scored and 119.6 allowed per game; Charlotte Hornets average 105.7 scored and 108.1 allowed. The model projects a 110.8-112.6 scoreline (home win probability %44, total 223.4 points).",
+      "analysis": "Milwaukee Bucks average 108.5 points scored and 119.6 allowed per game; Charlotte Hornets average 105.7 scored and 108.1 allowed. The model projects a 110.8-112.6 scoreline (home win probability %44, total 223.4 points). Head-to-head: 1 meeting(s) between Milwaukee Bucks and Charlotte Hornets (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -554,7 +540,7 @@
       "homeForm": "",
       "awayForm": "",
       "avgGoals": 233.0,
-      "analysis": "Indiana Pacers average 113.7 points scored and 113.3 allowed per game; Chicago Bulls average 115.4 scored and 118.5 allowed. The model projects a 118.6-114.3 scoreline (home win probability %64, total 233.0 points).",
+      "analysis": "Indiana Pacers average 113.7 points scored and 113.3 allowed per game; Chicago Bulls average 115.4 scored and 118.5 allowed. The model projects a 118.6-114.3 scoreline (home win probability %64, total 233.0 points). Head-to-head: 1 meeting(s) between Indiana Pacers and Chicago Bulls (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -590,7 +576,7 @@
       "homeForm": "",
       "awayForm": "",
       "avgGoals": 226.7,
-      "analysis": "Philadelphia 76ers average 111.5 points scored and 111.4 allowed per game; Atlanta Hawks average 113.4 scored and 112.1 allowed. The model projects a 114.3-112.4 scoreline (home win probability %56, total 226.7 points).",
+      "analysis": "Philadelphia 76ers average 111.5 points scored and 111.4 allowed per game; Atlanta Hawks average 113.4 scored and 112.1 allowed. The model projects a 114.3-112.4 scoreline (home win probability %56, total 226.7 points). Head-to-head: 1 meeting(s) between Philadelphia 76ers and Atlanta Hawks (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -626,7 +612,7 @@
       "homeForm": "",
       "awayForm": "",
       "avgGoals": 222.1,
-      "analysis": "Charlotte Hornets average 105.7 points scored and 108.1 allowed per game; Atlanta Hawks average 113.4 scored and 112.1 allowed. The model projects a 111.4-110.8 scoreline (home win probability %52, total 222.1 points).",
+      "analysis": "Charlotte Hornets average 105.7 points scored and 108.1 allowed per game; Atlanta Hawks average 113.4 scored and 112.1 allowed. The model projects a 111.4-110.8 scoreline (home win probability %52, total 222.1 points). Head-to-head: 1 meeting(s) between Charlotte Hornets and Atlanta Hawks (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -662,7 +648,7 @@
       "homeForm": "",
       "awayForm": "",
       "avgGoals": 229.6,
-      "analysis": "Cleveland Cavaliers average 115.7 points scored and 117.0 allowed per game; Toronto Raptors average 110.3 scored and 111.3 allowed. The model projects a 116.0-113.7 scoreline (home win probability %58, total 229.6 points).",
+      "analysis": "Cleveland Cavaliers average 115.7 points scored and 117.0 allowed per game; Toronto Raptors average 110.3 scored and 111.3 allowed. The model projects a 116.0-113.7 scoreline (home win probability %58, total 229.6 points). Head-to-head: 1 meeting(s) between Cleveland Cavaliers and Toronto Raptors (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -698,7 +684,7 @@
       "homeForm": "",
       "awayForm": "",
       "avgGoals": 229.4,
-      "analysis": "Brooklyn Nets average 110.1 points scored and 114.6 allowed per game; Utah Jazz average 111.8 scored and 117.3 allowed. The model projects a 116.2-113.2 scoreline (home win probability %60, total 229.4 points).",
+      "analysis": "Brooklyn Nets average 110.1 points scored and 114.6 allowed per game; Utah Jazz average 111.8 scored and 117.3 allowed. The model projects a 116.2-113.2 scoreline (home win probability %60, total 229.4 points). Head-to-head: 2 meeting(s) between Brooklyn Nets and Utah Jazz (home wins 1, away wins 1, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -734,7 +720,7 @@
       "homeForm": "",
       "awayForm": "",
       "avgGoals": 225.9,
-      "analysis": "Philadelphia 76ers average 111.5 points scored and 111.4 allowed per game; Oklahoma City Thunder average 113.5 scored and 110.2 allowed. The model projects a 113.4-112.5 scoreline (home win probability %53, total 225.9 points).",
+      "analysis": "Philadelphia 76ers average 111.5 points scored and 111.4 allowed per game; Oklahoma City Thunder average 113.5 scored and 110.2 allowed. The model projects a 113.4-112.5 scoreline (home win probability %53, total 225.9 points). Head-to-head: 1 meeting(s) between Philadelphia 76ers and Oklahoma City Thunder (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
