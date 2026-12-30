@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Matchly Προβλέψεις</string>
+
+    <!-- MainScreen & Navigation -->
+    <string name="home">Αρχική</string>
+    <string name="vip">VIP</string>
+    <string name="history">Ιστορικό</string>
+    <string name="safe_combo">ΑΣΦΑΛΕΣ</string>
+    <string name="medium_combo">ΜΕΣΑΙΟ</string>
+    <string name="high_combo">ΥΨΗΛΟ</string>
+    <string name="prediction">ΠΡΟΒΛΕΨΗ</string>
+    <string name="confidence">ΕΜΠΙΣΤΟΣΥΝΗ</string>
+    <string name="unlock_with_ad">Ξεκλείδωμα με Διαφήμιση</string>
+    <string name="main_pick">ΚΥΡΙΑ ΕΠΙΛΟΓΗ</string>
+    <string name="confidence_info">Στατιστική εκτίμηση</string>
+    <string name="match_in_progress">ΑΓΩΝΑΣ ΣΕ ΕΞΕΛΙΞΗ</string>
+    <string name="live">LIVE</string>
+    <string name="unlocks_format">Ξεκλειδώματα: %1$d/5</string>
+    <string name="no_matches">Οι επερχόμενοι αγώνες αναλύονται. Ελέγξτε ξανά σύντομα.</string>
+    <string name="no_search_results">Δεν βρέθηκαν αγώνες για την αναζήτησή σας.</string>
+    <string name="featured_pick">ΚΟΡΥΦΑΙΑ ΕΠΙΛΟΓΗ ΗΜΕΡΑΣ</string>
+    <string name="watch_to_reveal">Δείτε Διαφήμιση για Αποκάλυψη</string>
+    <string name="today">Σήμερα</string>
+    <string name="recent_performance">Πρόσφατη απόδοση: Περίοδος υψηλής επιτυχίας</string>
+    <string name="early_access_label">VIP πρόωρη πρόσβαση: %1$s πριν</string>
+    <string name="search_placeholder">Αναζήτηση αγώνων ή πρωταθλημάτων...</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Καθημερινή Έμπειρη Ανάλυση</string>
+    <string name="onboarding_desc_1">Επαγγελματικές γνώσεις και αναλύσεις αγώνων καθημερινά.</string>
+    <string name="onboarding_title_2">Ξεκλειδώστε Premium Περιεχόμενο</string>
+    <string name="onboarding_desc_2">Πρόσβαση σε λεπτομερείς προβλέψεις παρακολουθώντας διαφημίσεις.</string>
+    <string name="onboarding_title_3">VIP Premium Πλεονεκτήματα</string>
+    <string name="onboarding_desc_3">Γίνετε VIP για εμπειρία χωρίς διαφημίσεις και αποκλειστικά combos.</string>
+    <string name="btn_continue">ΣΥΝΕΧΕΙΑ</string>
+    <string name="btn_start">ΕΝΑΡΞΗ</string>
+
+    <!-- ComboScreen -->
+    <string name="safe_combo_title">ΑΣΦΑΛΕΣ COMBO</string>
+    <string name="medium_risk_combo_title">COMBO ΜΕΣΑΙΟΥ ΡΙΣΚΟΥ</string>
+    <string name="high_risk_combo_title">COMBO ΥΨΗΛΟΥ ΡΙΣΚΟΥ</string>
+    <string name="total_odds">ΣΥΝΟΛΙΚΕΣ ΑΠΟΔΟΣΕΙΣ</string>
+    <string name="recent_perf_format">Πρόσφατη απόδοση: %1$s (7 Ημέρες)</string>
+    <string name="combo_hidden">Κρυφό Combo</string>
+    <string name="unlock_combo_subtitle">Ξεκλειδώστε για να δείτε όλες τις επιλογές</string>
+    <string name="unlock_combo_ad">ΔΕΙΤΕ ΔΙΑΦΗΜΙΣΗ ΓΙΑ ΞΕΚΛΕΙΔΩΜΑ</string>
+    <string name="high_risk_label">ΥΨΗΛΟ ΡΙΣΚΟ - ΥΨΗΛΗ ΑΝΤΑΜΟΙΒΗ</string>
+    <string name="medium_risk_label">ΜΕΣΑΙΟ ΡΙΣΚΟ - ΙΣΟΡΡΟΠΗΜΕΝΟ</string>
+    <string name="combined_odds_label">Συνδυασμένες Αποδόσεις: </string>
+
+    <!-- LastMatchesScreen -->
+    <string name="winning_predictions">ΝΙΚΗΦΟΡΕΣ ΠΡΟΒΛΕΨΕΙΣ</string>
+    <string name="performance_label">Ποσοστό Επιτυχίας</string>
+    <string name="total_wins">Συνολικές Νίκες</string>
+    <string name="last_7_days">Απόδοση τελευταίων 7 ημερών</string>
+    <string name="last_30_days">Απόδοση τελευταίων 30 ημερών</string>
+    <string name="history_summary_format">Τελευταίες 7 ημέρες: %1$dW / %2$dL (%3$d%%)</string>
+    <string name="prediction_label">Επιλογή: %1$s</string>
+    <string name="see_more_vip">Αναβάθμιση σε VIP</string>
+    <string name="see_more_vip_subtitle">Η πρόσβαση VIP παρέχει νωρίτερα γνώσεις και βαθύτερη ανάλυση.</string>
+    <string name="no_stats">Το ιστορικό ενημερώνεται. Παρακαλώ ελέγξτε ξανά αργότερα.</string>
+
+    <!-- VIP Screen -->
+    <string name="vip_title">VIP PREMIUM</string>
+    <string name="upgrade_to_vip">ΜΕΤΑΒΑΣΗ ΣΕ VIP PREMIUM</string>
+    <string name="unlock_everything">ΞΕΚΛΕΙΔΩΜΑ ΟΛΩΝ ΑΜΕΣΑ</string>
+    <string name="free_user_title">ΔΩΡΕΑΝ ΧΡΗΣΤΗΣ</string>
+    <string name="vip_user_title">VIP PREMIUM</string>
+    <string name="free_feature_1">Βασικές γνώσεις αγώνων</string>
+    <string name="free_feature_2">Υποχρεωτικές διαφημίσεις βίντεο</string>
+    <string name="free_feature_3">Καθημερινά όρια ξεκλειδώματος</string>
+    <string name="free_feature_4">Καθυστερημένη πρόσβαση σε επιλογές</string>
+    <string name="vip_feature_1">Απεριόριστη πρόσβαση σε όλες τις λεπτομέρειες</string>
+    <string name="vip_feature_2">Χωρίς διαφημίσεις</string>
+    <string name="vip_feature_3">Ειδοποιήσεις 1 ώρα πριν την έναρξη</string>
+    <string name="vip_feature_4">Καθημερινά premium combos ξεκλειδωμένα</string>
+    <string name="vip_disclaimer">Η πρόσβαση VIP παρέχει νωρίτερα γνώσεις και βαθύτερη ανάλυση. Καμία πρόβλεψη δεν είναι εγγυημένη.</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Προφίλ</string>
+    <string name="app_language">Γλώσσα Εφαρμογής</string>
+    <string name="go_to_vip">Εξερεύνηση VIP</string>
+    <string name="settings_title">ΡΥΘΜΙΣΕΙΣ</string>
+    <string name="account_title">ΛΟΓΑΡΙΑΣΜΟΣ</string>
+    <string name="restore_purchase">Επαναφορά Αγοράς</string>
+
+    <!-- Legal -->
+    <string name="legal_consent_title">Υποχρεωτική Νομική Συναίνεση</string>
+    <string name="legal_consent_msg">Αποδεχόμενοι, επιβεβαιώνετε ότι είστε 18+ και συμφωνείτε με τους Όρους Χρήσης μας. Το Matchly παρέχει στατιστική ανάλυση και ενημερωτικές προβλέψεις. ΔΕΝ είμαστε πλατφόρμα στοιχημάτων.</string>
+    <string name="accept_terms">Είμαι 18+ και Αποδέχομαι</string>
+    <string name="view_policy">Διαβάστε την Πολιτική Απορρήτου</string>
+    <string name="view_terms">Διαβάστε τους Όρους Χρήσης</string>
+    <string name="report_data">Αναφορά Σφάλματος</string>
+    <string name="vip_analysis">ΛΕΠΤΟΜΕΡΗΣ ΑΝΑΛΥΣΗ</string>
+    <string name="result_authority_info">Η κύρια επιλογή καθορίζει το συνολικό αποτέλεσμα.</string>
+    <string name="informational_disclaimer">Οι προβλέψεις είναι μόνο για ενημερωτικούς σκοπούς.</string>
+
+    <!-- Confidence Levels -->
+    <string name="confidence_high">Υψηλή</string>
+    <string name="confidence_medium">Μεσαία</string>
+    <string name="confidence_low">Χαμηλή</string>
+
+    <!-- Betting Terms -->
+    <string name="pick_btts_yes">BTTS: Ναι</string>
+    <string name="pick_btts_no">BTTS: Όχι</string>
+    <string name="pick_over_25">Over 2.5 Γκολ</string>
+    <string name="pick_under_25">Under 2.5 Γκολ</string>
+    <string name="pick_over_15">Over 1.5 Γκολ</string>
+    <string name="pick_under_15">Under 1.5 Γκολ</string>
+    <string name="pick_draw">Ισοπαλία (X)</string>
+    <string name="pick_home_win">Νίκη Έδρας (1)</string>
+    <string name="pick_away_win">Νίκη Φιλοξενούμενου (2)</string>
+    <string name="pick_home_win_over_15">Νίκη Έδρας &amp; Over 1.5</string>
+    <string name="pick_btts_over_25">BTTS &amp; Over 2.5</string>
+    <string name="pick_double_chance_x2">Διπλή Ευκαιρία X2</string>
+    <string name="pick_home_15_over">Έδρα Over 1.5</string>
+
+</resources>

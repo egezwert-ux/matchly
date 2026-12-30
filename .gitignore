@@ -1,0 +1,36 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/DALVIK Virtual Machine
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+build/
+android/app/build/
+android/build/
+android/.gradle/
+.gradle/
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+.kotlin/
+
+# OS generated files
+.DS_Store
+desktop.ini
+
+# Local SDK paths / secrets
+local.properties
+android/local.properties

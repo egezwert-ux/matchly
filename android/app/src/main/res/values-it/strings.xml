@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Matchly Previsioni</string>
+
+    <!-- MainScreen & Navigation -->
+    <string name="home">Home</string>
+    <string name="vip">VIP</string>
+    <string name="history">Cronologia</string>
+    <string name="safe_combo">SICURA</string>
+    <string name="medium_combo">MEDIO</string>
+    <string name="high_combo">ALTO</string>
+    <string name="prediction">PRONOSTICO</string>
+    <string name="confidence">FIDUCIA</string>
+    <string name="unlock_with_ad">Sblocca con Annuncio</string>
+    <string name="main_pick">SCELTA PRINCIPALE</string>
+    <string name="confidence_info">Stima statistica</string>
+    <string name="match_in_progress">PARTITA IN CORSO</string>
+    <string name="live">LIVE</string>
+    <string name="unlocks_format">Sblocchi: %1$d/5</string>
+    <string name="no_matches">Prossime partite in analisi. Torna presto.</string>
+    <string name="no_search_results">Nessuna partita trovata per la tua ricerca.</string>
+    <string name="featured_pick">MIGLIOR SCELTA GIORNALIERA</string>
+    <string name="watch_to_reveal">Guarda Annuncio per Rivelare</string>
+    <string name="today">Oggi</string>
+    <string name="recent_performance">Prestazioni recenti: Periodo di alto successo</string>
+    <string name="early_access_label">Accesso VIP anticipato: %1$s fa</string>
+    <string name="search_placeholder">Cerca partite o campionati...</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Analisi Esperta Quotidiana</string>
+    <string name="onboarding_desc_1">Approfondimenti professionali e analisi delle partite consegnati ogni giorno.</string>
+    <string name="onboarding_title_2">Sblocca Contenuti Premium</string>
+    <string name="onboarding_desc_2">Accedi a previsioni dettagliate guardando annunci premiati.</string>
+    <string name="onboarding_title_3">Vantaggi VIP Premium</string>
+    <string name="onboarding_desc_3">Unisciti al VIP per un\'esperienza senza pubblicità e combo esclusive.</string>
+    <string name="btn_continue">CONTINUA</string>
+    <string name="btn_start">INIZIA</string>
+
+    <!-- ComboScreen -->
+    <string name="safe_combo_title">COMBO SICURA</string>
+    <string name="medium_risk_combo_title">COMBO RISCHIO MEDIO</string>
+    <string name="high_risk_combo_title">COMBO ALTO RISCHIO</string>
+    <string name="total_odds">QUOTA TOTALE</string>
+    <string name="recent_perf_format">Prestazioni recenti: %1$s (7 Giorni)</string>
+    <string name="combo_hidden">Combo Nascosta</string>
+    <string name="unlock_combo_subtitle">Sblocca per vedere tutte le selezioni</string>
+    <string name="unlock_combo_ad">GUARDA ANNUNCIO PER SBLOCCARE</string>
+    <string name="high_risk_label">ALTO RISCHIO - ALTA RICOMPENSA</string>
+    <string name="medium_risk_label">RISCHIO MEDIO - BILANCIATO</string>
+    <string name="combined_odds_label">Quote Combinate: </string>
+
+    <!-- LastMatchesScreen -->
+    <string name="winning_predictions">PREVISIONI VINCENTI</string>
+    <string name="performance_label">Tasso di Successo</string>
+    <string name="total_wins">Vittorie Totali</string>
+    <string name="last_7_days">Prestazioni ultimi 7 giorni</string>
+    <string name="last_30_days">Prestazioni ultimi 30 giorni</string>
+    <string name="history_summary_format">Ultimi 7 giorni: %1$dV / %2$dP (%3$d%%)</string>
+    <string name="prediction_label">Scelta: %1$s</string>
+    <string name="see_more_vip">Passa a VIP</string>
+    <string name="see_more_vip_subtitle">L\'accesso VIP offre approfondimenti anticipati e analisi più profonde.</string>
+    <string name="no_stats">Cronologia in aggiornamento. Riprova più tardi.</string>
+
+    <!-- VIP Screen -->
+    <string name="vip_title">VIP PREMIUM</string>
+    <string name="upgrade_to_vip">PASSA A VIP PREMIUM</string>
+    <string name="unlock_everything">SBLOCCA TUTTO ISTANTANEAMENTE</string>
+    <string name="free_user_title">UTENTE GRATUITO</string>
+    <string name="vip_user_title">VIP PREMIUM</string>
+    <string name="free_feature_1">Approfondimenti base sulla partita</string>
+    <string name="free_feature_2">Annunci video obbligatori</string>
+    <string name="free_feature_3">Limiti di sblocco giornalieri</string>
+    <string name="free_feature_4">Accesso ritardato alle scelte</string>
+    <string name="vip_feature_1">Accesso illimitato a tutti i dettagli</string>
+    <string name="vip_feature_2">Niente pubblicità</string>
+    <string name="vip_feature_3">Avvisi push 1 ora prima del calcio d\'inizio</string>
+    <string name="vip_feature_4">Combo premium giornaliere sbloccate</string>
+    <string name="vip_disclaimer">L\'accesso VIP offre approfondimenti anticipati e analisi più profonde. Nessuna previsione è garantita.</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profilo</string>
+    <string name="app_language">Lingua dell\'App</string>
+    <string name="go_to_vip">Esplora VIP</string>
+    <string name="settings_title">IMPOSTAZIONI</string>
+    <string name="account_title">ACCOUNT</string>
+    <string name="restore_purchase">Ripristina Acquisto</string>
+
+    <!-- Legal -->
+    <string name="legal_consent_title">Consenso Legale Obbligatorio</string>
+    <string name="legal_consent_msg">Accettando, confermi di avere più di 18 anni e accetti i nostri Termini d\'Uso e l\'Informativa sulla Privacy. Matchly fornisce analisi statistiche e previsioni informative. NON siamo una piattaforma di scommesse.</string>
+    <string name="accept_terms">Ho 18+ anni e Accetto</string>
+    <string name="view_policy">Leggi Informativa sulla Privacy</string>
+    <string name="view_terms">Leggi Termini d\'Uso</string>
+    <string name="report_data">Segnala Errore</string>
+    <string name="vip_analysis">ANALISI DETTAGLIATA</string>
+    <string name="result_authority_info">La scelta principale determina il risultato complessivo. Le scelte secondarie sono informative.</string>
+    <string name="informational_disclaimer">Le previsioni sono solo a scopo informativo.</string>
+
+    <!-- Confidence Levels -->
+    <string name="confidence_high">Alta</string>
+    <string name="confidence_medium">Media</string>
+    <string name="confidence_low">Bassa</string>
+
+    <!-- Match Detail Labels -->
+    <string name="match_details_score_prediction">Previsione del Risultato</string>
+    <string name="match_details_btts">Entrambe segnano (Sì/No)</string>
+    <string name="match_details_goals_ou">Goal Più/Meno</string>
+    <string name="match_details_corners_ou">Corner Più/Meno</string>
+    <string name="match_details_main_pick_odds">Quota Scelta Principale</string>
+    <string name="match_details_risk_level">Livello di Rischio</string>
+    <string name="match_details_analysis">Analisi</string>
+
+    <!-- Betting Terms -->
+    <string name="pick_btts_yes">Entrambe segnano: Sì</string>
+    <string name="pick_btts_no">Entrambe segnano: No</string>
+    <string name="pick_over_35">Più di 3.5 goal</string>
+    <string name="pick_under_35">Meno di 3.5 goal</string>
+    <string name="pick_over_25">Più di 2.5 goal</string>
+    <string name="pick_under_25">Meno di 2.5 goal</string>
+    <string name="pick_over_15">Più di 1.5 goal</string>
+    <string name="pick_under_15">Meno di 1.5 goal</string>
+    <string name="pick_draw">Pareggio (X)</string>
+    <string name="pick_home_win">Vittoria Casa (1)</string>
+    <string name="pick_away_win">Vittoria Trasferta (2)</string>
+    <string name="pick_home_win_over_15">Vittoria Casa &amp; Più di 1.5</string>
+    <string name="pick_btts_over_25">BTTS &amp; Più di 2.5</string>
+    <string name="pick_double_chance_x2">Doppia Chance X2</string>
+    <string name="pick_home_15_over">Casa Più di 1.5</string>
+    <string name="pick_corners_over_115">Più di 11.5 Corner</string>
+    <string name="pick_corners_under_115">Meno di 11.5 Corner</string>
+    <string name="pick_corners_over_110">Più di 11.0 Corner</string>
+    <string name="pick_corners_under_110">Meno di 11.0 Corner</string>
+    <string name="pick_corners_over_105">Più di 10.5 Corner</string>
+    <string name="pick_corners_under_105">Meno di 10.5 Corner</string>
+    <string name="pick_corners_over_100">Più di 10.0 Corner</string>
+    <string name="pick_corners_under_100">Meno di 10.0 Corner</string>
+    <string name="pick_corners_over_95">Più di 9.5 Corner</string>
+    <string name="pick_corners_under_95">Meno di 9.5 Corner</string>
+    <string name="pick_handicap_minus_1">Handicap -1</string>
+
+</resources>

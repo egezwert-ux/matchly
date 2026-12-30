@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- New Premium UI Strings -->
+    <string name="app_name">Matchly</string>
+    <string name="live_performance">LIVE PERFORMANCE</string>
+    <string name="loyalty_streak">LOYALTY STREAK</string>
+    <string name="streak_day_format">Day %1$d of 7</string>
+    <string name="streak_reward_desc">Stay active for %1$d more days to get 7 Days VIP FREE!</string>
+    <string name="streak_reward_active">CONGRATS! VIP REWARD ACTIVE ✅</string>
+    <string name="success_rate_label">SUCCESS</string>
+    <string name="correct_format">%1$d/%2$d Correct</string>
+    <string name="daily_analysis_summary">DAILY ANALYSIS SUMMARY</string>
+    <string name="ai_summary_desc">Our AI analyzed 150+ metrics for today. High confidence detected in 3 major leagues.</string>
+    <string name="watch_ad_unlock_caps">WATCH AD TO UNLOCK</string>
+
+    <!-- MainScreen & Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_guess">Guess</string>
+    <string name="nav_access">Access</string>
+    <string name="nav_history">History</string>
+    <string name="nav_profile">Profile</string>
+    <string name="home">Home</string>
+    <string name="away">Away</string>
+    <string name="vip">VIP</string>
+    <string name="history">History</string>
+    <string name="safe_combo">SAFE</string>
+    <string name="medium_combo">MEDIUM</string>
+    <string name="high_combo">HIGH</string>
+    <string name="prediction">PREDICTION</string>
+    <string name="confidence">CONFIDENCE</string>
+    <string name="unlock_with_ad">Unlock with Ad</string>
+    <string name="main_pick">MAIN PICK</string>
+    <string name="confidence_info">Statistical estimate</string>
+    <string name="match_in_progress">MATCH IN PROGRESS</string>
+    <string name="live">LIVE</string>
+    <string name="match_finished">FINISHED</string>
+    <string name="unlocks_format">Unlocks: %1$d/5</string>
+    <string name="no_matches">Upcoming matches being analyzed. Check back soon.</string>
+    <string name="no_search_results">No matches found for your search.</string>
+    <string name="featured_pick">DAILY TOP PICK</string>
+    <string name="watch_to_reveal">Watch Ad to Reveal</string>
+    <string name="today">Today</string>
+    <string name="recent_performance">Recent performance: high win rate period</string>
+    <string name="early_access_label">VIP early access: %1$s ago</string>
+    <string name="search_placeholder">Search matches, teams or leagues...</string>
+    <string name="no_internet_connection">No internet connection. Using offline data.</string>
+    <string name="results_update_notice">Results will be updated soon by our expert team.</string>
+    <string name="my_slip">MY SLIP</string>
+    <string name="prediction_unlocked">Prediction Unlocked ✅</string>
+    <string name="maintenance_msg">Preparing Predictions...</string>
+    <string name="hot_pick">🔥 HOT PICK</string>
+    <string name="daily_pick">⭐ DAILY PICK</string>
+    <string name="analyzing_matches">Analyzing latest matches...</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Expert Analysis</string>
+    <string name="onboarding_desc_1">Daily professional insights and match breakdowns delivered to your pocket.</string>
+    <string name="onboarding_title_2">Premium Content</string>
+    <string name="onboarding_desc_2">Unlock detailed predictions and combos by watching rewarded ads.</string>
+    <string name="onboarding_title_3">VIP Benefits</string>
+    <string name="onboarding_desc_3">Join VIP for an ad-free experience, earlier access, and exclusive analysis.</string>
+    <string name="btn_continue">CONTINUE</string>
+    <string name="btn_start">START</string>
+
+    <!-- ComboScreen -->
+    <string name="safe_combo_title">SAFE COMBO</string>
+    <string name="medium_risk_combo_title">MEDIUM RISK COMBO</string>
+    <string name="high_risk_combo_title">HIGH RISK COMBO</string>
+    <string name="total_odds">TOTAL ODDS</string>
+    <string name="recent_perf_format">Recent performance: %1$s (7 Days)</string>
+    <string name="combo_hidden">Combo Hidden</string>
+    <string name="unlock_combo_subtitle">Unlock now to see all matches</string>
+    <string name="unlock_combo_ad">WATCH AD TO UNLOCK</string>
+    <string name="high_risk_label">HIGH RISK – HIGH REWARD</string>
+    <string name="medium_risk_label">MEDIUM RISK – BALANCED</string>
+    <string name="combined_odds_label">Combined Odds: </string>
+
+    <!-- LastMatchesScreen -->
+    <string name="winning_predictions">PAST PREDICTIONS</string>
+    <string name="performance_label">Success Rate</string>
+    <string name="total_wins">Total Wins</string>
+    <string name="last_7_days">Last 7 days performance</string>
+    <string name="last_30_days">Last 30 days performance</string>
+    <string name="history_summary_format">Last 7 days: %1$dW / %2$dL (%3$d%%)</string>
+    <string name="prediction_label">Pick: %1$s</string>
+    <string name="see_more_vip">Upgrade to VIP</string>
+    <string name="see_more_vip_subtitle">VIP members receive earlier access and deeper statistical analysis.</string>
+    <string name="no_stats">Results are being processed. Check back shortly.</string>
+    <string name="status_won">WON</string>
+    <string name="status_lost">LOST</string>
+    <string name="status_pending">PENDING</string>
+
+    <!-- VIP Screen -->
+    <string name="vip_title">VIP PREMIUM</string>
+    <string name="upgrade_to_vip">UPGRADE TO VIP</string>
+    <string name="unlock_everything">UNLOCK ALL INSTANTLY</string>
+    <string name="free_user_title">FREE USER</string>
+    <string name="vip_user_title">VIP PREMIUM</string>
+    <string name="free_feature_1">Basic match insights</string>
+    <string name="free_feature_2">Mandatory video ads</string>
+    <string name="free_feature_3">Max 5 unlocks per day</string>
+    <string name="free_feature_4">Standard pick access</string>
+    <string name="vip_feature_1">Unlimited match details &amp; analysis</string>
+    <string name="vip_feature_2">Zero ads experience</string>
+    <string name="vip_feature_3">Early access &amp; 1h priority alerts</string>
+    <string name="vip_feature_4">All daily combos unlocked</string>
+    <string name="vip_disclaimer">VIP access provides earlier insights and deeper analysis. No prediction is guaranteed.</string>
+    <string name="limited_time_offer">LIMITED TIME OFFER</string>
+    <string name="get_discount_today">Get 60% OFF Today!</string>
+    <string name="special_offer_desc">Unlock all high-odds predictions and detailed analysis.</string>
+    <string name="start_premium_now">START PREMIUM NOW</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="app_language">App Language</string>
+    <string name="go_to_vip">Go to VIP</string>
+    <string name="settings_title">SETTINGS</string>
+    <string name="account_title">ACCOUNT</string>
+    <string name="restore_purchase">Restore Purchase</string>
+    <string name="purchases_restoring">Purchases are being restored...</string>
+
+    <!-- Legal -->
+    <string name="legal_consent_title">Mandatory Legal Consent</string>
+    <string name="legal_consent_msg">By accepting, you confirm you are 18+ and agree to our Terms of Use. Matchly provides statistical analysis for informational purposes only. No outcome is guaranteed.</string>
+    <string name="accept_terms">I am 18+ and I Accept</string>
+    <string name="view_policy">Read Privacy Policy</string>
+    <string name="view_terms">Read Terms of Use</string>
+    <string name="report_data">Report Error</string>
+    <string name="vip_analysis">DETAILED ANALYSIS</string>
+    <string name="result_authority_info">Main pick determines overall result. Side picks are informational.</string>
+    <string name="informational_disclaimer">Predictions are for informational purposes only.</string>
+    <string name="disclaimer_bottom">This app is for informational purposes only. No betting is allowed.</string>
+    <string name="safe_payment">Secure Payment</string>
+    <string name="google_play_trust">Google Play Assurance</string>
+    <string name="join_now">JOIN NOW</string>
+    <string name="weekly_sub">WEEKLY SUBSCRIPTION</string>
+    <string name="monthly_sub">MONTHLY SUBSCRIPTION</string>
+    <string name="yearly_sub">ANNUAL SUBSCRIPTION</string>
+    <string name="best_value">BEST VALUE</string>
+
+    <!-- Confidence Levels -->
+    <string name="confidence_high">High</string>
+    <string name="confidence_medium">Medium</string>
+    <string name="confidence_low">Low</string>
+
+    <!-- Match Details -->
+    <string name="match_result_label">Match Result: %1$s</string>
+    <string name="match_details_score_prediction">Score Prediction</string>
+    <string name="match_details_btts">Both Teams to Score</string>
+    <string name="match_details_goals_ou">Goals Over/Under</string>
+    <string name="match_details_corners_ou">Corners Over/Under</string>
+    <string name="match_details_main_pick_odds">Main Pick Odds</string>
+    <string name="match_details_risk_level">Risk Level</string>
+    <string name="match_details_cards">Cards Over/Under</string>
+    <string name="match_details_analysis">DETAILED ANALYSIS</string>
+    <string name="last_5_matches_perf">LAST 5 MATCHES PERFORMANCE</string>
+    <string name="additional_picks">ADDITIONAL PICKS</string>
+    <string name="match_result">Match Result</string>
+
+    <!-- Prediction Picks -->
+    <string name="pick_btts_yes">BTTS: Yes</string>
+    <string name="pick_btts_no">BTTS: No</string>
+    <string name="pick_over">Over %1$s</string>
+    <string name="pick_under">Under %1$s</string>
+    <string name="pick_over_goals">Over %1$s Goals</string>
+    <string name="pick_under_goals">Under %1$s Goals</string>
+    <string name="pick_over_corners">Over %1$s Corners</string>
+    <string name="pick_under_corners">Under %1$s Corners</string>
+    <string name="pick_home_win">Home Win (1)</string>
+    <string name="pick_away_win">Away Win (2)</string>
+    <string name="pick_draw">Draw (X)</string>
+    <string name="pick_double_chance_x2">Double Chance (X2)</string>
+    <string name="pick_btts_over_25" translatable="false">BTTS &amp; Over 2.5</string>
+    <string name="pick_corners_over_100" translatable="false">Over 10.5 Corners</string>
+    <string name="pick_corners_over_105" translatable="false">Over 10.5 Corners</string>
+    <string name="pick_corners_over_110" translatable="false">Over 11.5 Corners</string>
+    <string name="pick_corners_over_115" translatable="false">Over 11.5 Corners</string>
+    <string name="pick_corners_over_95" translatable="false">Over 9.5 Corners</string>
+    <string name="pick_corners_under_100" translatable="false">Under 10.5 Corners</string>
+    <string name="pick_corners_under_105" translatable="false">Under 10.5 Corners</string>
+    <string name="pick_corners_under_110" translatable="false">Under 11.5 Corners</string>
+    <string name="pick_corners_under_115" translatable="false">Under 11.5 Corners</string>
+    <string name="pick_corners_under_95" translatable="false">Under 9.5 Corners</string>
+    <string name="pick_handicap_minus_1" translatable="false">Handicap (-1)</string>
+    <string name="pick_home_15_over" translatable="false">Home Over 1.5</string>
+    <string name="pick_home_win_over_15" translatable="false">Home Win &amp; Over 1.5</string>
+    <string name="pick_over_15" translatable="false">Over 1.5</string>
+    <string name="pick_over_25" translatable="false">Over 2.5</string>
+    <string name="pick_over_35" translatable="false">Over 3.5</string>
+    <string name="pick_under_15" translatable="false">Under 1.5</string>
+    <string name="pick_under_25" translatable="false">Under 2.5</string>
+    <string name="pick_under_35" translatable="false">Under 3.5</string>
+    <string name="save_to_gallery">SAVE TO GALLERY</string>
+    <string name="save_success">Saved to gallery!</string>
+    <string name="error_label">Error</string>
+
+    <!-- HT / İLK YARI -->
+    <string name="pick_ht_home">HT: Home Win (1)</string>
+    <string name="pick_ht_away">HT: Away Win (2)</string>
+    <string name="pick_ht_draw">HT: Draw (X)</string>
+
+    <string name="status_vip">User Status: VIP Member</string>
+    <string name="status_standard">User Status: Standard User</string>
+    <string name="tools_title">TOOLS</string>
+    <string name="odds_calculator">Odds Calculator</string>
+    <string name="open">Open</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="notifications_title">NOTIFICATIONS</string>
+    <string name="high_odds_alerts">High Odds Alerts</string>
+    <string name="safe_picks_alerts">Safe Picks Alerts</string>
+    <string name="support_legal_title">SUPPORT &amp; LEGAL</string>
+    <string name="contact_us">Contact Us</string>
+    <string name="support">Support</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="read">Read</string>
+
+    <string name="history_title">HISTORY</string>
+    <string name="all_matches_tab">All Matches</string>
+    <string name="winning_scores_tab">Score Wins</string>
+    <string name="no_history_found">No matches found in the last 7 days.</string>
+    <string name="won_status">WON</string>
+    <string name="most_popular_monthly">MOST POPULAR MONTHLY</string>
+    <string name="sponsored">SPONSORED</string>
+    <string name="unlock_confirm_title">Unlock Prediction?</string>
+    <string name="unlock_confirm_desc">Are you sure you want to spend %1$d credits to unlock this section?</string>
+    <string name="cancel">Cancel</string>
+    <string name="unlock">Unlock</string>
+    <string name="guess_earn">GUESS &amp; EARN</string>
+    <string name="daily_challenge">Daily Challenge</string>
+    <string name="guess_desc">Predict the outcomes correctly to earn +10 Credits for each win!</string>
+    <string name="guess_home">HOME</string>
+    <string name="guess_draw">DRAW</string>
+    <string name="guess_away">AWAY</string>
+    <string name="my_profile">MY PROFILE</string>
+    <string name="level_format">LEVEL %1$d</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="credits_label">Credits</string>
+    <string name="accuracy_label">Accuracy</string>
+    <string name="streak_label">Streak</string>
+    <string name="rank_label">Rank</string>
+    <string name="refer_friend">Refer a Friend</string>
+    <string name="help_feedback">Help &amp; Feedback</string>
+    <string name="recent_activity">Recent Activity</string>
+    <string name="your_referral_code">Your Referral Code</string>
+    <string name="copied_to_clipboard">Copied to clipboard!</string>
+    <string name="referral_reward_desc">Get 1 Day VIP</string>
+    <string name="leaderboard_title">LEADERBOARD</string>
+    <string name="predictor_label">PREDICTOR</string>
+    <string name="you_label">(You)</string>
+    <string name="accuracy_cap">ACCURACY</string>
+    <string name="premium_label">PREMIUM</string>
+    <string name="unlock_credits">Unlock with %1$d Credits</string>
+    <string name="watch_ad_unlock">Watch Ad to Unlock</string>
+    <string name="vip_only">VIP Only</string>
+    <string name="unlock_prediction">Unlock Prediction</string>
+    <string name="your_current_streak">Your Current Streak</string>
+    <string name="days_label">Days</string>
+    <string name="win_prob">Win Prob.</string>
+    <string name="view_match">View Match</string>
+    <string name="ai_best_pick">AI Best Pick</string>
+    <string name="high_prob_result">High Probability Result</string>
+    <string name="win_chance">Win Chance</string>
+    <string name="prediction_history">PREDICTION HISTORY</string>
+    <string name="all_tips">ALL TIPS</string>
+    <string name="won_only">WON ONLY</string>
+    <string name="total_tips">TOTAL TIPS</string>
+    <string name="wins_label">WINS</string>
+    <string name="profit_label">PROFIT</string>
+    <string name="result_label">Result: %1$d-%2$d</string>
+    <string name="logout">Logout</string>
+
+    <!-- New UI Strings -->
+    <string name="premium_member">PREMIUM MEMBER</string>
+    <string name="standard_user">STANDARD USER</string>
+    <string name="login_btn">LOGIN</string>
+    <string name="share_code_title">Share My Code</string>
+    <string name="share_code_msg">Join me on Matchly and use my referral code %1$s to get 1 day VIP access! Download here: https://play.google.com/store/apps/details?id=com.matchly.predictions</string>
+    <string name="feedback_dialog_title">Send Feedback</string>
+    <string name="feedback_dialog_hint">Your thoughts...</string>
+    <string name="submit_btn">Submit</string>
+    <string name="referral_dialog_title">Referral Code</string>
+    <string name="referral_dialog_desc">Enter a friend\'s code to get 1 day of VIP access!</string>
+    <string name="apply_btn">Apply</string>
+    <string name="select_lang_title">Select Language</string>
+    <string name="all_sports">All</string>
+    <string name="no_matches_sport">No matches available for this sport today.</string>
+    <string name="share_matchly_msg">Hey! I\'m using Matchly to get professional AI sports predictions. Join me here: https://play.google.com/store/apps/details?id=com.matchly.predictions</string>
+    <string name="share_matchly_title">Share Matchly</string>
+    <string name="daily_limit_reached">Daily guess limit reached (%1$d matches)</string>
+    <string name="login_to_use_credits">Please login to use credits!</string>
+    <string name="login_to_participate">Please login to participate!</string>
+    <string name="daily_reward_title">Daily Reward</string>
+    <string name="claim_reward_btn">Claim</string>
+    <string name="confirm_guess">Confirm Guess</string>
+    <string name="are_you_sure">Are you sure?</string>
+    <string name="fame">Fame</string>
+
+    <!-- Firebase / Google Auth -->
+    <string name="default_web_client_id" translatable="false">363064887882-lp33l3ptshqsjn3taqbe5eji89tohdkh.apps.googleusercontent.com</string>
+</resources>

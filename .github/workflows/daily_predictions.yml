@@ -1,0 +1,57 @@
+name: Daily AI Predictions & Results
+
+on:
+  schedule:
+    - cron: '30 1 * * *'   # 04:30 TR - gece biten maclarin sonucu + gunun fiksturu
+    - cron: '40 12 * * *'  # 15:40 TR - gunduz guncellemesi
+  workflow_dispatch:
+  push:
+    paths:
+      - 'free_auto_predictions.py'
+      - '.github/workflows/daily_predictions.yml'
+
+permissions:
+  contents: write   # docs/*.json commit + push icin
+  models: read      # GitHub Models (GITHUB_TOKEN ile AI analiz) icin
+
+concurrency:
+  group: daily-predictions
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Generate fixtures, AI analysis and settle results
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_KEY: ${{ secrets.GEMINI_KEY }}
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_BASE_URL: ${{ secrets.AI_BASE_URL }}
+          AI_MODEL: ${{ secrets.AI_MODEL }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python free_auto_predictions.py
+
+      - name: Commit and push updates
+        run: |
+          git config user.name "matchly-bot"
+          git config user.email "matchly-bot@users.noreply.github.com"
+          git add docs/
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Auto update: daily fixtures, AI analysis and results"
+            git push
+          fi

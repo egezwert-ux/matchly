@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Matchly Predicciones</string>
+
+    <!-- MainScreen & Navigation -->
+    <string name="home">Inicio</string>
+    <string name="vip">VIP</string>
+    <string name="history">Historial</string>
+    <string name="safe_combo">SEGURO</string>
+    <string name="medium_combo">MEDIO</string>
+    <string name="high_combo">ALTO</string>
+    <string name="prediction">PREDICCIÓN</string>
+    <string name="confidence">CONFIANZA</string>
+    <string name="unlock_with_ad">Desbloquear con Anuncio</string>
+    <string name="main_pick">ELECCIÓN PRINCIPAL</string>
+    <string name="confidence_info">Estimación estadística</string>
+    <string name="match_in_progress">PARTIDO EN CURSO</string>
+    <string name="live">EN VIVO</string>
+    <string name="unlocks_format">Desbloqueos: %1$d/5</string>
+    <string name="no_matches">Analizando próximos partidos. Vuelve pronto.</string>
+    <string name="no_search_results">No se encontraron partidos para tu búsqueda.</string>
+    <string name="featured_pick">MEJOR ELECCIÓN DIARIA</string>
+    <string name="watch_to_reveal">Ver Anuncio para Revelar</string>
+    <string name="today">Hoy</string>
+    <string name="recent_performance">Rendimiento reciente: Período de alto éxito</string>
+    <string name="early_access_label">Acceso VIP anticipado: hace %1$s</string>
+    <string name="search_placeholder">Buscar partidos o ligas...</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Análisis Experto Diario</string>
+    <string name="onboarding_desc_1">Información profesional y desgloses de partidos entregados diariamente.</string>
+    <string name="onboarding_title_2">Desbloquear Contenido Premium</string>
+    <string name="onboarding_desc_2">Accede a predicciones detalladas viendo anuncios recompensados.</string>
+    <string name="onboarding_title_3">Beneficios VIP Premium</string>
+    <string name="onboarding_desc_3">Únete a VIP para una experiencia sin anuncios y combos exclusivos.</string>
+    <string name="btn_continue">CONTINUAR</string>
+    <string name="btn_start">EMPEZAR</string>
+
+    <!-- ComboScreen -->
+    <string name="safe_combo_title">COMBO SEGURO</string>
+    <string name="medium_risk_combo_title">COMBO RIESGO MEDIO</string>
+    <string name="high_risk_combo_title">COMBO ALTO RIESGO</string>
+    <string name="total_odds">CUOTA TOTAL</string>
+    <string name="recent_perf_format">Rendimiento reciente: %1$s (7 Días)</string>
+    <string name="combo_hidden">Combo Oculto</string>
+    <string name="unlock_combo_subtitle">Desbloquea para ver todas las selecciones</string>
+    <string name="unlock_combo_ad">VER ANUNCIO PARA DESBLOQUEAR</string>
+    <string name="high_risk_label">ALTO RIESGO - ALTA RECOMPENSA</string>
+    <string name="medium_risk_label">RIESGO MEDIO - EQUILIBRADO</string>
+    <string name="combined_odds_label">Cuotas Combinadas: </string>
+
+    <!-- LastMatchesScreen -->
+    <string name="winning_predictions">PREDICCIONES GANADORAS</string>
+    <string name="performance_label">Tasa de Éxito</string>
+    <string name="total_wins">Victorias Totales</string>
+    <string name="last_7_days">Rendimiento últimos 7 días</string>
+    <string name="last_30_days">Rendimiento últimos 30 días</string>
+    <string name="history_summary_format">Últimos 7 días: %1$dV / %2$dD (%3$d%%)</string>
+    <string name="prediction_label">Elección: %1$s</string>
+    <string name="see_more_vip">Mejorar a VIP</string>
+    <string name="see_more_vip_subtitle">El acceso VIP ofrece información anticipada y análisis más profundos.</string>
+    <string name="no_stats">Actualizando historial. Por favor, vuelve más tarde.</string>
+
+    <!-- VIP Screen -->
+    <string name="vip_title">VIP PREMIUM</string>
+    <string name="upgrade_to_vip">PASAR A VIP PREMIUM</string>
+    <string name="unlock_everything">DESBLOQUEAR TODO AL INSTANTE</string>
+    <string name="free_user_title">USUARIO GRATUITO</string>
+    <string name="vip_user_title">VIP PREMIUM</string>
+    <string name="free_feature_1">Información básica del partido</string>
+    <string name="free_feature_2">Anuncios de video obligatorios</string>
+    <string name="free_feature_3">Límites de desbloqueo diarios</string>
+    <string name="free_feature_4">Acceso retardado a elecciones</string>
+    <string name="vip_feature_1">Acceso ilimitado a todos los detalles</string>
+    <string name="vip_feature_2">Sin anuncios</string>
+    <string name="vip_feature_3">Alertas push 1 hora antes del inicio</string>
+    <string name="vip_feature_4">Combos premium diarios desbloqueados</string>
+    <string name="vip_disclaimer">El acceso VIP ofrece información anticipada y análisis más profundos. Ninguna predicción está garantizada.</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Perfil</string>
+    <string name="app_language">Idioma de la Aplicación</string>
+    <string name="go_to_vip">Explorar VIP</string>
+    <string name="settings_title">AJUSTES</string>
+    <string name="account_title">CUENTA</string>
+    <string name="restore_purchase">Restaurar Compra</string>
+
+    <!-- Legal -->
+    <string name="legal_consent_title">Consentimiento Legal Obligatorio</string>
+    <string name="legal_consent_msg">Al aceptar, confirmas que eres mayor de 18 años y aceptas nuestros Términos de Uso y Política de Privacidad. Matchly ofrece análisis estadísticos y predicciones informativas. NO somos una plataforma de apuestas.</string>
+    <string name="accept_terms">Soy mayor de 18 y Acepto</string>
+    <string name="view_policy">Leer Política de Privacidad</string>
+    <string name="view_terms">Leer Términos de Uso</string>
+    <string name="report_data">Reportar Error</string>
+    <string name="vip_analysis">ANÁLISIS DETALLADO</string>
+    <string name="result_authority_info">La elección principal determina el resultado global. Las elecciones secundarias son informativas.</string>
+    <string name="informational_disclaimer">Las predicciones son solo para fines informativos.</string>
+
+    <!-- Confidence Levels -->
+    <string name="confidence_high">Alta</string>
+    <string name="confidence_medium">Media</string>
+    <string name="confidence_low">Baja</string>
+
+    <!-- Match Detail Labels -->
+    <string name="match_details_score_prediction">Predicción del Marcador</string>
+    <string name="match_details_btts">Ambos Marcan (Sí/No)</string>
+    <string name="match_details_goals_ou">Goles Más/Menos</string>
+    <string name="match_details_corners_ou">Córners Más/Menos</string>
+    <string name="match_details_main_pick_odds">Cuota Elección Principal</string>
+    <string name="match_details_risk_level">Nivel de Riesgo</string>
+    <string name="match_details_analysis">Análisis</string>
+
+    <!-- Betting Terms -->
+    <string name="pick_btts_yes">Ambos marcan: Sí</string>
+    <string name="pick_btts_no">Ambos marcan: No</string>
+    <string name="pick_over_35">Más de 3.5 goles</string>
+    <string name="pick_under_35">Menos de 3.5 goles</string>
+    <string name="pick_over_25">Más de 2.5 goles</string>
+    <string name="pick_under_25">Menos de 2.5 goles</string>
+    <string name="pick_over_15">Más de 1.5 goles</string>
+    <string name="pick_under_15">Menos de 1.5 goles</string>
+    <string name="pick_draw">Empate (X)</string>
+    <string name="pick_home_win">Gana Local (1)</string>
+    <string name="pick_away_win">Gana Visitante (2)</string>
+    <string name="pick_home_win_over_15">Gana Local y Más de 1.5</string>
+    <string name="pick_btts_over_25">Ambos marcan y Más de 2.5</string>
+    <string name="pick_double_chance_x2">Doble Oportunidad X2</string>
+    <string name="pick_home_15_over">Local Más de 1.5</string>
+    <string name="pick_corners_over_115">Más de 11.5 Córners</string>
+    <string name="pick_corners_under_115">Menos de 11.5 Córners</string>
+    <string name="pick_corners_over_110">Más de 11.0 Córners</string>
+    <string name="pick_corners_under_110">Menos de 11.0 Córners</string>
+    <string name="pick_corners_over_105">Más de 10.5 Córners</string>
+    <string name="pick_corners_under_105">Menos de 10.5 Córners</string>
+    <string name="pick_corners_over_100">Más de 10.0 Córners</string>
+    <string name="pick_corners_under_100">Menos de 10.0 Córners</string>
+    <string name="pick_corners_over_95">Más de 9.5 Córners</string>
+    <string name="pick_corners_under_95">Menos de 9.5 Córners</string>
+    <string name="pick_handicap_minus_1">Hándicap -1</string>
+    <string name="logout">Cerrar sesión</string>
+
+    <!-- New UI Strings -->
+    <string name="premium_member">MIEMBRO PREMIUM</string>
+    <string name="standard_user">USUARIO ESTÁNDAR</string>
+    <string name="login_btn">INICIAR SESIÓN</string>
+    <string name="share_code_title">Compartir mi código</string>
+    <string name="share_code_msg">¡Únete a Matchly y usa mi código de referido %1$s para obtener 7 días de acceso VIP! Descárgalo aquí: https://play.google.com/store/apps/details?id=com.matchly.predictions</string>
+    <string name="feedback_dialog_title">Enviar comentarios</string>
+    <string name="feedback_dialog_hint">Tus pensamientos...</string>
+    <string name="submit_btn">Enviar</string>
+    <string name="referral_dialog_title">Código de Referido</string>
+    <string name="referral_dialog_desc">¡Introduce el código de un amigo para obtener 7 días de acceso VIP!</string>
+    <string name="apply_btn">Aplicar</string>
+    <string name="select_lang_title">Seleccionar idioma</string>
+    <string name="all_sports">Todo</string>
+    <string name="no_matches_sport">No hay partidos disponibles para este deporte hoy.</string>
+    <string name="share_matchly_msg">¡Hola! Estoy usando Matchly para obtener predicciones deportivas profesionales por IA. Únete aquí: https://play.google.com/store/apps/details?id=com.matchly.predictions</string>
+    <string name="share_matchly_title">Compartir Matchly</string>
+    <string name="daily_limit_reached">Se ha alcanzado el límite diario de predicciones (%1$d partidos)</string>
+    <string name="login_to_use_credits">¡Inicia sesión para usar créditos!</string>
+    <string name="login_to_participate">¡Inicia sesión para participar!</string>
+    <string name="daily_reward_title">Recompensa Diaria</string>
+    <string name="claim_reward_btn">Reclamar</string>
+</resources>

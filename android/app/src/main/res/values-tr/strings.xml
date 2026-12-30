@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- New Premium UI Strings -->
+    <string name="app_name">Matchly</string>
+    <string name="live_performance">CANLI PERFORMANS</string>
+    <string name="loyalty_streak">SADAKAT SERİSİ</string>
+    <string name="streak_day_format">Gün %1$d / 7</string>
+    <string name="streak_reward_desc">7 Günlük ÜCRETSİZ VIP için %1$d gün daha aktif kal!</string>
+    <string name="streak_reward_active">TEBRİKLER! VIP ÖDÜLÜ AKTİF ✅</string>
+    <string name="success_rate_label">BAŞARI</string>
+    <string name="correct_format">%1$d/%2$d İsabet</string>
+    <string name="daily_analysis_summary">GÜNLÜK ANALİZ ÖZETİ</string>
+    <string name="ai_summary_desc">Yapay zekamız bugün için 150+ metriği analiz etti. 3 büyük ligde yüksek güven saptandı.</string>
+    <string name="watch_ad_unlock_caps">REKLAM İZLE VE AÇ</string>
+
+    <!-- MainScreen & Navigation -->
+    <string name="nav_home">Anasayfa</string>
+    <string name="nav_guess">Tahmin</string>
+    <string name="nav_access">Erişim</string>
+    <string name="nav_history">Geçmiş</string>
+    <string name="nav_profile">Profil</string>
+    <string name="home">Anasayfa</string>
+    <string name="away">Deplasman</string>
+    <string name="vip">VIP</string>
+    <string name="history">Geçmiş</string>
+    <string name="safe_combo">GÜVENLİ</string>
+    <string name="medium_combo">ORTA RİSK</string>
+    <string name="high_combo">YÜKSEK RİSK</string>
+    <string name="prediction">TAHMİN</string>
+    <string name="confidence">GÜVEN</string>
+    <string name="unlock_with_ad">Tahmini Açmak İçin Reklam İzle</string>
+    <string name="main_pick">ANA TERCİH</string>
+    <string name="confidence_info">İstatistiksel tahmin</string>
+    <string name="match_in_progress">MAÇ DEVAM EDİYOR</string>
+    <string name="live">CANLI</string>
+    <string name="match_finished">BİTTİ</string>
+    <string name="unlocks_format">Kilit Açma: %1$d/5</string>
+    <string name="no_matches">Gelecek maçlar analiz ediliyor. Yakında burada olacak.</string>
+    <string name="no_search_results">Aramanızla eşleşen maç bulunamadı.</string>
+    <string name="featured_pick">GÜNÜN TERCİHİ</string>
+    <string name="watch_to_reveal">Görmek İçin Reklam İzle</string>
+    <string name="today">Bugün</string>
+    <string name="recent_performance">Son performans: Yüksek başarı oranı</string>
+    <string name="early_access_label">VIP erken erişim: %1$s önce</string>
+    <string name="search_placeholder">Maç, takım veya lig ara...</string>
+    <string name="no_internet_connection">İnternet bağlantısı yok. Çevrimdışı veriler gösteriliyor.</string>
+    <string name="results_update_notice">Sonuçlar uzman ekibimiz tarafından kısa sürede güncellenecektir.</string>
+    <string name="my_slip">KUPONUM</string>
+    <string name="prediction_unlocked">Tahmin Açıldı ✅</string>
+    <string name="maintenance_msg">Tahminler Hazırlanıyor...</string>
+    <string name="hot_pick">🔥 SICAK TERCİH</string>
+    <string name="daily_pick">⭐ GÜNÜN TERCİHİ</string>
+    <string name="analyzing_matches">Güncel maçlar analiz ediliyor...</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Uzman Analizi</string>
+    <string name="onboarding_desc_1">Günlük profesyonel öngörüler ve maç detayları cebinizde.</string>
+    <string name="onboarding_title_2">Premium İçerik</string>
+    <string name="onboarding_desc_2">Ödüllü reklamları izleyerek detaylı tahminleri ve kuponları açın.</string>
+    <string name="onboarding_title_3">VIP Avantajları</string>
+    <string name="onboarding_desc_3">Reklamsız deneyim, erken erişim ve özel analizler için VIP\'ye katılın.</string>
+    <string name="btn_continue">DEVAM ET</string>
+    <string name="btn_start">BAŞLA</string>
+
+    <!-- ComboScreen -->
+    <string name="safe_combo_title">GÜVENLİ KUPON</string>
+    <string name="medium_risk_combo_title">ORTA RİSKLİ KUPON</string>
+    <string name="high_risk_combo_title">YÜKSEK RİSKLİ KUPON</string>
+    <string name="total_odds">TOPLAM ORAN</string>
+    <string name="recent_perf_format">Son performans: %1$s (7 Gün)</string>
+    <string name="combo_hidden">Kupon Gizli</string>
+    <string name="unlock_combo_subtitle">Tüm maçları görmek için şimdi açın</string>
+    <string name="unlock_combo_ad">AÇMAK İÇİN REKLAM İZLE</string>
+    <string name="high_risk_label">YÜKSEK RİSK – YÜKSEK KAZANÇ</string>
+    <string name="medium_risk_label">ORTA RİSK – DENGELİ</string>
+    <string name="combined_odds_label">Toplam Oran: </string>
+
+    <!-- LastMatchesScreen -->
+    <string name="winning_predictions">GEÇMİŞ TAHMİNLER</string>
+    <string name="performance_label">Başarı Oranı</string>
+    <string name="total_wins">Toplam Kazanç</string>
+    <string name="last_7_days">Son 7 günlük performans</string>
+    <string name="last_30_days">Son 30 günlük performans</string>
+    <string name="history_summary_format">Son 7 gün: %1$dG / %2$dM (%% %3$d)</string>
+    <string name="prediction_label">Tercih: %1$s</string>
+    <string name="see_more_vip">VIP Üyeliğe Geç</string>
+    <string name="see_more_vip_subtitle">VIP üyeler erken erişim ve daha derin istatistiksel analizler alır.</string>
+    <string name="no_stats">Sonuçlar işleniyor. Kısa süre sonra tekrar kontrol edin.</string>
+    <string name="status_won">KAZANDI</string>
+    <string name="status_lost">KAYBETTİ</string>
+    <string name="status_pending">BEKLİYOR</string>
+
+    <!-- VIP Screen -->
+    <string name="vip_title">VIP PREMIUM</string>
+    <string name="upgrade_to_vip">VIP ÜYELİĞE GEÇ</string>
+    <string name="unlock_everything">HEPSİNİ ANINDA AÇ</string>
+    <string name="free_user_title">ÜCRETSİZ KULLANICI</string>
+    <string name="vip_user_title">VIP PREMIUM</string>
+    <string name="free_feature_1">Temel maç bilgileri</string>
+    <string name="free_feature_2">Zorunlu video reklamlar</string>
+    <string name="free_feature_3">Günde en fazla 5 kilit açma</string>
+    <string name="free_feature_4">Standart tahmin erişimi</string>
+    <string name="vip_feature_1">Sınırsız maç detayı ve analiz</string>
+    <string name="vip_feature_2">Reklamsız deneyim</string>
+    <string name="vip_feature_3">Erken erişim ve öncelikli bildirimler</string>
+    <string name="vip_feature_4">Tüm günlük kuponlar açık</string>
+    <string name="vip_disclaimer">VIP erişim daha erken bilgiler ve derin analiz sağlar. Hiçbir tahmin garantili değildir.</string>
+    <string name="limited_time_offer">SINIRLI SÜRELİ TEKLİF</string>
+    <string name="get_discount_today">Bugün %%60 İndirim Kazanın!</string>
+    <string name="special_offer_desc">Tüm yüksek oranlı tahminleri ve detaylı analizleri açın.</string>
+    <string name="start_premium_now">ŞİMDİ PREMİUM\'A BAŞLA</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profil</string>
+    <string name="app_language">Uygulama Dili</string>
+    <string name="go_to_vip">VIP\'ye Geç</string>
+    <string name="settings_title">AYARLAR</string>
+    <string name="account_title">HESAP</string>
+    <string name="restore_purchase">Satın Alımları Geri Yükle</string>
+    <string name="purchases_restoring">Satın alımlar geri yükleniyor...</string>
+
+    <!-- Legal -->
+    <string name="legal_consent_title">Yasal Onay</string>
+    <string name="legal_consent_msg">Kabul ederek 18 yaşından büyük olduğunuzu ve Kullanım Şartlarımızı onayladığınızı onaylarsınız. Matchly sadece bilgilendirme amaçlı istatistiksel analiz sağlar. Hiçbir sonuç garanti edilmez.</string>
+    <string name="accept_terms">18 Yaşından Büyük Olarak Kabul Ediyorum</string>
+    <string name="view_policy">Gizlilik Politikasını Oku</string>
+    <string name="view_terms">Kullanım Şartlarını Oku</string>
+    <string name="report_data">Hata Bildir</string>
+    <string name="vip_analysis">DETAYLI ANALİZ</string>
+    <string name="result_authority_info">Ana tercih genel sonucu belirler. Yan tahminler bilgilendirme amaçlıdır.</string>
+    <string name="informational_disclaimer">Tahminler sadece bilgilendirme amaçlıdır.</string>
+
+    <!-- Confidence Levels -->
+    <string name="confidence_high">Yüksek</string>
+    <string name="confidence_medium">Orta</string>
+    <string name="confidence_low">Düşük</string>
+
+    <!-- Match Details -->
+    <string name="match_result_label">Maç Sonucu: %1$s</string>
+    <string name="match_details_score_prediction">Skor Tahmini</string>
+    <string name="match_details_btts">Karşılıklı Gol</string>
+    <string name="match_details_goals_ou">Gol Alt/Üst</string>
+    <string name="match_details_corners_ou">Korner Alt/Üst</string>
+    <string name="match_details_main_pick_odds">Ana Tercih Oranı</string>
+    <string name="match_details_risk_level">Risk Seviyesi</string>
+    <string name="match_details_cards">Kart Alt/Üst</string>
+    <string name="match_details_analysis">DETAYLI ANALİZ</string>
+    <string name="last_5_matches_perf">SON 5 MAÇ PERFORMANSI</string>
+    <string name="additional_picks">EK TAHMİNLER</string>
+    <string name="match_result">Maç Sonucu</string>
+
+    <!-- Prediction Picks -->
+    <string name="pick_btts_yes">KG VAR: Evet</string>
+    <string name="pick_btts_no">KG YOK: Hayır</string>
+    <string name="pick_over">%1$s Üst</string>
+    <string name="pick_under">%1$s Alt</string>
+    <string name="pick_over_goals">%1$s Gol Üst</string>
+    <string name="pick_under_goals">%1$s Gol Alt</string>
+    <string name="pick_over_corners">%1$s Korner Üst</string>
+    <string name="pick_under_corners">%1$s Korner Alt</string>
+    <string name="pick_home_win">Ev Sahibi (1)</string>
+    <string name="pick_away_win">Deplasman (2)</string>
+    <string name="pick_draw">Beraberlik (X)</string>
+    <string name="pick_double_chance_x2">Çifte Şans (X2)</string>
+    <string name="pick_btts_over_25">KG Var ve 2.5 Üst</string>
+    <string name="pick_corners_over_100">10.5 Korner Üst</string>
+    <string name="pick_corners_over_105">10.5 Korner Üst</string>
+    <string name="pick_corners_over_110">11.5 Korner Üst</string>
+    <string name="pick_corners_over_115">11.5 Korner Üst</string>
+    <string name="pick_corners_over_95">9.5 Korner Üst</string>
+    <string name="pick_corners_under_100">10.5 Korner Alt</string>
+    <string name="pick_corners_under_105">10.5 Korner Alt</string>
+    <string name="pick_corners_under_110">11.5 Korner Alt</string>
+    <string name="pick_corners_under_115">11.5 Korner Alt</string>
+    <string name="pick_corners_under_95">9.5 Korner Alt</string>
+    <string name="pick_handicap_minus_1">Handikap (-1)</string>
+    <string name="pick_home_15_over">Ev 1.5 Üst</string>
+    <string name="pick_home_win_over_15">Ev Sahibi ve 1.5 Üst</string>
+    <string name="pick_over_15">1.5 Üst</string>
+    <string name="pick_over_25">2.5 Üst</string>
+    <string name="pick_over_35">3.5 Üst</string>
+    <string name="pick_under_15">1.5 Alt</string>
+    <string name="pick_under_25">2.5 Alt</string>
+    <string name="pick_under_35">3.5 Alt</string>
+
+    <!-- HT / İLK YARI -->
+    <string name="pick_ht_home">İY: Ev Sahibi (1)</string>
+    <string name="pick_ht_away">İY: Deplasman (2)</string>
+    <string name="pick_ht_draw">İY: Beraberlik (X)</string>
+    <string name="save_to_gallery">GALERİYE KAYDET</string>
+    <string name="save_success">Galeriye kaydedildi!</string>
+    <string name="error_label">Hata</string>
+
+    <string name="status_vip">Kullanıcı Durumu: VIP Üye</string>
+    <string name="status_standard">Kullanıcı Durumu: Standart Kullanıcı</string>
+    <string name="tools_title">ARAÇLAR</string>
+    <string name="odds_calculator">Oran Hesaplayıcı</string>
+    <string name="open">Aç</string>
+    <string name="dark_mode">Karanlık Mod</string>
+    <string name="notifications_title">BİLDİRİMLER</string>
+    <string name="high_odds_alerts">Yüksek Oran Uyarıları</string>
+    <string name="safe_picks_alerts">Güvenli Tercih Uyarıları</string>
+    <string name="support_legal_title">DESTEK VE YASAL</string>
+    <string name="contact_us">Bize Ulaşın</string>
+    <string name="support">Destek</string>
+    <string name="privacy_policy">Gizlilik Politikası</string>
+    <string name="read">Oku</string>
+    <string name="history_title">GEÇMİŞ</string>
+    <string name="all_matches_tab">Tüm Maçlar</string>
+    <string name="winning_scores_tab">Skor Kazançları</string>
+    <string name="no_history_found">Son 7 güne ait sonuç bulunamadı.</string>
+    <string name="won_status">KAZANDI</string>
+    <string name="most_popular_monthly">AYIN EN POPÜLERİ</string>
+    <string name="disclaimer_bottom">Bu uygulama sadece bilgilendirme amaçlıdır. Bahis oynatılmaz.</string>
+    <string name="safe_payment">Güvenli Ödeme</string>
+    <string name="google_play_trust">Google Play Güvencesi</string>
+    <string name="join_now">KATIL</string>
+    <string name="weekly_sub">HAFTALIK ABONELİK</string>
+    <string name="monthly_sub">AYLIK ABONELİK</string>
+    <string name="yearly_sub">YILLIK ABONELİK</string>
+    <string name="best_value">EN POPÜLER</string>
+    <string name="sponsored">SPONSORLU</string>
+    <string name="unlock_confirm_title">Tahmini Aç?</string>
+    <string name="unlock_confirm_desc">Bu bölümü açmak için %1$d kredi harcamak istediğinizden emin misiniz?</string>
+    <string name="cancel">İptal</string>
+    <string name="unlock">Aç</string>
+    <string name="guess_earn">TAHMİN ET VE KAZAN</string>
+    <string name="daily_challenge">Günlük Yarışma</string>
+    <string name="guess_desc">Sonuçları doğru tahmin ederek her galibiyet için +10 Kredi kazanın!</string>
+    <string name="guess_home">EV</string>
+    <string name="guess_draw">BERABERE</string>
+    <string name="guess_away">DEPLASMAN</string>
+    <string name="my_profile">PROFİLİM</string>
+    <string name="level_format">SEVİYE %1$d</string>
+    <string name="quick_actions">Hızlı İşlemler</string>
+    <string name="credits_label">Kredi</string>
+    <string name="accuracy_label">Doğruluk</string>
+    <string name="streak_label">Seri</string>
+    <string name="rank_label">Sıra</string>
+    <string name="refer_friend">Arkadaşını Davet Et</string>
+    <string name="help_feedback">Yardım ve Geri Bildirim</string>
+    <string name="recent_activity">Son Etkinlik</string>
+    <string name="your_referral_code">Referans Kodun</string>
+    <string name="copied_to_clipboard">Panoya kopyalandı!</string>
+    <string name="referral_reward_desc">1 Gün VIP Kazan</string>
+    <string name="leaderboard_title">SIRALAMA</string>
+    <string name="predictor_label">TAHMİNCİ</string>
+    <string name="you_label">(Sen)</string>
+    <string name="accuracy_cap">DOĞRULUK</string>
+    <string name="premium_label">PREMIUM</string>
+    <string name="unlock_credits">%1$d Kredi ile Aç</string>
+    <string name="watch_ad_unlock">Açmak için Reklam İzle</string>
+    <string name="vip_only">Sadece VIP</string>
+    <string name="unlock_prediction">Tahmini Aç</string>
+    <string name="your_current_streak">Mevcut Serin</string>
+    <string name="days_label">Gün</string>
+    <string name="win_prob">Kazanma Olasılığı</string>
+    <string name="view_match">Maçı Görüntüle</string>
+    <string name="ai_best_pick">AI En İyi Tercih</string>
+    <string name="high_prob_result">Yüksek Olasılıklı Sonuç</string>
+    <string name="win_chance">Kazanma Şansı</string>
+    <string name="prediction_history">TAHMİN GEÇMİŞİ</string>
+    <string name="all_tips">TÜM TAHMİNLER</string>
+    <string name="won_only">SADECE KAZANANLAR</string>
+    <string name="total_tips">TOPLAM TAHMİN</string>
+    <string name="wins_label">GALİBİYETLER</string>
+    <string name="profit_label">KAZANÇ</string>
+    <string name="result_label">Sonuç: %1$d-%2$d</string>
+    <string name="logout">Çıkış Yap</string>
+
+    <!-- New UI Strings -->
+    <string name="premium_member">PREMIUM ÜYE</string>
+    <string name="standard_user">STANDART KULLANICI</string>
+    <string name="login_btn">GİRİŞ YAP</string>
+    <string name="share_code_title">Kodumu Paylaş</string>
+    <string name="share_code_msg">Matchly\'ye katıl ve referans kodum %1$s ile 1 günlük VIP erişim kazan! Buradan indir: https://play.google.com/store/apps/details?id=com.matchly.predictions</string>
+    <string name="feedback_dialog_title">Geri Bildirim Gönder</string>
+    <string name="feedback_dialog_hint">Düşünceleriniz...</string>
+    <string name="submit_btn">Gönder</string>
+    <string name="referral_dialog_title">Referans Kodu</string>
+    <string name="referral_dialog_desc">Arkadaşınızın kodunu girerek 1 günlük VIP erişim kazanın!</string>
+    <string name="apply_btn">Uygula</string>
+    <string name="select_lang_title">Dil Seçin</string>
+    <string name="all_sports">Hepsi</string>
+    <string name="no_matches_sport">Bugün bu spor dalı için maç bulunmamaktadır.</string>
+    <string name="share_matchly_msg">Hey! Profesyonel AI spor tahminleri almak için Matchly kullanıyorum. Sen de katıl: https://play.google.com/store/apps/details?id=com.matchly.predictions</string>
+    <string name="share_matchly_title">Matchly\'yi Paylaş</string>
+    <string name="daily_limit_reached">Günlük tahmin limitine ulaşıldı (%1$d maç)</string>
+    <string name="login_to_use_credits">Kredi kullanmak için lütfen giriş yapın!</string>
+    <string name="login_to_participate">Katılmak için lütfen giriş yapın!</string>
+    <string name="daily_reward_title">Günlük Ödül</string>
+    <string name="claim_reward_btn">Al</string>
+</resources>

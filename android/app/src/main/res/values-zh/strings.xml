@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Matchly 预测</string>
+
+    <!-- MainScreen & Navigation -->
+    <string name="home">首页</string>
+    <string name="vip">VIP</string>
+    <string name="history">历史</string>
+    <string name="safe_combo">安全</string>
+    <string name="medium_combo">中等</string>
+    <string name="high_combo">高风险</string>
+    <string name="prediction">预测</string>
+    <string name="confidence">信心值</string>
+    <string name="unlock_with_ad">观看广告解锁</string>
+    <string name="main_pick">主要选择</string>
+    <string name="confidence_info">统计估算</string>
+    <string name="match_in_progress">比赛进行中</string>
+    <string name="live">滚球</string>
+    <string name="unlocks_format">解锁数: %1$d/5</string>
+    <string name="no_matches">正在分析即将进行的比赛。请稍后再回来查看。</string>
+    <string name="no_search_results">未找到符合您搜索条件的比赛。</string>
+    <string name="featured_pick">每日精选</string>
+    <string name="watch_to_reveal">观看广告查看</string>
+    <string name="today">今天</string>
+    <string name="recent_performance">近期表现：高效期</string>
+    <string name="early_access_label">VIP 优先访问：%1$s 前</string>
+    <string name="search_placeholder">搜索比赛或联赛...</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">每日专家分析</string>
+    <string name="onboarding_desc_1">每日提供专业见解和比赛分析。</string>
+    <string name="onboarding_title_2">解锁高级内容</string>
+    <string name="onboarding_desc_2">通过观看奖励广告获取详细预测。</string>
+    <string name="onboarding_title_3">VIP 会员权益</string>
+    <string name="onboarding_desc_3">加入 VIP，享受无广告体验和独家组合推荐。</string>
+    <string name="btn_continue">继续</string>
+    <string name="btn_start">开始</string>
+
+    <!-- ComboScreen -->
+    <string name="safe_combo_title">安全组合</string>
+    <string name="medium_risk_combo_title">中等风险组合</string>
+    <string name="high_risk_combo_title">高风险组合</string>
+    <string name="total_odds">总赔率</string>
+    <string name="recent_perf_format">近期表现：%1$s (7天)</string>
+    <string name="combo_hidden">组合已隐藏</string>
+    <string name="unlock_combo_subtitle">解锁以查看所有选择</string>
+    <string name="unlock_combo_ad">观看广告解锁</string>
+    <string name="high_risk_label">高风险 - 高回报</string>
+    <string name="medium_risk_label">中等风险 - 平衡型</string>
+    <string name="combined_odds_label">组合赔率：</string>
+
+    <!-- LastMatchesScreen -->
+    <string name="winning_predictions">获胜预测</string>
+    <string name="performance_label">胜率</string>
+    <string name="total_wins">总胜场</string>
+    <string name="last_7_days">最近7天表现</string>
+    <string name="last_30_days">最近30天表现</string>
+    <string name="history_summary_format">最近7天: %1$d胜 / %2$d负 (%3$d%%)</string>
+    <string name="prediction_label">选择: %1$s</string>
+    <string name="see_more_vip">升级到 VIP</string>
+    <string name="see_more_vip_subtitle">VIP 访问提供更早的见解和更深入的分析。</string>
+    <string name="no_stats">历史记录正在更新中。请稍后再回来查看。</string>
+
+    <!-- VIP Screen -->
+    <string name="vip_title">VIP 尊享</string>
+    <string name="upgrade_to_vip">立即升级 VIP</string>
+    <string name="unlock_everything">立即解锁所有内容</string>
+    <string name="free_user_title">免费用户</string>
+    <string name="vip_user_title">VIP 尊享</string>
+    <string name="free_feature_1">基础比赛见解</string>
+    <string name="free_feature_2">强制性视频广告</string>
+    <string name="free_feature_3">每日解锁限制</string>
+    <string name="free_feature_4">延迟访问选择</string>
+    <string name="vip_feature_1">无限制访问所有细节</string>
+    <string name="vip_feature_2">无广告体验</string>
+    <string name="vip_feature_3">开赛前 1 小时推送提醒</string>
+    <string name="vip_feature_4">解锁每日高级组合</string>
+    <string name="vip_disclaimer">VIP 访问提供更早的见解和更深入的分析。不保证任何预测结果。</string>
+
+    <!-- Profile -->
+    <string name="profile_title">个人资料</string>
+    <string name="app_language">应用语言</string>
+    <string name="go_to_vip">探索 VIP</string>
+    <string name="settings_title">设置</string>
+    <string name="account_title">账户</string>
+    <string name="restore_purchase">恢复购买</string>
+
+    <!-- Legal -->
+    <string name="legal_consent_title">强制性法律同意</string>
+    <string name="legal_consent_msg">接受即表示您确认年满 18 岁并同意我们的使用条款和隐私政策。Matchly 提供统计分析和信息性预测。我们不是博彩平台。</string>
+    <string name="accept_terms">我已年满 18 岁并接受</string>
+    <string name="view_policy">阅读隐私政策</string>
+    <string name="view_terms">阅读使用条款</string>
+    <string name="report_data">报告错误</string>
+    <string name="vip_analysis">详细分析</string>
+    <string name="result_authority_info">主要选择决定整体结果。次要选择仅供参考。</string>
+    <string name="informational_disclaimer">预测结果仅供参考。</string>
+
+    <!-- Confidence Levels -->
+    <string name="confidence_high">高</string>
+    <string name="confidence_medium">中</string>
+    <string name="confidence_low">低</string>
+
+    <!-- Match Detail Labels -->
+    <string name="match_details_score_prediction">比分预测</string>
+    <string name="match_details_btts">双方进球 (是/否)</string>
+    <string name="match_details_goals_ou">进球数 大/小</string>
+    <string name="match_details_corners_ou">角球数 大/小</string>
+    <string name="match_details_main_pick_odds">主要选择赔率</string>
+    <string name="match_details_risk_level">风险等级</string>
+    <string name="match_details_analysis">分析</string>
+    <string name="match_result_label">比赛结果: %1$s</string>
+    <string name="status_won">已中</string>
+    <string name="status_lost">未中</string>
+
+    <!-- Betting Terms -->
+    <string name="pick_btts_yes">双方进球: 是</string>
+    <string name="pick_btts_no">双方进球: 否</string>
+    <string name="pick_over_35">大于 3.5 球</string>
+    <string name="pick_under_35">小于 3.5 球</string>
+    <string name="pick_over_25">大于 2.5 球</string>
+    <string name="pick_under_25">小于 2.5 球</string>
+    <string name="pick_over_15">大于 1.5 球</string>
+    <string name="pick_under_15">小于 1.5 球</string>
+    <string name="pick_draw">平局 (X)</string>
+    <string name="pick_home_win">主胜 (1)</string>
+    <string name="pick_away_win">客胜 (2)</string>
+    <string name="pick_home_win_over_15">主胜 &amp; 大 1.5</string>
+    <string name="pick_btts_over_25">双方进球 &amp; 大 2.5</string>
+    <string name="pick_double_chance_x2">让球负/平 (X2)</string>
+    <string name="pick_home_15_over">主队 大 1.5</string>
+    <string name="pick_corners_over_115">大于 11.5 角球</string>
+    <string name="pick_corners_under_115">小于 11.5 角球</string>
+    <string name="pick_corners_over_110">大于 11.0 角球</string>
+    <string name="pick_corners_under_110">小于 11.0 角球</string>
+    <string name="pick_corners_over_105">大于 10.5 角球</string>
+    <string name="pick_corners_under_105">小于 10.5 角球</string>
+    <string name="pick_corners_over_100">大于 10.0 角球</string>
+    <string name="pick_corners_under_100">小于 10.0 角球</string>
+    <string name="pick_corners_over_95">大于 9.5 角球</string>
+    <string name="pick_corners_under_95">小于 9.5 角球</string>
+    <string name="pick_handicap_minus_1">让球 -1</string>
+
+</resources>

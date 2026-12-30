@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "363064887882",
+    "project_id": "matchlypredict",
+    "storage_bucket": "matchlypredict.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:363064887882:android:9d1a9ad059f5ca29fe34b3",
+        "android_client_info": {
+          "package_name": "com.matchly.predictions"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "363064887882-sgjoejvab84mtkrfn0os8nc2cvl5bsbl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.matchly.predictions",
+            "certificate_hash": "d11fe60ffcb3410a3254f5abd8d55eeca211b141"
+          }
+        },
+        {
+          "client_id": "363064887882-lp33l3ptshqsjn3taqbe5eji89tohdkh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQ9Jb_Fgs39mLofTKGpxkkYLgfAaXIIdY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "363064887882-lp33l3ptshqsjn3taqbe5eji89tohdkh.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

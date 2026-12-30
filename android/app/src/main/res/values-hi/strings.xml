@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">मैचली भविष्यवाणियां</string>
+
+    <!-- MainScreen & Navigation -->
+    <string name="home">होम</string>
+    <string name="vip">वीआईपी</string>
+    <string name="history">इतिहास</string>
+    <string name="safe_combo">सुरक्षित</string>
+    <string name="medium_combo">मध्यम</string>
+    <string name="high_combo">उच्च</string>
+    <string name="prediction">भविष्यवाणी</string>
+    <string name="confidence">विश्वास</string>
+    <string name="unlock_with_ad">विज्ञापन के साथ अनलॉक करें</string>
+    <string name="main_pick">मुख्य चयन</string>
+    <string name="confidence_info">सांख्यिकीय अनुमान</string>
+    <string name="match_in_progress">मैच जारी है</string>
+    <string name="live">लाइव</string>
+    <string name="unlocks_format">अनलॉक: %1$d/5</string>
+    <string name="no_matches">आगामी मैचों का विश्लेषण किया जा रहा है। जल्द ही वापस देखें।</string>
+    <string name="no_search_results">आपकी खोज के लिए कोई मैच नहीं मिला।</string>
+    <string name="featured_pick">दैनिक टॉप पिक</string>
+    <string name="watch_to_reveal">देखने के लिए विज्ञापन देखें</string>
+    <string name="today">आज</string>
+    <string name="recent_performance">हालिया प्रदर्शन: उच्च सफलता अवधि</string>
+    <string name="early_access_label">VIP अर्ली एक्सेस: %1$s पहले</string>
+    <string name="search_placeholder">मैच या लीग खोजें...</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">दैनिक विशेषज्ञ विश्लेषण</string>
+    <string name="onboarding_desc_1">पेशेवर अंतर्दृष्टि और मैच विश्लेषण प्रतिदिन दिए जाते हैं।</string>
+    <string name="onboarding_title_2">प्रीमियम सामग्री अनलॉक करें</string>
+    <string name="onboarding_desc_2">इनाम वाले विज्ञापन देखकर विस्तृत भविष्यवाणियां प्राप्त करें।</string>
+    <string name="onboarding_title_3">VIP प्रीमियम लाभ</string>
+    <string name="onboarding_desc_3">विज्ञापन-मुक्त अनुभव और विशेष कॉम्बो के लिए VIP में शामिल हों।</string>
+    <string name="btn_continue">जारी रखें</string>
+    <string name="btn_start">शुरू करें</string>
+
+    <!-- ComboScreen -->
+    <string name="safe_combo_title">सुरक्षित कॉम्बो</string>
+    <string name="medium_risk_combo_title">मध्यम जोखिम कॉम्बो</string>
+    <string name="high_risk_combo_title">उच्च जोखिम कॉम्बो</string>
+    <string name="total_odds">कुल ऑड्स</string>
+    <string name="recent_perf_format">हालिया प्रदर्शन: %1$s (7 दिन)</string>
+    <string name="combo_hidden">कॉम्बो छिपा हुआ है</string>
+    <string name="unlock_combo_subtitle">सभी चयनों को देखने के लिए अनलॉक करें</string>
+    <string name="unlock_combo_ad">अनलॉक करने के लिए विज्ञापन देखें</string>
+    <string name="high_risk_label">उच्च जोखिम - उच्च इनाम</string>
+    <string name="medium_risk_label">मध्यम जोखिम - संतुलित</string>
+    <string name="combined_odds_label">संयुक्त ऑड्स: </string>
+
+    <!-- LastMatchesScreen -->
+    <string name="winning_predictions">जीतने वाली भविष्यवाणियां</string>
+    <string name="performance_label">सफलता दर</string>
+    <string name="total_wins">कुल जीत</string>
+    <string name="last_7_days">पिछले 7 दिनों का प्रदर्शन</string>
+    <string name="last_30_days">पिछले 30 दिनों का प्रदर्शन</string>
+    <string name="history_summary_format">पिछले 7 दिन: %1$dW / %2$dL (%3$d%%)</string>
+    <string name="prediction_label">चयन: %1$s</string>
+    <string name="see_more_vip">VIP में अपग्रेड करें</string>
+    <string name="see_more_vip_subtitle">VIP पहुंच पहले अंतर्दृष्टि और गहरा विश्लेषण प्रदान करती है।</string>
+    <string name="no_stats">इतिहास अपडेट किया जा रहा है। कृपया बाद में पुनः देखें।</string>
+
+    <!-- VIP Screen -->
+    <string name="vip_title">VIP प्रीमियम</string>
+    <string name="upgrade_to_vip">VIP प्रीमियम पर जाएं</string>
+    <string name="unlock_everything">सब कुछ तुरंत अनलॉक करें</string>
+    <string name="free_user_title">मुफ्त उपयोगकर्ता</string>
+    <string name="vip_user_title">VIP प्रीमियम</string>
+    <string name="free_feature_1">बुनियादी मैच अंतर्दृष्टि</string>
+    <string name="free_feature_2">अनिवार्य वीडियो विज्ञापन</string>
+    <string name="free_feature_3">दैनिक अनलॉक सीमाएं</string>
+    <string name="free_feature_4">विलंबित चयन पहुंच</string>
+    <string name="vip_feature_1">सभी विवरणों तक असीमित पहुंच</string>
+    <string name="vip_feature_2">कोई विज्ञापन नहीं</string>
+    <string name="vip_feature_3">किकऑफ से 1 घंटा पहले अलर्ट</string>
+    <string name="vip_feature_4">दैनिक प्रीमियम कॉम्बो अनलॉक</string>
+    <string name="vip_disclaimer">VIP पहुंच पहले अंतर्दृष्टि और गहरा विश्लेषण प्रदान करती है। किसी भी भविष्यवाणी की गारंटी नहीं है।</string>
+
+    <!-- Profile -->
+    <string name="profile_title">प्रोफ़ाइल</string>
+    <string name="app_language">ऐप की भाषा</string>
+    <string name="go_to_vip">वीआईपी एक्सप्लोर करें</string>
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="account_title">खाता</string>
+    <string name="restore_purchase">खरीद पुनर्स्थापित करें</string>
+
+    <!-- Legal -->
+    <string name="legal_consent_title">अनिवार्य कानूनी सहमति</string>
+    <string name="legal_consent_msg">स्वीकार करके, आप पुष्टि करते हैं कि आपकी आयु 18+ है और हमारी उपयोग की शर्तों और गोपनीयता नीति से सहमत हैं। Matchly सांख्यिकीय विश्लेषण प्रदान करता है। हम सट्टेबाजी मंच नहीं हैं।</string>
+    <string name="accept_terms">मैं 18+ हूँ और स्वीकार करता हूँ</string>
+    <string name="view_policy">गोपनीयता नीति पढ़ें</string>
+    <string name="view_terms">उपयोग की शर्तें पढ़ें</string>
+    <string name="report_data">त्रुटि की रिपोर्ट करें</string>
+    <string name="vip_analysis">विस्तृत विश्लेषण</string>
+    <string name="result_authority_info">मुख्य चयन समग्र परिणाम निर्धारित करता है।</string>
+    <string name="informational_disclaimer">भविष्यवाणियां केवल सूचनात्मक उद्देश्यों के लिए हैं।</string>
+
+    <!-- Confidence Levels -->
+    <string name="confidence_high">उच्च</string>
+    <string name="confidence_medium">मध्यम</string>
+    <string name="confidence_low">कम</string>
+
+    <!-- Match Detail Labels -->
+    <string name="match_details_score_prediction">स्कोर भविष्यवाणी</string>
+    <string name="match_details_btts">दोनों टीमें गोल करेंगी (हाँ/नहीं)</string>
+    <string name="match_details_goals_ou">कुल गोल (ऊपर/नीचे)</string>
+    <string name="match_details_corners_ou">कॉर्नर (ऊपर/नीचे)</string>
+    <string name="match_details_main_pick_odds">मुख्य चयन ऑड्स</string>
+    <string name="match_details_risk_level">जोखिम स्तर</string>
+    <string name="match_details_analysis">विश्लेषण</string>
+    <string name="match_result_label">मैच परिणाम: %1$s</string>
+    <string name="status_won">जीत</string>
+    <string name="status_lost">हार</string>
+
+    <!-- Betting Terms -->
+    <string name="pick_btts_yes">दोनों टीमें गोल करेंगी: हाँ</string>
+    <string name="pick_btts_no">दोनों टीमें गोल करेंगी: नहीं</string>
+    <string name="pick_over_35">3.5 से ऊपर गोल</string>
+    <string name="pick_under_35">3.5 से नीचे गोल</string>
+    <string name="pick_over_25">2.5 से ऊपर गोल</string>
+    <string name="pick_under_25">2.5 से नीचे गोल</string>
+    <string name="pick_over_15">1.5 से ऊपर गोल</string>
+    <string name="pick_under_15">1.5 से नीचे गोल</string>
+    <string name="pick_draw">ड्रॉ (X)</string>
+    <string name="pick_home_win">होम जीत (1)</string>
+    <string name="pick_away_win">अवे जीत (2)</string>
+    <string name="pick_home_win_over_15">होम जीत और 1.5 से ऊपर</string>
+    <string name="pick_btts_over_25">BTTS और 2.5 से ऊपर</string>
+    <string name="pick_double_chance_x2">दोहरा मौका X2</string>
+    <string name="pick_home_15_over">होम 1.5 से ऊपर</string>
+    <string name="pick_corners_over_115">11.5 कॉर्नर से ऊपर</string>
+    <string name="pick_corners_under_115">11.5 कॉर्नर से नीचे</string>
+    <string name="pick_corners_over_110">11.0 कॉर्नर से ऊपर</string>
+    <string name="pick_corners_under_110">11.0 कॉर्नर से नीचे</string>
+    <string name="pick_corners_over_105">10.5 कॉर्नर से ऊपर</string>
+    <string name="pick_corners_under_105">10.5 कॉर्नर से नीचे</string>
+    <string name="pick_corners_over_100">10.0 कॉर्नर से ऊपर</string>
+    <string name="pick_corners_under_100">10.0 कॉर्नर से नीचे</string>
+    <string name="pick_corners_over_95">9.5 कॉर्नर से ऊपर</string>
+    <string name="pick_corners_under_95">9.5 कॉर्नर से नीचे</string>
+    <string name="pick_handicap_minus_1">हैंडीकैप -1</string>
+
+</resources>

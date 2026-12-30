@@ -1,382 +1,287 @@
-[
-  {
-    "sport": "BASKETBALL",
-    "date": "2026-12-02",
-    "time": "04:00",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 25,
-    "match": "Chicago - New York",
-    "league": "NBA",
-    "prediction": {
-      "mainPick": "Away Win",
-      "odds": "1.10",
-      "confidence": 87
+{
+  "version": "v2.3.0",
+  "updated_at": "2026-12-30T00:37:35.216999+00:00",
+  "summary": "Günün AI Destekli Basketbol Analizleri · 8 maç",
+  "matches": [
+    {
+      "id": "espn_401910220",
+      "league": "NBA",
+      "homeTeam": "Detroit Pistons",
+      "awayTeam": "New Orleans Pelicans",
+      "sport": "BASKETBALL",
+      "date": "2026-12-31",
+      "time": "03:00",
+      "kickoff_utc": "2026-12-31T00:00:00Z",
+      "kickoff_timestamp": 1798675200,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 25,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.30",
+        "confidence": 73
+      },
+      "homeForm": "",
+      "awayForm": "",
+      "avgGoals": 227.0,
+      "analysis": "Detroit Pistons mac basina 111.2 sayi atip 107.9 sayi yiyor; New Orleans Pelicans 111.8 atip 118.1 yiyor. Model beklenen skoru 117.2-109.8 buluyor (ev sahibi kazanma olasiligi %73, toplam 227.0 sayi).",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401910220",
+      "league_code": "nba",
+      "sport_code": "basketball",
+      "spread": "Detroit Pistons -7.3",
+      "totalPoints": "Over 225.5",
+      "firstHalf": "Home Win"
     },
-    "spread": "New York -12.5",
-    "totalPoints": "Over 229.5",
-    "firstHalf": "New York Win",
-    "analysis": "New York are overwhelming road favorites at 1.10; Chicago at 3.09 have little chance."
-  },
-  {
-    "sport": "BASKETBALL",
-    "date": "2026-12-02",
-    "time": "04:30",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 25,
-    "match": "Houston - Toronto",
-    "league": "NBA",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "1.23",
-      "confidence": 76
+    {
+      "id": "espn_401910221",
+      "league": "NBA",
+      "homeTeam": "Toronto Raptors",
+      "awayTeam": "Washington Wizards",
+      "sport": "BASKETBALL",
+      "date": "2026-12-31",
+      "time": "03:30",
+      "kickoff_utc": "2026-12-31T00:30:00Z",
+      "kickoff_timestamp": 1798677000,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 25,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.43",
+        "confidence": 66
+      },
+      "homeForm": "",
+      "awayForm": "",
+      "avgGoals": 225.5,
+      "analysis": "Toronto Raptors mac basina 110.3 sayi atip 111.3 sayi yiyor; Washington Wizards 109.2 atip 115.2 yiyor. Model beklenen skoru 115.3-110.2 buluyor (ev sahibi kazanma olasiligi %66, toplam 225.5 sayi).",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401910221",
+      "league_code": "nba",
+      "sport_code": "basketball",
+      "spread": "Toronto Raptors -5.1",
+      "totalPoints": "Over 224.5",
+      "firstHalf": "Home Win"
     },
-    "spread": "Houston -9.5",
-    "totalPoints": "Over 229.5",
-    "firstHalf": "Houston Win",
-    "analysis": "Houston are strong home favorites at 1.23; Toronto at 2.37 are clear underdogs."
-  },
-  {
-    "sport": "BASKETBALL",
-    "date": "2026-12-02",
-    "time": "05:00",
-    "status": "PENDING",
-    "access_type": "FREE",
-    "isMatchOfTheDay": false,
-    "credit_cost": 0,
-    "match": "Colorado Buffaloes - UTEP Miners",
-    "league": "NCAA Basketball",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "1.06",
-      "confidence": 92
+    {
+      "id": "espn_401910222",
+      "league": "NBA",
+      "homeTeam": "Chicago Bulls",
+      "awayTeam": "Boston Celtics",
+      "sport": "BASKETBALL",
+      "date": "2026-12-31",
+      "time": "04:00",
+      "kickoff_utc": "2026-12-31T01:00:00Z",
+      "kickoff_timestamp": 1798678800,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 25,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "1.48",
+        "confidence": 64
+      },
+      "homeForm": "",
+      "awayForm": "",
+      "avgGoals": 229.2,
+      "analysis": "Chicago Bulls mac basina 115.5 sayi atip 118.7 sayi yiyor; Boston Celtics 114.8 atip 104.4 yiyor. Model beklenen skoru 112.5-116.8 buluyor (ev sahibi kazanma olasiligi %36, toplam 229.2 sayi).",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401910222",
+      "league_code": "nba",
+      "sport_code": "basketball",
+      "spread": "Boston Celtics -4.3",
+      "totalPoints": "Over 227.5",
+      "firstHalf": "Away Win"
     },
-    "spread": "Colorado -16.5",
-    "totalPoints": "Under 141.5",
-    "firstHalf": "Colorado Win",
-    "analysis": "Colorado at 1.06 are massive favorites; UTEP at 3.37 have virtually no path to victory."
-  },
-  {
-    "sport": "BASKETBALL",
-    "date": "2026-12-02",
-    "time": "05:00",
-    "status": "PENDING",
-    "access_type": "FREE",
-    "isMatchOfTheDay": false,
-    "credit_cost": 0,
-    "match": "Oklahoma Sooners - Syracuse Orange",
-    "league": "NCAA Basketball",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "1.23",
-      "confidence": 76
+    {
+      "id": "espn_401910223",
+      "league": "NBA",
+      "homeTeam": "Phoenix Suns",
+      "awayTeam": "Philadelphia 76ers",
+      "sport": "BASKETBALL",
+      "date": "2026-12-31",
+      "time": "05:00",
+      "kickoff_utc": "2026-12-31T02:00:00Z",
+      "kickoff_timestamp": 1798682400,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "MEDIUM",
+      "isMatchOfTheDay": false,
+      "credit_cost": 25,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.65",
+        "confidence": 58
+      },
+      "homeForm": "",
+      "awayForm": "",
+      "avgGoals": 226.8,
+      "analysis": "Phoenix Suns mac basina 111.9 sayi atip 113.5 sayi yiyor; Philadelphia 76ers 111.0 atip 112.2 yiyor. Model beklenen skoru 114.6-112.3 buluyor (ev sahibi kazanma olasiligi %58, toplam 226.8 sayi).",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401910223",
+      "league_code": "nba",
+      "sport_code": "basketball",
+      "spread": "Phoenix Suns -2.3",
+      "totalPoints": "Over 225.5",
+      "firstHalf": "Home Win"
     },
-    "spread": "Oklahoma -9.5",
-    "totalPoints": "Over 141.5",
-    "firstHalf": "Oklahoma Win",
-    "analysis": "Oklahoma are solid home favorites at 1.23; Syracuse at 2.35 are significant underdogs."
-  },
-  {
-    "sport": "BASKETBALL",
-    "date": "2026-12-02",
-    "time": "06:00",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 25,
-    "match": "Golden State - Utah",
-    "league": "NBA",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "1.33",
-      "confidence": 68
+    {
+      "id": "espn_401910224",
+      "league": "NBA",
+      "homeTeam": "Utah Jazz",
+      "awayTeam": "New York Knicks",
+      "sport": "BASKETBALL",
+      "date": "2026-12-31",
+      "time": "05:00",
+      "kickoff_utc": "2026-12-31T02:00:00Z",
+      "kickoff_timestamp": 1798682400,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "MEDIUM",
+      "isMatchOfTheDay": false,
+      "credit_cost": 25,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "1.75",
+        "confidence": 54
+      },
+      "homeForm": "",
+      "awayForm": "",
+      "avgGoals": 224.8,
+      "analysis": "Utah Jazz mac basina 111.8 sayi atip 117.3 sayi yiyor; New York Knicks 108.8 atip 106.8 yiyor. Model beklenen skoru 111.8-113.1 buluyor (ev sahibi kazanma olasiligi %46, toplam 224.8 sayi).",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401910224",
+      "league_code": "nba",
+      "sport_code": "basketball",
+      "spread": "New York Knicks -1.3",
+      "totalPoints": "Over 223.5",
+      "firstHalf": "Away Win"
     },
-    "spread": "Golden State -6.5",
-    "totalPoints": "Over 229.5",
-    "firstHalf": "Golden State Win",
-    "analysis": "Golden State are home favorites at 1.33; Utah at 2.09 are underdogs but capable of competing."
-  },
-  {
-    "sport": "BASKETBALL",
-    "date": "2026-12-02",
-    "time": "07:00",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": true,
-    "credit_cost": 25,
-    "match": "Portland - Minnesota",
-    "league": "NBA",
-    "prediction": {
-      "mainPick": "Away Win",
-      "odds": "1.81",
-      "confidence": 56
+    {
+      "id": "espn_401910225",
+      "league": "NBA",
+      "homeTeam": "Golden State Warriors",
+      "awayTeam": "Houston Rockets",
+      "sport": "BASKETBALL",
+      "date": "2026-12-31",
+      "time": "06:00",
+      "kickoff_utc": "2026-12-31T03:00:00Z",
+      "kickoff_timestamp": 1798686000,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "MEDIUM",
+      "isMatchOfTheDay": false,
+      "credit_cost": 25,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "1.67",
+        "confidence": 57
+      },
+      "homeForm": "",
+      "awayForm": "",
+      "avgGoals": 229.0,
+      "analysis": "Golden State Warriors mac basina 112.6 sayi atip 113.4 sayi yiyor; Houston Rockets 117.7 atip 109.4 yiyor. Model beklenen skoru 113.5-115.6 buluyor (ev sahibi kazanma olasiligi %43, toplam 229.0 sayi).",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401910225",
+      "league_code": "nba",
+      "sport_code": "basketball",
+      "spread": "Houston Rockets -2.1",
+      "totalPoints": "Over 227.5",
+      "firstHalf": "Away Win"
     },
-    "spread": "Minnesota -4.5",
-    "totalPoints": "Over 229.5",
-    "firstHalf": "Minnesota Win",
-    "analysis": "Near coin-flip. Portland at 1.46 vs Minnesota at 1.81 — Portland are slight home favorites but Minnesota competitive."
-  },
-  {
-    "sport": "BASKETBALL",
-    "date": "2026-12-02",
-    "time": "11:30",
-    "status": "PENDING",
-    "access_type": "FREE",
-    "isMatchOfTheDay": false,
-    "credit_cost": 0,
-    "match": "Adelaide 36ers - Melbourne Phoenix",
-    "league": "Australia NBL",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "1.31",
-      "confidence": 68
+    {
+      "id": "espn_401910226",
+      "league": "NBA",
+      "homeTeam": "Charlotte Hornets",
+      "awayTeam": "San Antonio Spurs",
+      "sport": "BASKETBALL",
+      "date": "2026-12-31",
+      "time": "21:00",
+      "kickoff_utc": "2026-12-31T18:00:00Z",
+      "kickoff_timestamp": 1798740000,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 25,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "1.48",
+        "confidence": 64
+      },
+      "homeForm": "",
+      "awayForm": "",
+      "avgGoals": 220.1,
+      "analysis": "Charlotte Hornets mac basina 105.8 sayi atip 109.1 sayi yiyor; San Antonio Spurs 115.4 atip 104.9 yiyor. Model beklenen skoru 107.9-112.2 buluyor (ev sahibi kazanma olasiligi %36, toplam 220.1 sayi).",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401910226",
+      "league_code": "nba",
+      "sport_code": "basketball",
+      "spread": "San Antonio Spurs -4.4",
+      "totalPoints": "Over 218.5",
+      "firstHalf": "Away Win"
     },
-    "spread": "Adelaide -6.5",
-    "totalPoints": "Over 168.5",
-    "firstHalf": "Adelaide Win",
-    "analysis": "Adelaide are home favorites at 1.31; Melbourne Phoenix at 2.12 are underdogs in this NBL clash."
-  },
-  {
-    "sport": "BASKETBALL",
-    "date": "2026-12-02",
-    "time": "20:00",
-    "status": "PENDING",
-    "access_type": "FREE",
-    "isMatchOfTheDay": false,
-    "credit_cost": 0,
-    "match": "ZKK Crvena Zvezda - Galatasaray (W)",
-    "league": "EuroLeague Women",
-    "prediction": {
-      "mainPick": "Away Win",
-      "odds": "1.14",
-      "confidence": 80
-    },
-    "spread": "Galatasaray -12.5",
-    "totalPoints": "Over 158.5",
-    "firstHalf": "Galatasaray Win",
-    "analysis": "Galatasaray are overwhelming road favorites at 1.14; Crvena Zvezda at 2.79 are heavy underdogs."
-  },
-  {
-    "sport": "BASKETBALL",
-    "date": "2026-12-02",
-    "time": "20:00",
-    "status": "PENDING",
-    "access_type": "FREE",
-    "isMatchOfTheDay": false,
-    "credit_cost": 0,
-    "match": "Kibirkstis MRU (W) - Zaragoza (W)",
-    "league": "EuroLeague Women",
-    "prediction": {
-      "mainPick": "Away Win",
-      "odds": "1.35",
-      "confidence": 65
-    },
-    "spread": "Zaragoza -6.5",
-    "totalPoints": "Under 158.5",
-    "firstHalf": "Zaragoza Win",
-    "analysis": "Zaragoza are road favorites at 1.35; Kibirkstis at 2.02 have a puncher's chance at home."
-  },
-  {
-    "sport": "BASKETBALL",
-    "date": "2026-12-02",
-    "time": "20:00",
-    "status": "PENDING",
-    "access_type": "FREE",
-    "isMatchOfTheDay": false,
-    "credit_cost": 0,
-    "match": "Prievidza - BK Inter Bratislava",
-    "league": "Slovakia Extraliga",
-    "prediction": {
-      "mainPick": "Away Win",
-      "odds": "1.70",
-      "confidence": 55
-    },
-    "spread": "BK Inter Bratislava -2.5",
-    "totalPoints": "Under 156.5",
-    "firstHalf": "BK Inter Bratislava Win",
-    "analysis": "Near coin-flip. Prievidza at 1.55 vs Inter Bratislava at 1.70 — slight home edge for Prievidza but very open game."
-  },
-  {
-    "sport": "BASKETBALL",
-    "date": "2026-12-02",
-    "time": "22:00",
-    "status": "PENDING",
-    "access_type": "FREE",
-    "isMatchOfTheDay": false,
-    "credit_cost": 0,
-    "match": "Manchester Basketball - KB Bashkimi",
-    "league": "FIBA Europe Cup",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "1.14",
-      "confidence": 80
-    },
-    "spread": "Manchester -12.5",
-    "totalPoints": "Over 156.5",
-    "firstHalf": "Manchester Win",
-    "analysis": "Manchester are heavy home favorites at 1.14; KB Bashkimi at 2.81 are significant underdogs."
-  },
-  {
-    "sport": "BASKETBALL",
-    "date": "2026-12-02",
-    "time": "22:00",
-    "status": "PENDING",
-    "access_type": "FREE",
-    "isMatchOfTheDay": false,
-    "credit_cost": 0,
-    "match": "Nanterre 92 - JL Bourg",
-    "league": "France Basketball Cup",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "1.28",
-      "confidence": 70
-    },
-    "spread": "Nanterre -6.5",
-    "totalPoints": "Under 158.5",
-    "firstHalf": "Nanterre Win",
-    "analysis": "Nanterre are home favorites at 1.28; JL Bourg at 2.23 are capable but face an uphill battle."
-  },
-  {
-    "sport": "BASKETBALL",
-    "date": "2026-12-02",
-    "time": "22:30",
-    "status": "PENDING",
-    "access_type": "FREE",
-    "isMatchOfTheDay": false,
-    "credit_cost": 0,
-    "match": "London Lions - Caledonia Gladiators",
-    "league": "England SLB League",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "N/A",
-      "confidence": 85
-    },
-    "spread": "London Lions -12.5",
-    "totalPoints": "Over 162.5",
-    "firstHalf": "London Lions Win",
-    "analysis": "London Lions are heavy home favorites; market has suspended their win price at 3.77 for Caledonia only."
-  },
-  {
-    "sport": "BASKETBALL",
-    "date": "2026-12-03",
-    "time": "20:45",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "Fenerbahce - Kizil Yildiz",
-    "league": "EuroLeague",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "1.11",
-      "confidence": 85
-    },
-    "spread": "Fenerbahce -12.5",
-    "totalPoints": "Over 161.5",
-    "firstHalf": "Fenerbahce Win",
-    "analysis": "Fenerbahce are massive home favorites at 1.11; Kizil Yildiz at 3.01 have no realistic path to an upset."
-  },
-  {
-    "sport": "BASKETBALL",
-    "date": "2026-12-03",
-    "time": "21:45",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "Hapoel Tel Aviv - Olimpia Milano",
-    "league": "EuroLeague",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "1.15",
-      "confidence": 80
-    },
-    "spread": "Hapoel Tel Aviv -12.5",
-    "totalPoints": "Over 161.5",
-    "firstHalf": "Hapoel Tel Aviv Win",
-    "analysis": "Hapoel Tel Aviv are strong home favorites at 1.15; Milano at 2.77 are significant underdogs."
-  },
-  {
-    "sport": "BASKETBALL",
-    "date": "2026-12-03",
-    "time": "22:00",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "Bayern Munich - Paris",
-    "league": "EuroLeague",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "1.52",
-      "confidence": 60
-    },
-    "spread": "Bayern Munich -2.5",
-    "totalPoints": "Over 161.5",
-    "firstHalf": "Bayern Munich Win",
-    "analysis": "Competitive EuroLeague clash. Bayern at 1.52 are home favorites but Paris at 1.73 can cause an upset."
-  },
-  {
-    "sport": "BASKETBALL",
-    "date": "2026-12-03",
-    "time": "22:45",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": true,
-    "credit_cost": 20,
-    "match": "Real Madrid - Barcelona",
-    "league": "EuroLeague",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "1.10",
-      "confidence": 87
-    },
-    "spread": "Real Madrid -12.5",
-    "totalPoints": "Over 161.5",
-    "firstHalf": "Real Madrid Win",
-    "analysis": "El Clasico basketball. Real Madrid are overwhelming home favorites at 1.10; Barcelona at 3.07 are heavy underdogs."
-  },
-  {
-    "sport": "BASKETBALL",
-    "date": "2026-12-03",
-    "time": "23:00",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "Virtus Bologna - Partizan",
-    "league": "EuroLeague",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "1.45",
-      "confidence": 63
-    },
-    "spread": "Virtus Bologna -4.5",
-    "totalPoints": "Over 161.5",
-    "firstHalf": "Virtus Bologna Win",
-    "analysis": "Virtus Bologna are home favorites at 1.45; Partizan at 1.83 make this a genuinely competitive EuroLeague game."
-  },
-  {
-    "sport": "BASKETBALL",
-    "date": "2026-12-03",
-    "time": "23:00",
-    "status": "PENDING",
-    "access_type": "CREDIT",
-    "isMatchOfTheDay": false,
-    "credit_cost": 20,
-    "match": "Baskonia - Maccabi Tel Aviv",
-    "league": "EuroLeague",
-    "prediction": {
-      "mainPick": "Home Win",
-      "odds": "1.58",
-      "confidence": 57
-    },
-    "spread": "Baskonia -2.5",
-    "totalPoints": "Under 161.5",
-    "firstHalf": "Baskonia Win",
-    "analysis": "Near coin-flip. Baskonia at 1.58 vs Maccabi at 1.66 — very open game, slight home edge for Baskonia."
-  }
-]
+    {
+      "id": "espn_401910227",
+      "league": "NBA",
+      "homeTeam": "Atlanta Hawks",
+      "awayTeam": "Milwaukee Bucks",
+      "sport": "BASKETBALL",
+      "date": "2026-12-31",
+      "time": "23:00",
+      "kickoff_utc": "2026-12-31T20:00:00Z",
+      "kickoff_timestamp": 1798747200,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 25,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.24",
+        "confidence": 76
+      },
+      "homeForm": "",
+      "awayForm": "",
+      "avgGoals": 229.4,
+      "analysis": "Atlanta Hawks mac basina 113.4 sayi atip 112.1 sayi yiyor; Milwaukee Bucks 108.7 atip 119.7 yiyor. Model beklenen skoru 119.0-110.4 buluyor (ev sahibi kazanma olasiligi %76, toplam 229.4 sayi).",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401910227",
+      "league_code": "nba",
+      "sport_code": "basketball",
+      "spread": "Atlanta Hawks -8.7",
+      "totalPoints": "Over 227.5",
+      "firstHalf": "Home Win"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.MatchlyPredictions" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#121212</item>
+        <item name="android:windowBackground">@color/black</item>
+    </style>
+</resources>

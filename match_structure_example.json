@@ -1,0 +1,31 @@
+{
+  "matches": [
+    {
+      "id": "match_1",
+      "home_team": "Real Madrid",
+      "away_team": "Barcelona",
+      "league": "La Liga",
+      "time": "21:00",
+      "date": "2023-10-27",
+      "confidence_percent": 88,
+      "is_daily_pick": true,
+      "is_locked": true,
+      "access_type": "FREE",
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.85"
+      },
+      "predictedScore": {
+        "score": "2-1"
+      }
+    }
+  ],
+  "combos": [
+    {
+      "id": "safe_1",
+      "type": "SAFE",
+      "total_odds": "2.45",
+      "match_ids": ["match_1", "match_2"]
+    }
+  ]
+}
