@@ -52,8 +52,8 @@ MAX_FOOTBALL = 48       # gunluk AI cagrisini sinirli tutmak icin ust limit
 MAX_BASKETBALL = 20
 PER_DAY_FOOTBALL = 8
 PER_DAY_BASKETBALL = 3
-AI_MAX_CALLS = 45       # calisma basina yeni AI cagrisi ust limiti (ucretsiz kota korumasi)
-AI_DELAY = 6.5          # Gemini ucretsiz katman ~10 RPM siniri icin istekler arasi bekleme
+AI_MAX_CALLS = 25       # calisma basina yeni AI cagrisi ust limiti (ucretsiz kota korumasi)
+AI_DELAY = 8.0          # Gemini ucretsiz katman RPM siniri icin istekler arasi bekleme
 AI_MAX_SECONDS = 420    # AI icin toplam sure butcesi; asilirsa kalan maclar modele duser (workflow tikanmasin)
 DEFAULT_LEAGUE_AVG = 1.35
 HOME_ADV = 1.10
@@ -444,6 +444,7 @@ class AiClient:
         self.enabled = bool(self.gemini_key or self.openai_key or self.use_github)
         self._gemini_model_index = 0
         self._discovered = None
+        self.model_ok: dict = {}
         self.delay = float(os.getenv("AI_DELAY") or AI_DELAY)
         self.max_calls = int(os.getenv("AI_MAX_CALLS") or AI_MAX_CALLS)
         self.calls = 0
@@ -458,7 +459,8 @@ class AiClient:
         """Tanilama: workflow loguna erismeden (public docs JSON uzerinden) gorulebilsin."""
         return {"provider": self.describe(), "calls": self.calls, "ok": self.ok,
                 "failed": self.failed, "last_error": self.last_error,
-                "errors": self.errors, "models": self._discovered[:4] if self._discovered else []}
+                "errors": self.errors, "model_ok": self.model_ok,
+                "models": self._discovered[:4] if self._discovered else []}
 
     def describe(self) -> str:
         if self.gemini_key:
@@ -525,7 +527,8 @@ class AiClient:
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": 0.4, "responseMimeType": "application/json"},
         }
-        for model in candidates[:4]:
+        top = sorted(candidates[:4], key=lambda m: -self.model_ok.get(m, 0))  # daha once cevap veren model once
+        for model in top:
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
             try:
                 r = requests.post(url, json=body, headers={"x-goog-api-key": self.gemini_key}, timeout=25)
@@ -550,6 +553,7 @@ class AiClient:
             try:
                 r.raise_for_status()
                 parts = r.json()["candidates"][0]["content"]["parts"]
+                self.model_ok[model] = self.model_ok.get(model, 0) + 1
                 return "".join(p.get("text", "") for p in parts)
             except Exception as e:  # noqa: BLE001
                 self._note_error(f"gemini {model}: {str(e)[:200]}")
