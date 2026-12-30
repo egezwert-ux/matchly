@@ -1,13 +1,15 @@
 {
   "version": "v2.4.0",
-  "updated_at": "2026-12-30T14:13:07.987511+00:00",
+  "updated_at": "2026-12-30T14:16:00.691227+00:00",
   "summary": "Daily AI Basketball Predictions · 20 matches",
   "ai": {
-    "provider": "Gemini (gemini-2.5-flash)",
-    "calls": 3,
+    "provider": "yok (istatistik tabanli sablon analiz)",
+    "calls": 0,
     "ok": 0,
-    "failed": 3,
-    "last_error": "gemini 429 kota limiti"
+    "failed": 0,
+    "last_error": null,
+    "errors": [],
+    "models": []
   },
   "matches": [
     {

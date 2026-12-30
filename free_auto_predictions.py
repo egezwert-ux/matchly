@@ -450,13 +450,15 @@ class AiClient:
         self.ok = 0
         self.failed = 0
         self.last_error = None
+        self.errors: list = []
         self.max_seconds = float(os.getenv("AI_MAX_SECONDS") or AI_MAX_SECONDS)
         self.first_call_ts = None
 
     def status(self) -> dict:
         """Tanilama: workflow loguna erismeden (public docs JSON uzerinden) gorulebilsin."""
         return {"provider": self.describe(), "calls": self.calls, "ok": self.ok,
-                "failed": self.failed, "last_error": self.last_error}
+                "failed": self.failed, "last_error": self.last_error,
+                "errors": self.errors, "models": self._discovered[:4] if self._discovered else []}
 
     def describe(self) -> str:
         if self.gemini_key:
@@ -509,6 +511,12 @@ class AiClient:
         self._discovered = ordered
         return ordered
 
+    def _note_error(self, msg: str) -> None:
+        self.last_error = msg
+        if msg not in self.errors and len(self.errors) < 6:
+            self.errors.append(msg)
+        log(f"[warn] {msg}")
+
     def _gemini(self, prompt: str):
         if not self.gemini_key:
             return None
@@ -517,41 +525,34 @@ class AiClient:
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": 0.4, "responseMimeType": "application/json"},
         }
-        for model in candidates[:2]:
+        for model in candidates[:4]:
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-            for _attempt in range(2):
-                try:
-                    r = requests.post(url, json=body, headers={"x-goog-api-key": self.gemini_key}, timeout=25)
-                except Exception as e:  # noqa: BLE001
-                    self.last_error = f"gemini {model}: {str(e)[:200]}"
-                    time.sleep(3)
-                    continue
-                if r.status_code == 404:
-                    self.last_error = f"gemini {model}: 404 (model yok)"
-                    break  # sonraki modele gec
-                if r.status_code in (400, 401, 403):
-                    self.last_error = f"gemini {model}: {r.status_code} {r.text[:160]}"
-                    return None  # anahtar/istek hatasi; model degistirmek cozmez
-                if r.status_code == 429:
-                    try:
-                        wait = int(float(r.headers.get("Retry-After") or 0))
-                    except Exception:  # noqa: BLE001
-                        wait = 0
-                    self.last_error = "gemini 429 kota limiti"
-                    time.sleep(max(wait, 15))
-                    continue
-                if r.status_code >= 500:
-                    self.last_error = f"gemini {model}: {r.status_code} (gecici)"
-                    time.sleep(3)
-                    continue
-                try:
-                    r.raise_for_status()
-                    parts = r.json()["candidates"][0]["content"]["parts"]
-                    return "".join(p.get("text", "") for p in parts)
-                except Exception as e:  # noqa: BLE001
-                    self.last_error = f"gemini {model}: {str(e)[:200]}"
-                    break
-            # bu model olmadi, sonraki modeli dene
+            try:
+                r = requests.post(url, json=body, headers={"x-goog-api-key": self.gemini_key}, timeout=25)
+            except Exception as e:  # noqa: BLE001
+                self._note_error(f"gemini {model}: {str(e)[:200]}")
+                continue
+            if r.status_code == 404:
+                self._note_error(f"gemini {model}: 404 (model yok)")
+                continue
+            if r.status_code in (400, 401, 403):
+                self._note_error(f"gemini {model}: {r.status_code} {r.text[:180]}")
+                return None  # anahtar/istek hatasi; model degistirmek cozmez
+            if r.status_code == 429:
+                # kota: baska modelde kota olabilir, kisa bekleyip sonraki adayi dene
+                self._note_error(f"gemini {model}: 429 {r.text[:180]}")
+                time.sleep(3)
+                continue
+            if r.status_code >= 500:
+                self._note_error(f"gemini {model}: {r.status_code} {r.text[:120]}")
+                time.sleep(3)
+                continue
+            try:
+                r.raise_for_status()
+                parts = r.json()["candidates"][0]["content"]["parts"]
+                return "".join(p.get("text", "") for p in parts)
+            except Exception as e:  # noqa: BLE001
+                self._note_error(f"gemini {model}: {str(e)[:200]}")
         return None
 
     def _openai_compatible(self, base: str, key: str, model: str, prompt: str):
