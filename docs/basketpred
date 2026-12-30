@@ -1,116 +1,8 @@
 {
   "version": "v2.4.0",
-  "updated_at": "2026-12-30T01:01:28.816162+00:00",
+  "updated_at": "2026-12-30T13:39:23.701194+00:00",
   "summary": "Daily AI Basketball Predictions · 20 matches",
   "matches": [
-    {
-      "id": "espn_401910214",
-      "league": "NBA",
-      "homeTeam": "Dallas Mavericks",
-      "awayTeam": "Miami Heat",
-      "sport": "BASKETBALL",
-      "date": "2026-12-30",
-      "time": "04:00",
-      "kickoff_utc": "2026-12-30T01:00:00Z",
-      "kickoff_timestamp": 1798592400,
-      "status": "PENDING",
-      "access_type": "CREDIT",
-      "riskLevel": "LOW",
-      "isMatchOfTheDay": false,
-      "credit_cost": 25,
-      "prediction": {
-        "mainPick": "Home Win",
-        "odds": "1.52",
-        "confidence": 63
-      },
-      "homeForm": "",
-      "awayForm": "",
-      "avgGoals": 233.2,
-      "analysis": "Dallas Mavericks average 114.4 points scored and 111.8 allowed per game; Miami Heat average 117.6 scored and 117.6 allowed. The model projects a 118.5-114.7 scoreline (home win probability %63, total 233.2 points).",
-      "analysis_source": "model",
-      "result": {
-        "finalScore": "",
-        "isCorrect": null
-      },
-      "espn_id": "401910214",
-      "league_code": "nba",
-      "sport_code": "basketball",
-      "spread": "Dallas Mavericks -3.8",
-      "totalPoints": "Over 231.5",
-      "firstHalf": "Home Win"
-    },
-    {
-      "id": "espn_401910215",
-      "league": "NBA",
-      "homeTeam": "Memphis Grizzlies",
-      "awayTeam": "San Antonio Spurs",
-      "sport": "BASKETBALL",
-      "date": "2026-12-30",
-      "time": "04:00",
-      "kickoff_utc": "2026-12-30T01:00:00Z",
-      "kickoff_timestamp": 1798592400,
-      "status": "PENDING",
-      "access_type": "CREDIT",
-      "riskLevel": "MEDIUM",
-      "isMatchOfTheDay": false,
-      "credit_cost": 25,
-      "prediction": {
-        "mainPick": "Home Win",
-        "odds": "1.83",
-        "confidence": 52
-      },
-      "homeForm": "",
-      "awayForm": "",
-      "avgGoals": 224.5,
-      "analysis": "Memphis Grizzlies average 115.2 points scored and 108.5 allowed per game; San Antonio Spurs average 115.4 scored and 104.9 allowed. The model projects a 112.6-112.0 scoreline (home win probability %52, total 224.5 points).",
-      "analysis_source": "model",
-      "result": {
-        "finalScore": "",
-        "isCorrect": null
-      },
-      "espn_id": "401910215",
-      "league_code": "nba",
-      "sport_code": "basketball",
-      "spread": "Memphis Grizzlies -0.6",
-      "totalPoints": "Over 223.5",
-      "firstHalf": "Home Win"
-    },
-    {
-      "id": "espn_401910216",
-      "league": "NBA",
-      "homeTeam": "Oklahoma City Thunder",
-      "awayTeam": "Milwaukee Bucks",
-      "sport": "BASKETBALL",
-      "date": "2026-12-30",
-      "time": "04:00",
-      "kickoff_utc": "2026-12-30T01:00:00Z",
-      "kickoff_timestamp": 1798592400,
-      "status": "PENDING",
-      "access_type": "CREDIT",
-      "riskLevel": "LOW",
-      "isMatchOfTheDay": false,
-      "credit_cost": 25,
-      "prediction": {
-        "mainPick": "Home Win",
-        "odds": "1.21",
-        "confidence": 79
-      },
-      "homeForm": "",
-      "awayForm": "",
-      "avgGoals": 228.6,
-      "analysis": "Oklahoma City Thunder average 113.4 points scored and 110.4 allowed per game; Milwaukee Bucks average 108.7 scored and 119.7 allowed. The model projects a 119.1-109.6 scoreline (home win probability %79, total 228.6 points).",
-      "analysis_source": "model",
-      "result": {
-        "finalScore": "",
-        "isCorrect": null
-      },
-      "espn_id": "401910216",
-      "league_code": "nba",
-      "sport_code": "basketball",
-      "spread": "Oklahoma City Thunder -9.5",
-      "totalPoints": "Over 227.5",
-      "firstHalf": "Home Win"
-    },
     {
       "id": "espn_401910220",
       "league": "NBA",
@@ -205,8 +97,8 @@
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 229.2,
-      "analysis": "Chicago Bulls average 115.5 points scored and 118.7 allowed per game; Boston Celtics average 114.8 scored and 104.4 allowed. The model projects a 112.5-116.8 scoreline (home win probability %36, total 229.2 points).",
+      "avgGoals": 229.0,
+      "analysis": "Chicago Bulls average 115.4 points scored and 118.5 allowed per game; Boston Celtics average 114.8 scored and 104.4 allowed. The model projects a 112.4-116.7 scoreline (home win probability %36, total 229.0 points).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -272,13 +164,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Away Win",
-        "odds": "1.76",
-        "confidence": 54
+        "odds": "1.72",
+        "confidence": 55
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 227.4,
-      "analysis": "Sacramento Kings average 107.1 points scored and 118.8 allowed per game; Brooklyn Nets average 109.8 scored and 114.1 allowed. The model projects a 113.1-114.3 scoreline (home win probability %46, total 227.4 points).",
+      "avgGoals": 227.6,
+      "analysis": "Sacramento Kings average 106.4 points scored and 119.1 allowed per game; Brooklyn Nets average 110.1 scored and 114.6 allowed. The model projects a 113.0-114.6 scoreline (home win probability %45, total 227.6 points).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -287,8 +179,44 @@
       "espn_id": "401910231",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Brooklyn Nets -1.2",
-      "totalPoints": "Over 225.5",
+      "spread": "Brooklyn Nets -1.6",
+      "totalPoints": "Over 226.5",
+      "firstHalf": "Away Win"
+    },
+    {
+      "id": "espn_401910232",
+      "league": "NBA",
+      "homeTeam": "New Orleans Pelicans",
+      "awayTeam": "Los Angeles Lakers",
+      "sport": "BASKETBALL",
+      "date": "2027-01-01",
+      "time": "04:00",
+      "kickoff_utc": "2027-01-01T01:00:00Z",
+      "kickoff_timestamp": 1798765200,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 25,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "1.59",
+        "confidence": 60
+      },
+      "homeForm": "",
+      "awayForm": "",
+      "avgGoals": 232.1,
+      "analysis": "New Orleans Pelicans average 111.8 points scored and 118.1 allowed per game; Los Angeles Lakers average 116.9 scored and 112.4 allowed. The model projects a 114.6-117.5 scoreline (home win probability %40, total 232.1 points).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401910232",
+      "league_code": "nba",
+      "sport_code": "basketball",
+      "spread": "Los Angeles Lakers -3.0",
+      "totalPoints": "Over 230.5",
       "firstHalf": "Away Win"
     },
     {
@@ -308,13 +236,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Away Win",
-        "odds": "1.39",
-        "confidence": 68
+        "odds": "1.38",
+        "confidence": 69
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 224.9,
-      "analysis": "Washington Wizards average 109.2 points scored and 115.2 allowed per game; San Antonio Spurs average 115.4 scored and 104.9 allowed. The model projects a 109.6-115.3 scoreline (home win probability %32, total 224.9 points).",
+      "avgGoals": 225.0,
+      "analysis": "Washington Wizards average 109.2 points scored and 115.2 allowed per game; San Antonio Spurs average 115.6 scored and 104.9 allowed. The model projects a 109.5-115.4 scoreline (home win probability %31, total 225.0 points).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -323,7 +251,7 @@
       "espn_id": "401910235",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "San Antonio Spurs -5.8",
+      "spread": "San Antonio Spurs -5.9",
       "totalPoints": "Over 223.5",
       "firstHalf": "Away Win"
     },
@@ -344,13 +272,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Home Win",
-        "odds": "1.55",
-        "confidence": 61
+        "odds": "1.52",
+        "confidence": 63
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 220.6,
-      "analysis": "Detroit Pistons average 111.2 points scored and 107.9 allowed per game; Orlando Magic average 109.2 scored and 107.9 allowed. The model projects a 112.0-108.5 scoreline (home win probability %61, total 220.6 points).",
+      "avgGoals": 220.0,
+      "analysis": "Detroit Pistons average 111.2 points scored and 107.9 allowed per game; Orlando Magic average 108.2 scored and 107.7 allowed. The model projects a 111.9-108.1 scoreline (home win probability %63, total 220.0 points).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -359,8 +287,44 @@
       "espn_id": "401910236",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Detroit Pistons -3.5",
-      "totalPoints": "Over 219.5",
+      "spread": "Detroit Pistons -3.8",
+      "totalPoints": "Over 218.5",
+      "firstHalf": "Home Win"
+    },
+    {
+      "id": "espn_401910237",
+      "league": "NBA",
+      "homeTeam": "Toronto Raptors",
+      "awayTeam": "LA Clippers",
+      "sport": "BASKETBALL",
+      "date": "2027-01-02",
+      "time": "03:30",
+      "kickoff_utc": "2027-01-02T00:30:00Z",
+      "kickoff_timestamp": 1798849800,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 25,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.38",
+        "confidence": 69
+      },
+      "homeForm": "",
+      "awayForm": "",
+      "avgGoals": 225.8,
+      "analysis": "Toronto Raptors average 110.3 points scored and 111.3 allowed per game; LA Clippers average 108.7 scored and 116.2 allowed. The model projects a 115.8-110.0 scoreline (home win probability %69, total 225.8 points).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401910237",
+      "league_code": "nba",
+      "sport_code": "basketball",
+      "spread": "Toronto Raptors -5.8",
+      "totalPoints": "Over 224.5",
       "firstHalf": "Home Win"
     },
     {
@@ -421,8 +385,8 @@
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 227.4,
-      "analysis": "Indiana Pacers average 113.5 points scored and 113.1 allowed per game; Minnesota Timberwolves average 114.9 scored and 108.3 allowed. The model projects a 113.4-114.0 scoreline (home win probability %48, total 227.4 points).",
+      "avgGoals": 227.6,
+      "analysis": "Indiana Pacers average 113.7 points scored and 113.3 allowed per game; Minnesota Timberwolves average 114.9 scored and 108.3 allowed. The model projects a 113.5-114.1 scoreline (home win probability %48, total 227.6 points).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -432,7 +396,43 @@
       "league_code": "nba",
       "sport_code": "basketball",
       "spread": "Minnesota Timberwolves -0.6",
-      "totalPoints": "Over 225.5",
+      "totalPoints": "Over 226.5",
+      "firstHalf": "Away Win"
+    },
+    {
+      "id": "espn_401910244",
+      "league": "NBA",
+      "homeTeam": "New Orleans Pelicans",
+      "awayTeam": "Miami Heat",
+      "sport": "BASKETBALL",
+      "date": "2027-01-03",
+      "time": "03:00",
+      "kickoff_utc": "2027-01-03T00:00:00Z",
+      "kickoff_timestamp": 1798934400,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "MEDIUM",
+      "isMatchOfTheDay": false,
+      "credit_cost": 25,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "1.84",
+        "confidence": 51
+      },
+      "homeForm": "",
+      "awayForm": "",
+      "avgGoals": 234.7,
+      "analysis": "New Orleans Pelicans average 111.8 points scored and 118.1 allowed per game; Miami Heat average 117.0 scored and 117.5 allowed. The model projects a 117.1-117.6 scoreline (home win probability %49, total 234.7 points).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401910244",
+      "league_code": "nba",
+      "sport_code": "basketball",
+      "spread": "Miami Heat -0.4",
+      "totalPoints": "Over 233.5",
       "firstHalf": "Away Win"
     },
     {
@@ -488,13 +488,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Away Win",
-        "odds": "1.74",
-        "confidence": 54
+        "odds": "1.70",
+        "confidence": 56
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 224.1,
-      "analysis": "Milwaukee Bucks average 108.7 points scored and 119.7 allowed per game; Charlotte Hornets average 105.8 scored and 109.1 allowed. The model projects a 111.4-112.7 scoreline (home win probability %46, total 224.1 points).",
+      "avgGoals": 223.4,
+      "analysis": "Milwaukee Bucks average 108.5 points scored and 119.6 allowed per game; Charlotte Hornets average 105.7 scored and 108.1 allowed. The model projects a 110.8-112.6 scoreline (home win probability %44, total 223.4 points).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -503,8 +503,8 @@
       "espn_id": "401910252",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Charlotte Hornets -1.4",
-      "totalPoints": "Over 222.5",
+      "spread": "Charlotte Hornets -1.8",
+      "totalPoints": "Over 221.5",
       "firstHalf": "Away Win"
     },
     {
@@ -524,13 +524,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Home Win",
-        "odds": "1.48",
+        "odds": "1.49",
         "confidence": 64
       },
       "homeForm": "",
       "awayForm": "",
       "avgGoals": 233.0,
-      "analysis": "Indiana Pacers average 113.5 points scored and 113.1 allowed per game; Chicago Bulls average 115.5 scored and 118.7 allowed. The model projects a 118.6-114.3 scoreline (home win probability %64, total 233.0 points).",
+      "analysis": "Indiana Pacers average 113.7 points scored and 113.3 allowed per game; Chicago Bulls average 115.4 scored and 118.5 allowed. The model projects a 118.6-114.3 scoreline (home win probability %64, total 233.0 points).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -560,13 +560,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Home Win",
-        "odds": "1.76",
-        "confidence": 54
+        "odds": "1.69",
+        "confidence": 56
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 226.9,
-      "analysis": "Philadelphia 76ers average 111.0 points scored and 112.2 allowed per game; Atlanta Hawks average 113.4 scored and 112.1 allowed. The model projects a 114.1-112.8 scoreline (home win probability %54, total 226.9 points).",
+      "avgGoals": 226.7,
+      "analysis": "Philadelphia 76ers average 111.5 points scored and 111.4 allowed per game; Atlanta Hawks average 113.4 scored and 112.1 allowed. The model projects a 114.3-112.4 scoreline (home win probability %56, total 226.7 points).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -575,7 +575,7 @@
       "espn_id": "401910260",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Philadelphia 76ers -1.2",
+      "spread": "Philadelphia 76ers -1.9",
       "totalPoints": "Over 225.5",
       "firstHalf": "Home Win"
     },
@@ -596,13 +596,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Home Win",
-        "odds": "1.88",
-        "confidence": 51
+        "odds": "1.83",
+        "confidence": 52
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 222.7,
-      "analysis": "Charlotte Hornets average 105.8 points scored and 109.1 allowed per game; Atlanta Hawks average 113.4 scored and 112.1 allowed. The model projects a 111.4-111.2 scoreline (home win probability %51, total 222.7 points).",
+      "avgGoals": 222.1,
+      "analysis": "Charlotte Hornets average 105.7 points scored and 108.1 allowed per game; Atlanta Hawks average 113.4 scored and 112.1 allowed. The model projects a 111.4-110.8 scoreline (home win probability %52, total 222.1 points).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -611,8 +611,8 @@
       "espn_id": "401910265",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Charlotte Hornets -0.2",
-      "totalPoints": "Over 221.5",
+      "spread": "Charlotte Hornets -0.6",
+      "totalPoints": "Over 220.5",
       "firstHalf": "Home Win"
     },
     {
@@ -632,8 +632,8 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Home Win",
-        "odds": "1.72",
-        "confidence": 55
+        "odds": "1.65",
+        "confidence": 58
       },
       "homeForm": "",
       "awayForm": "",
@@ -668,13 +668,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Home Win",
-        "odds": "1.57",
+        "odds": "1.59",
         "confidence": 60
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 229.0,
-      "analysis": "Brooklyn Nets average 109.8 points scored and 114.1 allowed per game; Utah Jazz average 111.8 scored and 117.3 allowed. The model projects a 116.1-112.9 scoreline (home win probability %60, total 229.0 points).",
+      "avgGoals": 229.4,
+      "analysis": "Brooklyn Nets average 110.1 points scored and 114.6 allowed per game; Utah Jazz average 111.8 scored and 117.3 allowed. The model projects a 116.2-113.2 scoreline (home win probability %60, total 229.4 points).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -683,7 +683,7 @@
       "espn_id": "401910274",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Brooklyn Nets -3.2",
+      "spread": "Brooklyn Nets -3.0",
       "totalPoints": "Over 227.5",
       "firstHalf": "Home Win"
     },
@@ -704,13 +704,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Home Win",
-        "odds": "1.85",
-        "confidence": 51
+        "odds": "1.79",
+        "confidence": 53
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 226.1,
-      "analysis": "Philadelphia 76ers average 111.0 points scored and 112.2 allowed per game; Oklahoma City Thunder average 113.4 scored and 110.4 allowed. The model projects a 113.2-112.8 scoreline (home win probability %51, total 226.1 points).",
+      "avgGoals": 225.9,
+      "analysis": "Philadelphia 76ers average 111.5 points scored and 111.4 allowed per game; Oklahoma City Thunder average 113.5 scored and 110.2 allowed. The model projects a 113.4-112.5 scoreline (home win probability %53, total 225.9 points).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -719,7 +719,7 @@
       "espn_id": "401910275",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Philadelphia 76ers -0.4",
+      "spread": "Philadelphia 76ers -0.9",
       "totalPoints": "Over 224.5",
       "firstHalf": "Home Win"
     }
