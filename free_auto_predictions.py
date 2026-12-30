@@ -52,9 +52,9 @@ MAX_FOOTBALL = 48       # gunluk AI cagrisini sinirli tutmak icin ust limit
 MAX_BASKETBALL = 20
 PER_DAY_FOOTBALL = 8
 PER_DAY_BASKETBALL = 3
-AI_MAX_CALLS = 25       # calisma basina yeni AI cagrisi ust limiti (ucretsiz kota korumasi)
-AI_DELAY = 8.0          # Gemini ucretsiz katman RPM siniri icin istekler arasi bekleme
-AI_MAX_SECONDS = 420    # AI icin toplam sure butcesi; asilirsa kalan maclar modele duser (workflow tikanmasin)
+AI_MAX_CALLS = 30       # calisma basina yeni AI cagrisi ust limiti (ucretsiz kota korumasi)
+AI_DELAY = 6.0          # Gemini ucretsiz katman RPM siniri icin istekler arasi bekleme
+AI_MAX_SECONDS = 600    # AI icin toplam sure butcesi; asilirsa kalan maclar modele duser (workflow tikanmasin)
 DEFAULT_LEAGUE_AVG = 1.35
 HOME_ADV = 1.10
 AWAY_ADV = 0.93
@@ -531,7 +531,7 @@ class AiClient:
         for model in top:
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
             try:
-                r = requests.post(url, json=body, headers={"x-goog-api-key": self.gemini_key}, timeout=25)
+                r = requests.post(url, json=body, headers={"x-goog-api-key": self.gemini_key}, timeout=45)
             except Exception as e:  # noqa: BLE001
                 self._note_error(f"gemini {model}: {str(e)[:200]}")
                 continue
