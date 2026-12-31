@@ -37,11 +37,13 @@ jobs:
 
       - name: Generate fixtures, AI analysis and settle results
         env:
+          AI_PROVIDER: ${{ vars.AI_PROVIDER || 'auto' }}   # auto = Gemini -> GitHub Models -> OpenAI fallback
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_KEY: ${{ secrets.GEMINI_KEY }}
           AI_API_KEY: ${{ secrets.AI_API_KEY }}
           AI_BASE_URL: ${{ secrets.AI_BASE_URL }}
           AI_MODEL: ${{ secrets.AI_MODEL }}
+          GITHUB_MODEL: ${{ vars.GITHUB_MODEL || 'openai/gpt-4o-mini' }}
           AI_DELAY: '6'
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python free_auto_predictions.py

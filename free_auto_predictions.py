@@ -433,6 +433,7 @@ class AiClient:
     """Gemini veya OpenAI uyumlu endpoint uzerinden analiz metni uretir."""
 
     def __init__(self) -> None:
+        self.provider_pref = (os.getenv("AI_PROVIDER") or "auto").lower().strip()
         self.gemini_key = os.getenv("GEMINI_API_KEY") or os.getenv("GEMINI_KEY")
         self.gemini_models = [m.strip() for m in (
             os.getenv("GEMINI_MODEL") or "gemini-2.5-flash,gemini-2.0-flash,gemini-flash-latest"
@@ -441,11 +442,9 @@ class AiClient:
         self.openai_base = (os.getenv("AI_BASE_URL") or "https://api.openai.com/v1").rstrip("/")
         self.openai_model = os.getenv("AI_MODEL") or "gpt-4o-mini"
         self.github_token = os.getenv("GITHUB_TOKEN")
-        self.use_github = (
-            (os.getenv("AI_PROVIDER") or "").lower() == "github-models"
-            or (not self.gemini_key and not self.openai_key and bool(self.github_token))
-        )
-        self.github_model = os.getenv("AI_MODEL") or "openai/gpt-4o-mini"
+        # GitHub Models: Actions'ta GITHUB_TOKEN + models:read ile ücretsiz çalışır; fallback olarak da kullanılabilir.
+        self.use_github = bool(self.github_token) and self.provider_pref in ("auto", "github-models", "github")
+        self.github_model = os.getenv("GITHUB_MODEL") or os.getenv("AI_MODEL") or "openai/gpt-4o-mini"
         self.consecutive_failures = 0
         self.enabled = bool(self.gemini_key or self.openai_key or self.use_github)
         self._gemini_model_index = 0
@@ -469,13 +468,14 @@ class AiClient:
                 "models": self._discovered[:4] if self._discovered else []}
 
     def describe(self) -> str:
+        parts = []
         if self.gemini_key:
-            return f"Gemini ({self.gemini_models[0]})"
-        if self.openai_key:
-            return f"OpenAI-uyumlu ({self.openai_model})"
+            parts.append(f"Gemini ({self.gemini_models[0]})")
         if self.use_github:
-            return f"GitHub Models ({self.github_model})"
-        return "yok (istatistik tabanli sablon analiz)"
+            parts.append(f"GitHub Models ({self.github_model})")
+        if self.openai_key:
+            parts.append(f"OpenAI-uyumlu ({self.openai_model})")
+        return " + ".join(parts) if parts else "yok (istatistik tabanli sablon analiz)"
 
     def _discover_gemini_models(self) -> list:
         """Key ile erisilebilen guncel Gemini modellerini API'den bulur (model adlari zamanla degisiyor)."""
@@ -592,19 +592,31 @@ class AiClient:
             return None
 
     def _ask_llm(self, prompt: str):
-        if self.gemini_key:
-            text = self._gemini(prompt)
-            if text:
-                return text
-        if self.openai_key:
-            text = self._openai_compatible(self.openai_base, self.openai_key, self.openai_model, prompt)
-            if text:
-                return text
-        if self.use_github and self.github_token:
-            text = self._openai_compatible("https://models.github.ai/inference", self.github_token,
-                                           self.github_model, prompt)
-            if text:
-                return text
+        # Öncelik: AI_PROVIDER ile seçilen; sonra kalanlar fallback (Gemini kota yerse GitHub Models devreye girer).
+        order = []
+        if self.provider_pref in ("github-models", "github"):
+            order = ["github", "gemini", "openai"]
+        elif self.provider_pref in ("openai", "openai-compatible"):
+            order = ["openai", "gemini", "github"]
+        elif self.provider_pref in ("gemini",):
+            order = ["gemini", "github", "openai"]
+        else:  # auto: Gemini varsa önce onu dene, ama başarısızsa GitHub Models'a düş
+            order = ["gemini", "github", "openai"]
+
+        for provider in order:
+            if provider == "gemini" and self.gemini_key:
+                text = self._gemini(prompt)
+                if text:
+                    return text
+            elif provider == "openai" and self.openai_key:
+                text = self._openai_compatible(self.openai_base, self.openai_key, self.openai_model, prompt)
+                if text:
+                    return text
+            elif provider == "github" and self.use_github and self.github_token:
+                text = self._openai_compatible("https://models.github.ai/inference", self.github_token,
+                                               self.github_model, prompt)
+                if text:
+                    return text
         return None
 
     def analyse(self, prompt: str):
