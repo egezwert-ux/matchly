@@ -1,22 +1,24 @@
 {
   "version": "v2.4.0",
-  "updated_at": "2026-12-31T17:49:40.004638+00:00",
-  "summary": "Daily AI Football Predictions · 75 matches",
+  "updated_at": "2026-12-31T21:51:08.512877+00:00",
+  "summary": "Daily AI Football Predictions · 80 matches",
   "ai": {
     "provider": "Gemini (gemini-2.5-flash) + GitHub Models (openai/gpt-4o-mini)",
-    "calls": 3,
-    "ok": 0,
-    "failed": 3,
+    "calls": 12,
+    "ok": 8,
+    "failed": 4,
     "last_error": "https://models.github.ai/inference: Expecting value: line 1 column 1 (char 0)",
     "errors": [
-      "gemini gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)",
-      "gemini gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
-      "gemini gemini-3.7-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)",
-      "gemini gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)",
       "gemini gemini-flash-latest: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
-      "gemini gemini-3.7-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u"
+      "gemini gemini-3.8-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
+      "gemini gemini-3.7-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
+      "gemini gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)"
     ],
-    "model_ok": {},
+    "model_ok": {
+      "gemini-flash-latest": 3,
+      "gemini-3.8-flash": 3,
+      "gemini-3.6-flash": 2
+    },
     "models": [
       "gemini-flash-latest",
       "gemini-3.8-flash",
@@ -93,79 +95,6 @@
           "score": "0 - 2",
           "probability": 8,
           "odds": "10.83",
-          "result": "PENDING",
-          "isCorrect": false
-        }
-      ]
-    },
-    {
-      "id": "espn_401900845",
-      "league": "Saudi Pro League",
-      "homeTeam": "Abha",
-      "awayTeam": "Al Fateh",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/13033.png",
-      "sport": "FOOTBALL",
-      "date": "2027-01-01",
-      "time": "15:50",
-      "kickoff_utc": "2027-01-01T12:50:00Z",
-      "kickoff_timestamp": 1798807800,
-      "status": "PENDING",
-      "access_type": "CREDIT",
-      "riskLevel": "LOW",
-      "isMatchOfTheDay": false,
-      "credit_cost": 20,
-      "prediction": {
-        "mainPick": "Under 2.5",
-        "odds": "1.19",
-        "confidence": 78,
-        "overUnder": "Under 2.5",
-        "btts": "No",
-        "card": "",
-        "corner": ""
-      },
-      "homeForm": "LDDLL",
-      "awayForm": "LLLWL",
-      "avgGoals": 1.6,
-      "analysis": "While Abha won the only previous head-to-head meeting between the two sides, both clubs enter this match in poor form, having struggled offensively with Abha averaging 0.56 goals per game and Al Fateh scoring 0.88. The Poisson model projects an extremely balanced affair with expected goals at 0.80 to 0.79, pointing to a 35% probability of a draw and a 0-0 result as the most likely outcome. Consequently, a low-scoring contest appears probable, supported by a 78% confidence rating for Under 2.5 goals and just a 22% chance of over 2.5 goals.",
-      "analysis_source": "ai",
-      "result": {
-        "finalScore": "",
-        "isCorrect": null
-      },
-      "espn_id": "401900845",
-      "league_code": "ksa.1",
-      "sport_code": "soccer",
-      "predictedScore": {
-        "score": "0 - 0",
-        "odds": "4.19"
-      },
-      "correctScoreOptions": [
-        {
-          "score": "0 - 0",
-          "probability": 20,
-          "odds": "4.19",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "1 - 0",
-          "probability": 16,
-          "odds": "5.22",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "0 - 1",
-          "probability": 16,
-          "odds": "5.29",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "1 - 1",
-          "probability": 13,
-          "odds": "6.59",
           "result": "PENDING",
           "isCorrect": false
         }
@@ -549,9 +478,9 @@
       "kickoff_utc": "2027-01-01T15:00:00Z",
       "kickoff_timestamp": 1798815600,
       "status": "PENDING",
-      "access_type": "CREDIT",
+      "access_type": "FREE",
       "riskLevel": "LOW",
-      "isMatchOfTheDay": false,
+      "isMatchOfTheDay": true,
       "credit_cost": 20,
       "prediction": {
         "mainPick": "Over 2.5",
@@ -565,8 +494,8 @@
       "homeForm": "LLWLD",
       "awayForm": "WLWWD",
       "avgGoals": 4.06,
-      "analysis": "Form: Southampton LLWLD , Cardiff City WLWWD. Southampton average 1.71 goals scored and 1.33 conceded per game; Cardiff City average 1.83 scored and 1.88 conceded. The Poisson model projects 2.47-1.59 expected goals and gives Over 2.5 a %77 probability (most likely score 2 - 1, BTTS %73, Over 2.5 %77). Head-to-head: 1 meeting(s) between Southampton and Cardiff City (home wins 1, away wins 0, draws 0).",
-      "analysis_source": "model",
+      "analysis": "Having won the sole previous head-to-head meeting between the two sides, Southampton hold a 57% win probability under the Poisson model despite recent struggles (LLWLD) compared to Cardiff City's WLWWD run. With both attacks producing consistently—Southampton scoring 1.71 goals per game and Cardiff averaging 1.83 while conceding 1.88—the model projects expected goals of 2.47 to 1.59. Consequently, high-scoring action is indicated with a 77% chance of over 2.5 goals and a 73% likelihood of both teams scoring, led by a 2-1 home win as the most likely result.",
+      "analysis_source": "ai",
       "result": {
         "finalScore": "",
         "isCorrect": null
@@ -638,8 +567,8 @@
       "homeForm": "DDDDL",
       "awayForm": "LWDDL",
       "avgGoals": 2.59,
-      "analysis": "Form: Swansea City DDDDL , Charlton Athletic LWDDL. Swansea City average 1.62 goals scored and 1.33 conceded per game; Charlton Athletic average 1.00 scored and 1.38 conceded. The Poisson model projects 1.72-0.87 expected goals and gives Home Win a %58 probability (most likely score 1 - 0, BTTS %48, Over 2.5 %48). Head-to-head: 1 meeting(s) between Swansea City and Charlton Athletic (home wins 1, away wins 0, draws 0).",
-      "analysis_source": "model",
+      "analysis": "Despite entering on a winless run of four draws and a defeat (DDDDL), Swansea City hold an edge having won the sole previous head-to-head meeting against Charlton Athletic. Averaging 1.62 goals scored per match compared to Charlton's 1.00, Swansea are favored by the Poisson model with an expected goals advantage of 1.72 to 0.87 and a 58% win probability. With both teams to score and over 2.5 goals both rated at 48%, a 1-0 home victory is projected as the most likely outcome.",
+      "analysis_source": "ai",
       "result": {
         "finalScore": "",
         "isCorrect": null
@@ -784,8 +713,8 @@
       "homeForm": "LDWLD",
       "awayForm": "DLDWL",
       "avgGoals": 2.28,
-      "analysis": "Form: West Bromwich Albion LDWLD , Stoke City DLDWL. West Bromwich Albion average 1.42 goals scored and 1.08 conceded per game; Stoke City average 1.50 scored and 1.12 conceded. The Poisson model projects 1.23-1.06 expected goals and gives Home Win a %40 probability (most likely score 1 - 1, BTTS %46, Over 2.5 %40). Head-to-head: 1 meeting(s) between West Bromwich Albion and Stoke City (home wins 1, away wins 0, draws 0).",
-      "analysis_source": "model",
+      "analysis": "Both sides enter this encounter searching for consistency, with West Bromwich Albion recording LDWLD in their last five outings compared to Stoke City's DLDWL, though the hosts hold an advantage having won the only previous head-to-head meeting between them. Season metrics reflect a tightly contested matchup, as West Brom average 1.42 goals scored and 1.08 conceded per match against Stoke's 1.50 scored and 1.12 conceded. Although the Poisson model pinpoints a 1-1 draw as the most probable individual scoreline, it edges in favor of a West Brom victory at a 40% probability with expected goals set at 1.23 to 1.06.",
+      "analysis_source": "ai",
       "result": {
         "finalScore": "",
         "isCorrect": null
@@ -857,8 +786,8 @@
       "homeForm": "DWWLW",
       "awayForm": "DWLWW",
       "avgGoals": 2.76,
-      "analysis": "Form: Wrexham DWWLW , Bolton Wanderers DWLWW. Wrexham average 1.17 goals scored and 1.08 conceded per game; Bolton Wanderers average 1.58 scored and 1.83 conceded. The Poisson model projects 1.65-1.12 expected goals and gives Home Win a %50 probability (most likely score 1 - 1, BTTS %54, Over 2.5 %52). Head-to-head: 1 meeting(s) between Wrexham and Bolton Wanderers (home wins 1, away wins 0, draws 0).",
-      "analysis_source": "model",
+      "analysis": "Both teams enter the fixture in identical recent form with three wins, one draw, and one loss in their last five games, while Wrexham also won the sole previous head-to-head encounter between the two. Bolton Wanderers average a potent 1.58 goals scored per game but are undermined by conceding 1.83, which tilts the Poisson model toward Wrexham with a 50% home win probability and a 1.65 to 1.12 expected goals edge. Although a 1-1 draw is the single most likely scoreline, the metrics suggest an open contest with a 54% likelihood of both teams scoring and a 52% probability of over 2.5 goals.",
+      "analysis_source": "ai",
       "result": {
         "finalScore": "",
         "isCorrect": null
@@ -930,8 +859,8 @@
       "homeForm": "WLDLD",
       "awayForm": "DWLWD",
       "avgGoals": 3.03,
-      "analysis": "Form: Burnley WLDLD , Sheffield United DWLWD. Burnley average 1.33 goals scored and 1.88 conceded per game; Sheffield United average 1.50 scored and 1.17 conceded. The Poisson model projects 1.20-1.83 expected goals and gives Away Win a %52 probability (most likely score 1 - 1, BTTS %59, Over 2.5 %58). Head-to-head: 1 meeting(s) between Burnley and Sheffield United (home wins 1, away wins 0, draws 0).",
-      "analysis_source": "model",
+      "analysis": "Although Burnley came out on top in the only previous head-to-head encounter between the two clubs, Sheffield United arrive with superior season metrics, averaging 1.50 goals scored and conceding just 1.17 per match compared to Burnley's 1.88 conceded. Backed by an expected goals edge of 1.83 to 1.20, the Poisson model favors Sheffield United with a 52% probability for an away win. With both teams to score rated at 59% and over 2.5 goals at 58%, an open affair is projected despite 1-1 standing as the single most likely scoreline.",
+      "analysis_source": "ai",
       "result": {
         "finalScore": "",
         "isCorrect": null
@@ -1076,8 +1005,8 @@
       "homeForm": "LDLLL",
       "awayForm": "LLDLL",
       "avgGoals": 1.59,
-      "analysis": "Form: Cagliari LDLLL , Genoa LLDLL. Cagliari average 0.69 goals scored and 1.38 conceded per game; Genoa average 0.94 scored and 1.69 conceded. The Poisson model projects 0.82-0.77 expected goals and gives Under 2.5 a %79 probability (most likely score 0 - 0, BTTS %30, Over 2.5 %21). Head-to-head: 1 meeting(s) between Cagliari and Genoa (home wins 1, away wins 0, draws 0).",
-      "analysis_source": "model",
+      "analysis": "Both teams enter this fixture in poor form, with Cagliari recording LDLLL and Genoa LLDLL, while averaging just 0.69 and 0.94 goals scored per match respectively. In their only past head-to-head meeting, Cagliari secured a home win, and the Poisson model points toward another low-scoring encounter with a 0-0 most likely score and a 35% probability of a draw. Reflecting the tight expected goals of 0.82 for Cagliari and 0.77 for Genoa, Under 2.5 goals is the primary model outcome with 79% confidence.",
+      "analysis_source": "ai",
       "result": {
         "finalScore": "",
         "isCorrect": null
@@ -1149,8 +1078,8 @@
       "homeForm": "DWWDW",
       "awayForm": "WWLLD",
       "avgGoals": 3.73,
-      "analysis": "Form: Brighton & Hove Albion DWWDW , Manchester United WWLLD. Brighton & Hove Albion average 2.06 goals scored and 0.67 conceded per game; Manchester United average 1.39 scored and 1.94 conceded. The Poisson model projects 3.12-0.61 expected goals and gives Home Win a %86 probability (most likely score 3 - 0, BTTS %44, Over 2.5 %72). Head-to-head: 1 meeting(s) between Brighton & Hove Albion and Manchester United (home wins 1, away wins 0, draws 0).",
-      "analysis_source": "model",
+      "analysis": "Brighton & Hove Albion enter the clash in solid form (DWWDW) and hold the edge after winning the only previous head-to-head meeting, bolstered by averaging 2.06 goals scored and just 0.67 conceded per game compared to Manchester United's 1.39 scored and 1.94 conceded. The Poisson model heavily points toward another home win with an 86% probability and expected goals of 3.12 to 0.61, highlighting a 3-0 victory as the most likely outcome alongside a 72% chance of over 2.5 total goals.",
+      "analysis_source": "ai",
       "result": {
         "finalScore": "",
         "isCorrect": null
@@ -1222,8 +1151,8 @@
       "homeForm": "WLLWL",
       "awayForm": "WWDDL",
       "avgGoals": 3.58,
-      "analysis": "Form: Rayo Vallecano WLLWL , Atlético Madrid WWDDL. Rayo Vallecano average 1.24 goals scored and 1.88 conceded per game; Atlético Madrid average 2.17 scored and 1.22 conceded. The Poisson model projects 1.09-2.49 expected goals and gives Over 2.5 a %69 probability (most likely score 1 - 2, BTTS %61, Over 2.5 %69). Head-to-head: 1 meeting(s) between Rayo Vallecano and Atlético Madrid (home wins 1, away wins 0, draws 0).",
-      "analysis_source": "model",
+      "analysis": "Despite Rayo Vallecano winning their single previous head-to-head meeting, Atlético Madrid enter as strong favorites with a 68% win probability, backed by an average of 2.17 goals scored per match compared to Rayo's 1.88 goals conceded. The Poisson model highlights an expected goals outcome of 1.09 to 2.49, leaning heavily toward an Over 2.5 selection at 69% confidence. With a 61% chance of both teams scoring, the data points to an open game with 1-2 as the most likely final score.",
+      "analysis_source": "ai",
       "result": {
         "finalScore": "",
         "isCorrect": null
@@ -1334,79 +1263,6 @@
           "score": "1 - 2",
           "probability": 8,
           "odds": "11.01",
-          "result": "PENDING",
-          "isCorrect": false
-        }
-      ]
-    },
-    {
-      "id": "espn_401875042",
-      "league": "Serie A",
-      "homeTeam": "Torino",
-      "awayTeam": "Venezia",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
-      "sport": "FOOTBALL",
-      "date": "2027-01-02",
-      "time": "17:00",
-      "kickoff_utc": "2027-01-02T14:00:00Z",
-      "kickoff_timestamp": 1798898400,
-      "status": "PENDING",
-      "access_type": "CREDIT",
-      "riskLevel": "LOW",
-      "isMatchOfTheDay": false,
-      "credit_cost": 20,
-      "prediction": {
-        "mainPick": "Home Win",
-        "odds": "1.48",
-        "confidence": 63,
-        "overUnder": "Under 2.5",
-        "btts": "No",
-        "card": "",
-        "corner": ""
-      },
-      "homeForm": "WDDLL",
-      "awayForm": "LDWDL",
-      "avgGoals": 2.34,
-      "analysis": "Form: Torino WDDLL , Venezia LDWDL. Torino average 1.38 goals scored and 1.56 conceded per game; Venezia average 0.69 scored and 1.75 conceded. The Poisson model projects 1.70-0.64 expected goals and gives Home Win a %63 probability (most likely score 1 - 0, BTTS %39, Over 2.5 %42). Head-to-head: 1 meeting(s) between Torino and Venezia (home wins 1, away wins 0, draws 0).",
-      "analysis_source": "model",
-      "result": {
-        "finalScore": "",
-        "isCorrect": null
-      },
-      "espn_id": "401875042",
-      "league_code": "ita.1",
-      "sport_code": "soccer",
-      "predictedScore": {
-        "score": "1 - 0",
-        "odds": "5.20"
-      },
-      "correctScoreOptions": [
-        {
-          "score": "1 - 0",
-          "probability": 16,
-          "odds": "5.20",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "2 - 0",
-          "probability": 14,
-          "odds": "6.12",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "1 - 1",
-          "probability": 10,
-          "odds": "8.10",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "0 - 0",
-          "probability": 10,
-          "odds": "8.85",
           "result": "PENDING",
           "isCorrect": false
         }
@@ -2082,9 +1938,9 @@
       "kickoff_utc": "2027-01-03T11:30:00Z",
       "kickoff_timestamp": 1798975800,
       "status": "PENDING",
-      "access_type": "FREE",
+      "access_type": "CREDIT",
       "riskLevel": "LOW",
-      "isMatchOfTheDay": true,
+      "isMatchOfTheDay": false,
       "credit_cost": 20,
       "prediction": {
         "mainPick": "Over 2.5",
@@ -2575,79 +2431,6 @@
           "score": "4 - 0",
           "probability": 13,
           "odds": "6.77",
-          "result": "PENDING",
-          "isCorrect": false
-        }
-      ]
-    },
-    {
-      "id": "espn_401876365",
-      "league": "Ligue 1",
-      "homeTeam": "Lille",
-      "awayTeam": "Strasbourg",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
-      "sport": "FOOTBALL",
-      "date": "2027-01-03",
-      "time": "19:15",
-      "kickoff_utc": "2027-01-03T16:15:00Z",
-      "kickoff_timestamp": 1798992900,
-      "status": "PENDING",
-      "access_type": "CREDIT",
-      "riskLevel": "MEDIUM",
-      "isMatchOfTheDay": false,
-      "credit_cost": 20,
-      "prediction": {
-        "mainPick": "Home Win",
-        "odds": "1.67",
-        "confidence": 56,
-        "overUnder": "Under 2.5",
-        "btts": "No",
-        "card": "",
-        "corner": ""
-      },
-      "homeForm": "WLWDL",
-      "awayForm": "WLLWL",
-      "avgGoals": 2.55,
-      "analysis": "Form: Lille WLWDL , Strasbourg WLLWL. Lille average 1.14 goals scored and 0.93 conceded per game; Strasbourg average 1.50 scored and 1.93 conceded. The Poisson model projects 1.66-0.89 expected goals and gives Home Win a %56 probability (most likely score 1 - 0, BTTS %48, Over 2.5 %47). Head-to-head: 1 meeting(s) between Lille and Strasbourg (home wins 1, away wins 0, draws 0).",
-      "analysis_source": "model",
-      "result": {
-        "finalScore": "",
-        "isCorrect": null
-      },
-      "espn_id": "401876365",
-      "league_code": "fra.1",
-      "sport_code": "soccer",
-      "predictedScore": {
-        "score": "1 - 0",
-        "odds": "6.54"
-      },
-      "correctScoreOptions": [
-        {
-          "score": "1 - 0",
-          "probability": 13,
-          "odds": "6.54",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "1 - 1",
-          "probability": 12,
-          "odds": "7.37",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "2 - 0",
-          "probability": 11,
-          "odds": "7.88",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "2 - 1",
-          "probability": 10,
-          "odds": "8.88",
           "result": "PENDING",
           "isCorrect": false
         }
@@ -5091,7 +4874,7 @@
       "homeForm": "LLDWL",
       "awayForm": "LDLLW",
       "avgGoals": 2.48,
-      "analysis": "Form: Al Fayha LLDWL , Neom SC LDLLW. Al Fayha average 1.35 goals scored and 1.76 conceded per game; Neom SC average 1.31 scored and 1.12 conceded. The Poisson model projects 1.09-1.40 expected goals and gives Away Win a %44 probability (most likely score 1 - 1, BTTS %50, Over 2.5 %45). Head-to-head: 1 meeting(s) between Al Fayha and Neom SC (home wins 1, away wins 0, draws 0).",
+      "analysis": "Form: Al Fayha LLDWL , Neom SC LDLLW. Al Fayha average 1.35 goals scored and 1.76 conceded per game; Neom SC average 1.31 scored and 1.12 conceded. The Poisson model projects 1.08-1.39 expected goals and gives Away Win a %44 probability (most likely score 1 - 1, BTTS %50, Over 2.5 %45). Head-to-head: 1 meeting(s) between Al Fayha and Neom SC (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -5115,21 +4898,21 @@
         {
           "score": "0 - 1",
           "probability": 12,
-          "odds": "7.29",
+          "odds": "7.27",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "1 - 0",
           "probability": 9,
-          "odds": "9.38",
+          "odds": "9.35",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "1 - 2",
           "probability": 9,
-          "odds": "9.60",
+          "odds": "9.61",
           "result": "PENDING",
           "isCorrect": false
         }
@@ -5154,17 +4937,17 @@
       "credit_cost": 20,
       "prediction": {
         "mainPick": "Over 2.5",
-        "odds": "1.29",
-        "confidence": 72,
+        "odds": "1.28",
+        "confidence": 73,
         "overUnder": "Over 2.5",
         "btts": "Yes",
         "card": "",
         "corner": ""
       },
       "homeForm": "DWDDW",
-      "awayForm": "DWDLD",
-      "avgGoals": 3.73,
-      "analysis": "Form: Al Kholood DWDDW , Al Ittihad DWDLD. Al Kholood average 1.65 goals scored and 2.06 conceded per game; Al Ittihad average 1.94 scored and 1.12 conceded. The Poisson model projects 1.32-2.41 expected goals and gives Over 2.5 a %72 probability (most likely score 1 - 2, BTTS %67, Over 2.5 %72). Head-to-head: 1 meeting(s) between Al Kholood and Al Ittihad (home wins 1, away wins 0, draws 0).",
+      "awayForm": "DDWDL",
+      "avgGoals": 3.79,
+      "analysis": "Form: Al Kholood DWDDW , Al Ittihad DDWDL. Al Kholood average 1.65 goals scored and 2.06 conceded per game; Al Ittihad average 1.94 scored and 1.18 conceded. The Poisson model projects 1.38-2.41 expected goals and gives Over 2.5 a %73 probability (most likely score 1 - 2, BTTS %68, Over 2.5 %73). Head-to-head: 1 meeting(s) between Al Kholood and Al Ittihad (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -5175,34 +4958,34 @@
       "sport_code": "soccer",
       "predictedScore": {
         "score": "1 - 2",
-        "odds": "9.24"
+        "odds": "9.37"
       },
       "correctScoreOptions": [
         {
           "score": "1 - 2",
           "probability": 9,
-          "odds": "9.24",
+          "odds": "9.37",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "1 - 1",
           "probability": 8,
-          "odds": "11.12",
+          "odds": "11.28",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "1 - 3",
           "probability": 7,
-          "odds": "11.51",
+          "odds": "11.68",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "0 - 2",
           "probability": 7,
-          "odds": "12.21",
+          "odds": "12.94",
           "result": "PENDING",
           "isCorrect": false
         }
@@ -5237,7 +5020,7 @@
       "homeForm": "LLLWL",
       "awayForm": "LWWWW",
       "avgGoals": 3.45,
-      "analysis": "Form: Al Fateh LLLWL , Al Nassr LWWWW. Al Fateh average 0.88 goals scored and 2.00 conceded per game; Al Nassr average 2.31 scored and 1.06 conceded. The Poisson model projects 0.66-2.79 expected goals and gives Away Win a %81 probability (most likely score 0 - 2, BTTS %46, Over 2.5 %67). Head-to-head: 1 meeting(s) between Al Fateh and Al Nassr (home wins 1, away wins 0, draws 0).",
+      "analysis": "Form: Al Fateh LLLWL , Al Nassr LWWWW. Al Fateh average 0.88 goals scored and 2.00 conceded per game; Al Nassr average 2.31 scored and 1.06 conceded. The Poisson model projects 0.66-2.79 expected goals and gives Away Win a %81 probability (most likely score 0 - 2, BTTS %45, Over 2.5 %67). Head-to-head: 1 meeting(s) between Al Fateh and Al Nassr (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -5248,34 +5031,34 @@
       "sport_code": "soccer",
       "predictedScore": {
         "score": "0 - 2",
-        "odds": "6.89"
+        "odds": "6.87"
       },
       "correctScoreOptions": [
         {
           "score": "0 - 2",
           "probability": 12,
-          "odds": "6.89",
+          "odds": "6.87",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "0 - 3",
           "probability": 11,
-          "odds": "7.41",
+          "odds": "7.40",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "0 - 1",
           "probability": 9,
-          "odds": "9.61",
+          "odds": "9.57",
           "result": "PENDING",
           "isCorrect": false
         },
         {
           "score": "1 - 2",
           "probability": 8,
-          "odds": "10.38",
+          "odds": "10.37",
           "result": "PENDING",
           "isCorrect": false
         }
@@ -5495,6 +5278,590 @@
           "score": "2 - 2",
           "probability": 7,
           "odds": "12.49",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401900832",
+      "league": "Saudi Pro League",
+      "homeTeam": "Al Faisaly",
+      "awayTeam": "Al Hilal",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21446.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
+      "sport": "FOOTBALL",
+      "date": "2027-01-08",
+      "time": "16:35",
+      "kickoff_utc": "2027-01-08T13:35:00Z",
+      "kickoff_timestamp": 1799415300,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "1.07",
+        "confidence": 87,
+        "overUnder": "Over 2.5",
+        "btts": "No",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "LWLDL",
+      "awayForm": "WWDWW",
+      "avgGoals": 3.92,
+      "analysis": "Form: Al Faisaly LWLDL , Al Hilal WWDWW. Al Faisaly average 1.19 goals scored and 1.94 conceded per game; Al Hilal average 2.81 scored and 0.75 conceded. The Poisson model projects 0.63-3.28 expected goals and gives Away Win a %87 probability (most likely score 0 - 3, BTTS %45, Over 2.5 %75). Head-to-head: 1 meeting(s) between Al Faisaly and Al Hilal (home wins 1, away wins 0, draws 0).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401900832",
+      "league_code": "ksa.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "0 - 3",
+        "odds": "7.20"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "0 - 3",
+          "probability": 12,
+          "odds": "7.20",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 2",
+          "probability": 11,
+          "odds": "7.87",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 4",
+          "probability": 10,
+          "odds": "8.77",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 3",
+          "probability": 7,
+          "odds": "11.34",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401900834",
+      "league": "Saudi Pro League",
+      "homeTeam": "Al Khaleej",
+      "awayTeam": "Al Taawoun",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21829.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png",
+      "sport": "FOOTBALL",
+      "date": "2027-01-08",
+      "time": "17:45",
+      "kickoff_utc": "2027-01-08T14:45:00Z",
+      "kickoff_timestamp": 1799419500,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Under 2.5",
+        "odds": "1.48",
+        "confidence": 63,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "LLDLW",
+      "awayForm": "DWDWW",
+      "avgGoals": 2.19,
+      "analysis": "Form: Al Khaleej LLDLW , Al Taawoun DWDWW. Al Khaleej average 1.19 goals scored and 1.94 conceded per game; Al Taawoun average 0.76 scored and 1.53 conceded. The Poisson model projects 1.29-0.89 expected goals and gives Under 2.5 a %63 probability (most likely score 1 - 0, BTTS %43, Over 2.5 %37). Head-to-head: 1 meeting(s) between Al Khaleej and Al Taawoun (home wins 1, away wins 0, draws 0).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401900834",
+      "league_code": "ksa.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 0",
+        "odds": "5.85"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 0",
+          "probability": 15,
+          "odds": "5.85",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 1",
+          "probability": 13,
+          "odds": "6.55",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 0",
+          "probability": 11,
+          "odds": "7.56",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 1",
+          "probability": 10,
+          "odds": "8.48",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401900837",
+      "league": "Saudi Pro League",
+      "homeTeam": "Al Ahli",
+      "awayTeam": "Al Diriyah",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131746.png",
+      "sport": "FOOTBALL",
+      "date": "2027-01-08",
+      "time": "20:00",
+      "kickoff_utc": "2027-01-08T17:00:00Z",
+      "kickoff_timestamp": 1799427600,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.44",
+        "confidence": 65,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "WDWWW",
+      "awayForm": "WDLDL",
+      "avgGoals": 3.24,
+      "analysis": "Form: Al Ahli WDWWW , Al Diriyah WDLDL. Al Ahli average 2.50 goals scored and 1.50 conceded per game; Al Diriyah average 1.12 scored and 1.25 conceded. The Poisson model projects 2.23-1.02 expected goals and gives Home Win a %65 probability (most likely score 2 - 1, BTTS %57, Over 2.5 %63). Head-to-head: 1 meeting(s) between Al Ahli and Al Diriyah (home wins 1, away wins 0, draws 0).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401900837",
+      "league_code": "ksa.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "2 - 1",
+        "odds": "8.64"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "2 - 1",
+          "probability": 10,
+          "odds": "8.64",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 0",
+          "probability": 10,
+          "odds": "8.78",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 1",
+          "probability": 9,
+          "odds": "9.61",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 0",
+          "probability": 9,
+          "odds": "9.77",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401875502",
+      "league": "Eredivisie",
+      "homeTeam": "FC Twente",
+      "awayTeam": "Fortuna Sittard",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
+      "sport": "FOOTBALL",
+      "date": "2027-01-08",
+      "time": "22:00",
+      "kickoff_utc": "2027-01-08T19:00:00Z",
+      "kickoff_timestamp": 1799434800,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.32",
+        "confidence": 70,
+        "overUnder": "Over 2.5",
+        "btts": "No",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "WWLLL",
+      "awayForm": "LLDWL",
+      "avgGoals": 2.9,
+      "analysis": "Form: FC Twente WWLLL , Fortuna Sittard LLDWL. FC Twente average 2.44 goals scored and 1.06 conceded per game; Fortuna Sittard average 1.35 scored and 1.47 conceded. The Poisson model projects 2.17-0.73 expected goals and gives Home Win a %70 probability (most likely score 2 - 0, BTTS %46, Over 2.5 %55). Head-to-head: 1 meeting(s) between FC Twente and Fortuna Sittard (home wins 1, away wins 0, draws 0).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401875502",
+      "league_code": "ned.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "2 - 0",
+        "odds": "6.58"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "2 - 0",
+          "probability": 13,
+          "odds": "6.58",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 0",
+          "probability": 12,
+          "odds": "7.13",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 1",
+          "probability": 9,
+          "odds": "8.97",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "3 - 0",
+          "probability": 9,
+          "odds": "9.12",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401884691",
+      "league": "Bundesliga",
+      "homeTeam": "Borussia Dortmund",
+      "awayTeam": "Mainz",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+      "sport": "FOOTBALL",
+      "date": "2027-01-08",
+      "time": "22:30",
+      "kickoff_utc": "2027-01-08T19:30:00Z",
+      "kickoff_timestamp": 1799436600,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.41",
+        "confidence": 66,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "LWWWL",
+      "awayForm": "DLWWL",
+      "avgGoals": 3.16,
+      "analysis": "Form: Borussia Dortmund LWWWL , Mainz DLWWL. Borussia Dortmund average 1.64 goals scored and 0.93 conceded per game; Mainz average 1.93 scored and 2.14 conceded. The Poisson model projects 2.21-0.95 expected goals and gives Home Win a %66 probability (most likely score 2 - 0, BTTS %55, Over 2.5 %61). Head-to-head: 1 meeting(s) between Borussia Dortmund and Mainz (home wins 1, away wins 0, draws 0).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401884691",
+      "league_code": "ger.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "2 - 0",
+        "odds": "8.22"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "2 - 0",
+          "probability": 10,
+          "odds": "8.22",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 1",
+          "probability": 10,
+          "odds": "8.63",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 0",
+          "probability": 9,
+          "odds": "9.09",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 1",
+          "probability": 9,
+          "odds": "9.55",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401882282",
+      "league": "La Liga 2",
+      "homeTeam": "CD Sabadell",
+      "awayTeam": "Real Valladolid",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11487.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/95.png",
+      "sport": "FOOTBALL",
+      "date": "2027-01-08",
+      "time": "22:30",
+      "kickoff_utc": "2027-01-08T19:30:00Z",
+      "kickoff_timestamp": 1799436600,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Under 2.5",
+        "odds": "1.41",
+        "confidence": 66,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "DDDLD",
+      "awayForm": "DWLLW",
+      "avgGoals": 2.06,
+      "analysis": "Form: CD Sabadell DDDLD , Real Valladolid DWLLW. CD Sabadell average 0.89 goals scored and 0.89 conceded per game; Real Valladolid average 1.63 scored and 1.42 conceded. The Poisson model projects 1.05-1.02 expected goals and gives Under 2.5 a %66 probability (most likely score 1 - 1, BTTS %41, Over 2.5 %34). Head-to-head: 1 meeting(s) between CD Sabadell and Real Valladolid (home wins 1, away wins 0, draws 0).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401882282",
+      "league_code": "esp.2",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 1",
+        "odds": "6.29"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 1",
+          "probability": 14,
+          "odds": "6.29",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 0",
+          "probability": 13,
+          "odds": "6.38",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 1",
+          "probability": 13,
+          "odds": "6.58",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 0",
+          "probability": 13,
+          "odds": "6.68",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401889102",
+      "league": "National League",
+      "homeTeam": "Aldershot Town",
+      "awayTeam": "Sutton United",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/632.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3231.png",
+      "sport": "FOOTBALL",
+      "date": "2027-01-08",
+      "time": "22:45",
+      "kickoff_utc": "2027-01-08T19:45:00Z",
+      "kickoff_timestamp": 1799437500,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Under 2.5",
+        "odds": "1.47",
+        "confidence": 63,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "DLLWL",
+      "awayForm": "LLLDL",
+      "avgGoals": 2.17,
+      "analysis": "Form: Aldershot Town DLLWL , Sutton United LLLDL. Aldershot Town average 1.24 goals scored and 1.52 conceded per game; Sutton United average 1.00 scored and 1.50 conceded. The Poisson model projects 1.28-0.89 expected goals and gives Under 2.5 a %63 probability (most likely score 1 - 0, BTTS %42, Over 2.5 %37). Head-to-head: 1 meeting(s) between Aldershot Town and Sutton United (home wins 1, away wins 0, draws 0).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401889102",
+      "league_code": "eng.5",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 0",
+        "odds": "5.80"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 0",
+          "probability": 15,
+          "odds": "5.80",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 1",
+          "probability": 13,
+          "odds": "6.54",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 0",
+          "probability": 11,
+          "odds": "7.44",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 1",
+          "probability": 10,
+          "odds": "8.39",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401882742",
+      "league": "La Liga",
+      "homeTeam": "Elche",
+      "awayTeam": "Getafe",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+      "sport": "FOOTBALL",
+      "date": "2027-01-08",
+      "time": "23:00",
+      "kickoff_utc": "2027-01-08T20:00:00Z",
+      "kickoff_timestamp": 1799438400,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Under 2.5",
+        "odds": "1.20",
+        "confidence": 77,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "LDLLL",
+      "awayForm": "DWLWL",
+      "avgGoals": 1.64,
+      "analysis": "Form: Elche LDLLL , Getafe DWLWL. Elche average 1.00 goals scored and 1.65 conceded per game; Getafe average 0.53 scored and 1.53 conceded. The Poisson model projects 1.10-0.54 expected goals and gives Under 2.5 a %77 probability (most likely score 1 - 0, BTTS %28, Over 2.5 %23). Head-to-head: 1 meeting(s) between Elche and Getafe (home wins 1, away wins 0, draws 0).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401882742",
+      "league_code": "esp.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 0",
+        "odds": "3.97"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 0",
+          "probability": 21,
+          "odds": "3.97",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 0",
+          "probability": 19,
+          "odds": "4.38",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 0",
+          "probability": 12,
+          "odds": "7.19",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 1",
+          "probability": 11,
+          "odds": "7.40",
           "result": "PENDING",
           "isCorrect": false
         }

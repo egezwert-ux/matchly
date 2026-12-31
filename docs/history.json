@@ -1,6 +1,44 @@
 {
-  "updated_at": "2026-12-31T17:49:40.004120+00:00",
+  "updated_at": "2026-12-31T21:51:08.512474+00:00",
   "matches": [
+    {
+      "id": "espn_401910226",
+      "league": "NBA",
+      "homeTeam": "Charlotte Hornets",
+      "awayTeam": "San Antonio Spurs",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+      "sport": "BASKETBALL",
+      "date": "2026-12-31",
+      "time": "21:00",
+      "kickoff_utc": "2026-12-31T18:00:00Z",
+      "kickoff_timestamp": 1798740000,
+      "status": "WON",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 25,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "1.50",
+        "confidence": 63
+      },
+      "homeForm": "",
+      "awayForm": "",
+      "avgGoals": 219.6,
+      "analysis": "Charlotte Hornets average 105.7 points scored and 108.1 allowed per game; San Antonio Spurs average 115.6 scored and 104.9 allowed. The model projects a 107.8-111.9 scoreline (home win probability %37, total 219.6 points). Head-to-head: 1 meeting(s) between Charlotte Hornets and San Antonio Spurs (home wins 1, away wins 0, draws 0).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "93 - 115",
+        "isCorrect": true
+      },
+      "espn_id": "401910226",
+      "league_code": "nba",
+      "sport_code": "basketball",
+      "spread": "San Antonio Spurs -4.1",
+      "totalPoints": "Over 218.5",
+      "firstHalf": "Away Win"
+    },
     {
       "id": "espn_401900842",
       "league": "Saudi Pro League",
