@@ -1,22 +1,23 @@
 {
   "version": "v2.4.0",
-  "updated_at": "2026-12-30T23:17:31.473844+00:00",
-  "summary": "Daily AI Football Predictions · 75 matches",
+  "updated_at": "2026-12-31T00:21:44.532559+00:00",
+  "summary": "Daily AI Football Predictions · 78 matches",
   "ai": {
-    "provider": "Gemini (gemini-2.5-flash)",
-    "calls": 3,
-    "ok": 0,
-    "failed": 3,
-    "last_error": "gemini gemini-3.6-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
+    "provider": "Gemini (gemini-2.5-flash) + GitHub Models (openai/gpt-4o-mini)",
+    "calls": 6,
+    "ok": 1,
+    "failed": 5,
+    "last_error": "https://models.github.ai/inference: Expecting value: line 1 column 1 (char 0)",
     "errors": [
       "gemini gemini-flash-latest: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
       "gemini gemini-3.8-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
       "gemini gemini-3.7-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
       "gemini gemini-3.6-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
-      "gemini gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)",
-      "gemini gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)"
+      "gemini gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u"
     ],
-    "model_ok": {},
+    "model_ok": {
+      "gemini-3.6-flash": 1
+    },
     "models": [
       "gemini-flash-latest",
       "gemini-3.8-flash",
@@ -25,6 +26,225 @@
     ]
   },
   "matches": [
+    {
+      "id": "espn_401900844",
+      "league": "Saudi Pro League",
+      "homeTeam": "Al Ettifaq",
+      "awayTeam": "Al Fayha",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png",
+      "sport": "FOOTBALL",
+      "date": "2026-12-31",
+      "time": "16:10",
+      "kickoff_utc": "2026-12-31T13:10:00Z",
+      "kickoff_timestamp": 1798722600,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "MEDIUM",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.96",
+        "confidence": 47,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "LWLLD",
+      "awayForm": "LDWLW",
+      "avgGoals": 3.02,
+      "analysis": "Form: Al Ettifaq LWLLD , Al Fayha LDWLW. Al Ettifaq average 1.38 goals scored and 1.56 conceded per game; Al Fayha average 1.38 scored and 1.75 conceded. The Poisson model projects 1.72-1.30 expected goals and gives Home Win a %47 probability (most likely score 1 - 1, BTTS %60, Over 2.5 %58). Head-to-head: 1 meeting(s) between Al Ettifaq and Al Fayha (home wins 1, away wins 0, draws 0).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401900844",
+      "league_code": "ksa.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 1",
+        "odds": "7.79"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 1",
+          "probability": 11,
+          "odds": "7.79",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 1",
+          "probability": 9,
+          "odds": "9.05",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 0",
+          "probability": 8,
+          "odds": "10.12",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 0",
+          "probability": 7,
+          "odds": "11.76",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401900842",
+      "league": "Saudi Pro League",
+      "homeTeam": "Al Kholood",
+      "awayTeam": "Al Hazem",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png",
+      "sport": "FOOTBALL",
+      "date": "2026-12-31",
+      "time": "18:10",
+      "kickoff_utc": "2026-12-31T15:10:00Z",
+      "kickoff_timestamp": 1798729800,
+      "status": "PENDING",
+      "access_type": "FREE",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": true,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Over 2.5",
+        "odds": "1.22",
+        "confidence": 76,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "WDDWW",
+      "awayForm": "LLWLL",
+      "avgGoals": 4.0,
+      "analysis": "Form: Al Kholood WDDWW , Al Hazem LLWLL. Al Kholood average 1.69 goals scored and 2.00 conceded per game; Al Hazem average 1.38 scored and 1.94 conceded. The Poisson model projects 2.34-1.66 expected goals and gives Over 2.5 a %76 probability (most likely score 2 - 1, BTTS %73, Over 2.5 %76). Head-to-head: 1 meeting(s) between Al Kholood and Al Hazem (home wins 1, away wins 0, draws 0).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401900842",
+      "league_code": "ksa.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "2 - 1",
+        "odds": "10.21"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "2 - 1",
+          "probability": 8,
+          "odds": "10.21",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 1",
+          "probability": 7,
+          "odds": "11.94",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 2",
+          "probability": 7,
+          "odds": "12.28",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "3 - 1",
+          "probability": 6,
+          "odds": "13.10",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401900843",
+      "league": "Saudi Pro League",
+      "homeTeam": "Al Ittihad",
+      "awayTeam": "Al Taawoun",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png",
+      "sport": "FOOTBALL",
+      "date": "2026-12-31",
+      "time": "20:00",
+      "kickoff_utc": "2026-12-31T17:00:00Z",
+      "kickoff_timestamp": 1798736400,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.23",
+        "confidence": 75,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "DWDLD",
+      "awayForm": "WDWWL",
+      "avgGoals": 2.55,
+      "analysis": "Al Ittihad enter this Saudi Pro League clash having won the only previous head-to-head meeting between these sides, backed by a strong average of 1.94 goals scored per match compared to Al Taawoun's 0.69. Despite Al Taawoun bringing better recent form (WDWWL versus Al Ittihad's DWDLD), the Poisson model gives the hosts a 75% probability of victory with expected goals set at 2.08 to 0.47. A 2-0 win for Al Ittihad stands as the most likely scoreline, with a low 33% chance of both teams scoring.",
+      "analysis_source": "ai",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401900843",
+      "league_code": "ksa.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "2 - 0",
+        "odds": "5.02"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "2 - 0",
+          "probability": 17,
+          "odds": "5.02",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 0",
+          "probability": 16,
+          "odds": "5.22",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "3 - 0",
+          "probability": 12,
+          "odds": "7.24",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 1",
+          "probability": 8,
+          "odds": "10.73",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
     {
       "id": "espn_401879660",
       "league": "Championship",
@@ -2082,9 +2302,9 @@
       "kickoff_utc": "2027-01-03T11:30:00Z",
       "kickoff_timestamp": 1798975800,
       "status": "PENDING",
-      "access_type": "FREE",
+      "access_type": "CREDIT",
       "riskLevel": "LOW",
-      "isMatchOfTheDay": true,
+      "isMatchOfTheDay": false,
       "credit_cost": 20,
       "prediction": {
         "mainPick": "Over 2.5",

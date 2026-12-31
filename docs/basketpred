@@ -1,22 +1,23 @@
 {
   "version": "v2.4.0",
-  "updated_at": "2026-12-30T23:17:31.473844+00:00",
+  "updated_at": "2026-12-31T00:21:44.532559+00:00",
   "summary": "Daily AI Basketball Predictions · 35 matches",
   "ai": {
-    "provider": "Gemini (gemini-2.5-flash)",
-    "calls": 3,
-    "ok": 0,
-    "failed": 3,
-    "last_error": "gemini gemini-3.6-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
+    "provider": "Gemini (gemini-2.5-flash) + GitHub Models (openai/gpt-4o-mini)",
+    "calls": 6,
+    "ok": 1,
+    "failed": 5,
+    "last_error": "https://models.github.ai/inference: Expecting value: line 1 column 1 (char 0)",
     "errors": [
       "gemini gemini-flash-latest: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
       "gemini gemini-3.8-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
       "gemini gemini-3.7-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
       "gemini gemini-3.6-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
-      "gemini gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)",
-      "gemini gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)"
+      "gemini gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u"
     ],
-    "model_ok": {},
+    "model_ok": {
+      "gemini-3.6-flash": 1
+    },
     "models": [
       "gemini-flash-latest",
       "gemini-3.8-flash",
@@ -25,44 +26,6 @@
     ]
   },
   "matches": [
-    {
-      "id": "espn_401910220",
-      "league": "NBA",
-      "homeTeam": "Detroit Pistons",
-      "awayTeam": "New Orleans Pelicans",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-      "sport": "BASKETBALL",
-      "date": "2026-12-31",
-      "time": "03:00",
-      "kickoff_utc": "2026-12-31T00:00:00Z",
-      "kickoff_timestamp": 1798675200,
-      "status": "PENDING",
-      "access_type": "CREDIT",
-      "riskLevel": "LOW",
-      "isMatchOfTheDay": false,
-      "credit_cost": 25,
-      "prediction": {
-        "mainPick": "Home Win",
-        "odds": "1.30",
-        "confidence": 73
-      },
-      "homeForm": "",
-      "awayForm": "",
-      "avgGoals": 227.0,
-      "analysis": "Detroit Pistons average 111.2 points scored and 107.9 allowed per game; New Orleans Pelicans average 111.8 scored and 118.1 allowed. The model projects a 117.2-109.8 scoreline (home win probability %73, total 227.0 points). Head-to-head: 1 meeting(s) between Detroit Pistons and New Orleans Pelicans (home wins 1, away wins 0, draws 0).",
-      "analysis_source": "model",
-      "result": {
-        "finalScore": "",
-        "isCorrect": null
-      },
-      "espn_id": "401910220",
-      "league_code": "nba",
-      "sport_code": "basketball",
-      "spread": "Detroit Pistons -7.3",
-      "totalPoints": "Over 225.5",
-      "firstHalf": "Home Win"
-    },
     {
       "id": "espn_401910221",
       "league": "NBA",
@@ -176,6 +139,44 @@
       "spread": "Phoenix Suns -1.6",
       "totalPoints": "Over 225.5",
       "firstHalf": "Home Win"
+    },
+    {
+      "id": "espn_401910224",
+      "league": "NBA",
+      "homeTeam": "Utah Jazz",
+      "awayTeam": "New York Knicks",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+      "sport": "BASKETBALL",
+      "date": "2026-12-31",
+      "time": "05:00",
+      "kickoff_utc": "2026-12-31T02:00:00Z",
+      "kickoff_timestamp": 1798682400,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "MEDIUM",
+      "isMatchOfTheDay": false,
+      "credit_cost": 25,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "1.75",
+        "confidence": 54
+      },
+      "homeForm": "",
+      "awayForm": "",
+      "avgGoals": 224.8,
+      "analysis": "Utah Jazz average 111.8 points scored and 117.3 allowed per game; New York Knicks average 108.8 scored and 106.8 allowed. The model projects a 111.8-113.1 scoreline (home win probability %46, total 224.8 points). Head-to-head: 1 meeting(s) between Utah Jazz and New York Knicks (home wins 1, away wins 0, draws 0).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401910224",
+      "league_code": "nba",
+      "sport_code": "basketball",
+      "spread": "New York Knicks -1.3",
+      "totalPoints": "Over 223.5",
+      "firstHalf": "Away Win"
     },
     {
       "id": "espn_401910230",
