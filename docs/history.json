@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T18:04:57.852086+00:00",
+  "updated_at": "2027-01-01T22:03:16.114078+00:00",
   "matches": [
     {
       "id": "espn_401880564",
@@ -726,6 +726,79 @@
           "score": "2 - 1",
           "probability": 10,
           "odds": "8.81",
+          "result": "LOST",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401879182",
+      "league": "Premier League",
+      "homeTeam": "Leeds United",
+      "awayTeam": "Everton",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+      "sport": "FOOTBALL",
+      "date": "2027-01-01",
+      "time": "23:00",
+      "kickoff_utc": "2027-01-01T20:00:00Z",
+      "kickoff_timestamp": 1798833600,
+      "status": "WON",
+      "access_type": "FREE",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": true,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.44",
+        "confidence": 65,
+        "overUnder": "Under 2.5",
+        "btts": "No",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "WLWDW",
+      "awayForm": "DLLWL",
+      "avgGoals": 2.14,
+      "analysis": "Leeds United carry strong momentum with a WLWDW recent run and a defense conceding just 0.78 goals per match, having also won the only previous head-to-head meeting between the sides. Meanwhile, Everton have struggled for form with a DLLWL record and an average of 1.39 goals conceded per game. With expected goals leaning 1.62 to 0.51 in Leeds' favor and a low 32% chance of both teams scoring, the model projects a 65% probability for a home win with 1-0 as the most likely outcome.",
+      "analysis_source": "ai",
+      "result": {
+        "finalScore": "3 - 1",
+        "isCorrect": true
+      },
+      "espn_id": "401879182",
+      "league_code": "eng.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 0",
+        "odds": "4.43"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 0",
+          "probability": 19,
+          "odds": "4.43",
+          "result": "LOST",
+          "isCorrect": false
+        },
+        {
+          "score": "2 - 0",
+          "probability": 16,
+          "odds": "5.46",
+          "result": "LOST",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 0",
+          "probability": 12,
+          "odds": "7.20",
+          "result": "LOST",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 1",
+          "probability": 10,
+          "odds": "8.65",
           "result": "LOST",
           "isCorrect": false
         }

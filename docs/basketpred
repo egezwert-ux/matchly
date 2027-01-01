@@ -1,23 +1,25 @@
 {
   "version": "v2.4.0",
-  "updated_at": "2027-01-01T18:04:57.853169+00:00",
+  "updated_at": "2027-01-01T22:03:16.115283+00:00",
   "summary": "Daily AI Basketball Predictions · 35 matches",
   "ai": {
     "provider": "Gemini (gemini-2.5-flash) + GitHub Models (openai/gpt-4o-mini)",
-    "calls": 4,
-    "ok": 1,
+    "calls": 9,
+    "ok": 6,
     "failed": 3,
     "last_error": "https://models.github.ai/inference: Expecting value: line 1 column 1 (char 0)",
     "errors": [
+      "gemini gemini-flash-latest: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
       "gemini gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)",
       "gemini gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
-      "gemini gemini-3.7-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
-      "gemini gemini-3.6-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
-      "gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
-      "gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)"
+      "gemini gemini-3.7-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
+      "gemini gemini-3.8-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
+      "gemini gemini-3.6-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u"
     ],
     "model_ok": {
-      "gemini-flash-latest": 1
+      "gemini-flash-latest": 4,
+      "gemini-3.8-flash": 1,
+      "gemini-3.6-flash": 1
     },
     "models": [
       "gemini-flash-latest",
@@ -180,44 +182,6 @@
       "firstHalf": "Away Win"
     },
     {
-      "id": "espn_401910239",
-      "league": "NBA",
-      "homeTeam": "Houston Rockets",
-      "awayTeam": "Dallas Mavericks",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-      "sport": "BASKETBALL",
-      "date": "2027-01-02",
-      "time": "04:30",
-      "kickoff_utc": "2027-01-02T01:30:00Z",
-      "kickoff_timestamp": 1798853400,
-      "status": "PENDING",
-      "access_type": "CREDIT",
-      "riskLevel": "LOW",
-      "isMatchOfTheDay": false,
-      "credit_cost": 25,
-      "prediction": {
-        "mainPick": "Home Win",
-        "odds": "1.46",
-        "confidence": 65
-      },
-      "homeForm": "",
-      "awayForm": "",
-      "avgGoals": 228.9,
-      "analysis": "Houston Rockets average 117.2 points scored and 109.9 allowed per game; Dallas Mavericks average 114.5 scored and 111.4 allowed. The model projects a 116.8-112.2 scoreline (home win probability %65, total 228.9 points). Head-to-head: 1 meeting(s) between Houston Rockets and Dallas Mavericks (home wins 1, away wins 0, draws 0).",
-      "analysis_source": "model",
-      "result": {
-        "finalScore": "",
-        "isCorrect": null
-      },
-      "espn_id": "401910239",
-      "league_code": "nba",
-      "sport_code": "basketball",
-      "spread": "Houston Rockets -4.6",
-      "totalPoints": "Over 227.5",
-      "firstHalf": "Home Win"
-    },
-    {
       "id": "espn_401910242",
       "league": "NBA",
       "homeTeam": "Denver Nuggets",
@@ -370,44 +334,6 @@
       "firstHalf": "Home Win"
     },
     {
-      "id": "espn_401910246",
-      "league": "NBA",
-      "homeTeam": "Chicago Bulls",
-      "awayTeam": "Los Angeles Lakers",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-      "sport": "BASKETBALL",
-      "date": "2027-01-03",
-      "time": "04:00",
-      "kickoff_utc": "2027-01-03T01:00:00Z",
-      "kickoff_timestamp": 1798938000,
-      "status": "PENDING",
-      "access_type": "CREDIT",
-      "riskLevel": "MEDIUM",
-      "isMatchOfTheDay": false,
-      "credit_cost": 25,
-      "prediction": {
-        "mainPick": "Away Win",
-        "odds": "1.73",
-        "confidence": 55
-      },
-      "homeForm": "",
-      "awayForm": "",
-      "avgGoals": 233.8,
-      "analysis": "Chicago Bulls average 114.9 points scored and 118.4 allowed per game; Los Angeles Lakers average 116.9 scored and 112.4 allowed. The model projects a 116.1-117.7 scoreline (home win probability %45, total 233.8 points). Head-to-head: 1 meeting(s) between Chicago Bulls and Los Angeles Lakers (home wins 1, away wins 0, draws 0).",
-      "analysis_source": "model",
-      "result": {
-        "finalScore": "",
-        "isCorrect": null
-      },
-      "espn_id": "401910246",
-      "league_code": "nba",
-      "sport_code": "basketball",
-      "spread": "Los Angeles Lakers -1.5",
-      "totalPoints": "Over 232.5",
-      "firstHalf": "Away Win"
-    },
-    {
       "id": "espn_401910251",
       "league": "NBA",
       "homeTeam": "Denver Nuggets",
@@ -558,44 +484,6 @@
       "spread": "Los Angeles Lakers -0.0",
       "totalPoints": "Over 226.5",
       "firstHalf": "Away Win"
-    },
-    {
-      "id": "espn_401910255",
-      "league": "NBA",
-      "homeTeam": "Washington Wizards",
-      "awayTeam": "LA Clippers",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-      "sport": "BASKETBALL",
-      "date": "2027-01-04",
-      "time": "03:00",
-      "kickoff_utc": "2027-01-04T00:00:00Z",
-      "kickoff_timestamp": 1799020800,
-      "status": "PENDING",
-      "access_type": "CREDIT",
-      "riskLevel": "LOW",
-      "isMatchOfTheDay": false,
-      "credit_cost": 25,
-      "prediction": {
-        "mainPick": "Home Win",
-        "odds": "1.57",
-        "confidence": 61
-      },
-      "homeForm": "",
-      "awayForm": "",
-      "avgGoals": 227.5,
-      "analysis": "Washington Wizards average 108.9 points scored and 115.2 allowed per game; LA Clippers average 109.1 scored and 116.8 allowed. The model projects a 115.4-112.1 scoreline (home win probability %61, total 227.5 points). Head-to-head: 1 meeting(s) between Washington Wizards and LA Clippers (home wins 1, away wins 0, draws 0).",
-      "analysis_source": "model",
-      "result": {
-        "finalScore": "",
-        "isCorrect": null
-      },
-      "espn_id": "401910255",
-      "league_code": "nba",
-      "sport_code": "basketball",
-      "spread": "Washington Wizards -3.2",
-      "totalPoints": "Over 225.5",
-      "firstHalf": "Home Win"
     },
     {
       "id": "espn_401910259",
@@ -1356,6 +1244,120 @@
       "spread": "Orlando Magic -1.5",
       "totalPoints": "Over 224.5",
       "firstHalf": "Away Win"
+    },
+    {
+      "id": "espn_401910299",
+      "league": "NBA",
+      "homeTeam": "Cleveland Cavaliers",
+      "awayTeam": "Denver Nuggets",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+      "sport": "BASKETBALL",
+      "date": "2027-01-10",
+      "time": "01:00",
+      "kickoff_utc": "2027-01-09T22:00:00Z",
+      "kickoff_timestamp": 1799532000,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "MEDIUM",
+      "isMatchOfTheDay": false,
+      "credit_cost": 25,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.77",
+        "confidence": 54
+      },
+      "homeForm": "",
+      "awayForm": "",
+      "avgGoals": 234.3,
+      "analysis": "Cleveland Cavaliers average 116.3 points scored and 117.1 allowed per game; Denver Nuggets average 116.1 scored and 114.2 allowed. The model projects a 117.7-116.6 scoreline (home win probability %54, total 234.3 points). Head-to-head: 1 meeting(s) between Cleveland Cavaliers and Denver Nuggets (home wins 1, away wins 0, draws 0).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401910299",
+      "league_code": "nba",
+      "sport_code": "basketball",
+      "spread": "Cleveland Cavaliers -1.1",
+      "totalPoints": "Over 232.5",
+      "firstHalf": "Home Win"
+    },
+    {
+      "id": "espn_401910300",
+      "league": "NBA",
+      "homeTeam": "Brooklyn Nets",
+      "awayTeam": "Houston Rockets",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+      "sport": "BASKETBALL",
+      "date": "2027-01-10",
+      "time": "02:00",
+      "kickoff_utc": "2027-01-09T23:00:00Z",
+      "kickoff_timestamp": 1799535600,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 25,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "1.59",
+        "confidence": 60
+      },
+      "homeForm": "",
+      "awayForm": "",
+      "avgGoals": 228.5,
+      "analysis": "Brooklyn Nets average 110.6 points scored and 114.3 allowed per game; Houston Rockets average 117.2 scored and 109.9 allowed. The model projects a 112.8-115.8 scoreline (home win probability %40, total 228.5 points). Head-to-head: 1 meeting(s) between Brooklyn Nets and Houston Rockets (home wins 1, away wins 0, draws 0).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401910300",
+      "league_code": "nba",
+      "sport_code": "basketball",
+      "spread": "Houston Rockets -3.0",
+      "totalPoints": "Over 227.5",
+      "firstHalf": "Away Win"
+    },
+    {
+      "id": "espn_401910301",
+      "league": "NBA",
+      "homeTeam": "Indiana Pacers",
+      "awayTeam": "Milwaukee Bucks",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+      "sport": "BASKETBALL",
+      "date": "2027-01-10",
+      "time": "03:00",
+      "kickoff_utc": "2027-01-10T00:00:00Z",
+      "kickoff_timestamp": 1799539200,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 25,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.27",
+        "confidence": 75
+      },
+      "homeForm": "",
+      "awayForm": "",
+      "avgGoals": 230.5,
+      "analysis": "Indiana Pacers average 113.6 points scored and 113.9 allowed per game; Milwaukee Bucks average 108.6 scored and 119.8 allowed. The model projects a 119.2-111.3 scoreline (home win probability %75, total 230.5 points). Head-to-head: 1 meeting(s) between Indiana Pacers and Milwaukee Bucks (home wins 1, away wins 0, draws 0).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401910301",
+      "league_code": "nba",
+      "sport_code": "basketball",
+      "spread": "Indiana Pacers -8.0",
+      "totalPoints": "Over 228.5",
+      "firstHalf": "Home Win"
     }
   ]
 }
