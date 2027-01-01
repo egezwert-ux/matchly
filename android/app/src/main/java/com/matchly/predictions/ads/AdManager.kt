@@ -64,15 +64,30 @@ class AdManager(private val activity: Activity) {
         val ad = rewardedAd
         if (ad != null) {
             ad.show(activity) { rewardItem ->
-                Log.d(tag, "### REWARD EARNED: ${rewardItem.amount} ${rewardItem.type} ###")
+                Log.d(tag, "### ADMOB REWARD EARNED: ${rewardItem.amount} ${rewardItem.type} ###")
                 onRewardEarned()
             }
             rewardedAd = null // Reset after showing
             loadRewardedAd() // Preload next
         } else {
-            Log.e(tag, "### AD NOT READY ###")
-            loadRewardedAd()
-            // Do NOT give reward if ad is not ready, as per instructions
+            Log.d(tag, "### ADMOB NOT READY, FALLBACK TO STARTAPP REWARDED... ###")
+            val startAppAd = StartAppAd(activity)
+            startAppAd.loadAd(StartAppAd.AdMode.REWARDED_VIDEO, object : AdEventListener {
+                override fun onReceiveAd(p0: com.startapp.sdk.adsbase.Ad) {
+                    startAppAd.showAd(object : AdDisplayListener {
+                        override fun adHidden(p0: com.startapp.sdk.adsbase.Ad) { onRewardEarned() }
+                        override fun adDisplayed(p0: com.startapp.sdk.adsbase.Ad) {}
+                        override fun adClicked(p0: com.startapp.sdk.adsbase.Ad) {}
+                        override fun adNotDisplayed(p0: com.startapp.sdk.adsbase.Ad) {
+                            loadRewardedAd()
+                        }
+                    })
+                }
+                override fun onFailedToReceiveAd(p0: com.startapp.sdk.adsbase.Ad?) {
+                    Log.e(tag, "### ALL AD PROVIDERS FAILED ###")
+                    loadRewardedAd()
+                }
+            })
         }
     }
 

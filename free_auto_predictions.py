@@ -1236,8 +1236,28 @@ def send_push_notification(total_matches: int):
     payload = {
         "app_id": app_id,
         "included_segments": ["All"],
-        "headings": {"tr": "Günün Yeni Tahminleri Hazır! ⚽🔥", "en": "Today's AI Predictions Ready! ⚽🔥"},
-        "contents": {"tr": f"Günün yapay zeka analizli banko tahminleri ve kuponları güncellendi. Hemen incele!", "en": "Today's AI analyzed match predictions and combos are updated. Check them now!"}
+        "headings": {
+            "tr": "Günün Yeni AI Tahminleri Hazır! ⚽🔥",
+            "en": "Today's AI Predictions Are Ready! ⚽🔥",
+            "de": "Neue KI-Vorhersagen sind bereit! ⚽🔥",
+            "fr": "Les prédictions IA sont prêtes! ⚽🔥",
+            "es": "¡Predicciones IA listos para hoy! ⚽🔥",
+            "it": "Pronostici AI pronti per oggi! ⚽🔥",
+            "pt": "Prognósticos de IA prontos! ⚽🔥",
+            "hi": "आज की AI भविष्यवाणियाँ तैयार हैं! ⚽🔥",
+            "zh-Hans": "今日AI比赛预测已就绪！⚽🔥"
+        },
+        "contents": {
+            "tr": "Günün yapay zeka analizli banko tahminleri ve kuponları güncellendi. Hemen incele!",
+            "en": "Today's AI-analyzed match predictions and combos are updated. Check them now!",
+            "de": "Aktualisierte KI-Spiele und Wettscheine sind verfügbar. Jetzt ansehen!",
+            "fr": "Les nouveaux pronostics et combinés analysés par l'IA sont arrivés!",
+            "es": "Nuevos pronósticos y combinados analizados por IA disponibles. ¡Míralos ya!",
+            "it": "Nuove analisi e schedine generate dall'IA aggiornate. Scoprile subito!",
+            "pt": "Novas análises de jogos e bilhetes atualizados por IA. Confira agora!",
+            "hi": "आज के AI विश्लेषण किए गए मैच और कूपन अपडेट हो गए हैं। अभी देखें!",
+            "zh-Hans": "最新AI分析比赛与过关投注组合已更新，即刻查看！"
+        }
     }
     try:
         r = requests.post(url, json=payload, headers=headers, timeout=15)
