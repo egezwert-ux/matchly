@@ -38,8 +38,11 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         
-        // Block screenshots and screen recording unconditionally
-        window.setFlags(WindowManager.LayoutParams.FLAG_SECURE, WindowManager.LayoutParams.FLAG_SECURE)
+        // TEST İÇİN EKRAN GÖRÜNTÜSÜ ALMAK İSTERSENİZ: 'ALLOW_SCREENSHOTS_FOR_TESTING' değerini true yapabilirsiniz.
+        val allowScreenshotsForTesting = false 
+        if (!allowScreenshotsForTesting) {
+            window.setFlags(WindowManager.LayoutParams.FLAG_SECURE, WindowManager.LayoutParams.FLAG_SECURE)
+        }
         
         PredictionRepository.initialize(this)
         try {
