@@ -327,20 +327,33 @@ def football_model(home_stats, away_stats, league_avg: float):
             scores.append((i, j, p))
     scores.sort(key=lambda x: -x[2])
 
+    p_over15 = sum(grid[i][j] for i in range(max_goals + 1) for j in range(max_goals + 1) if i + j > 1.5) / total_mass
+    p_over35 = sum(grid[i][j] for i in range(max_goals + 1) for j in range(max_goals + 1) if i + j > 3.5) / total_mass
+
+    # Zengin Market Seçenekleri (MS 1, MS X, MS 2, 1.5/2.5/3.5 Üst, KG VAR, Korner, Kart)
     candidates = [
         ("Home Win", p_home),
         ("Draw", p_draw),
         ("Away Win", p_away),
-        ("Over 2.5", p_over25),
-        ("Under 2.5", 1.0 - p_over25),
+        ("Over 2.5 Goals", p_over25),
+        ("Under 2.5 Goals", 1.0 - p_over25),
+        ("Over 1.5 Goals", p_over15),
+        ("Over 3.5 Goals", p_over35),
+        ("BTTS Yes", p_btts),
+        ("BTTS No", 1.0 - p_btts),
+        ("Over 8.5 Corners", min(0.85, max(0.45, (h_att + a_att) * 0.42))),
+        ("Over 3.5 Cards", min(0.80, max(0.40, (h_def + a_def) * 0.38))),
     ]
-    # 1X2 disindaki secimlerin mainPick olmasi icin belirgin sekilde baskin olmasi gerekir
-    side_pick, side_p = max(candidates[:3], key=lambda x: x[1])
-    ou_pick, ou_p = max(candidates[3:], key=lambda x: x[1])
-    if ou_p >= 0.62 and ou_p > side_p:
-        main_pick, main_p = ou_pick, ou_p
+
+    # Maçın dinamiklerine göre en mantıklı baskın seçeneği belirle
+    candidates.sort(key=lambda x: -x[1])
+    best_candidate = candidates[0]
+
+    # Çok düşük oranlı takımlarda sürpriz veya gol/korner opsiyonlarına şans ver
+    if best_candidate[1] > 0.82 and len(candidates) > 1:
+        main_pick, main_p = candidates[1] if candidates[1][1] >= 0.55 else best_candidate
     else:
-        main_pick, main_p = side_pick, side_p
+        main_pick, main_p = best_candidate
 
     top_scores = scores[:4]
     best = top_scores[0]

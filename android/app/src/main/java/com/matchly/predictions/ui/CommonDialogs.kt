@@ -75,3 +75,32 @@ fun InsufficientCreditsDialog(
         }
     }
 }
+
+@Composable
+fun ConfettiAnimationOverlay(
+    modifier: Modifier = Modifier,
+    onFinished: () -> Unit = {}
+) {
+    val composition by rememberLottieComposition(LottieCompositionSpec.RawRes(R.raw.loading_animation))
+    val progress by animateLottieCompositionAsState(
+        composition = composition,
+        iterations = 1
+    )
+
+    LaunchedEffect(progress) {
+        if (progress == 1.0f) {
+            onFinished()
+        }
+    }
+
+    Box(
+        modifier = modifier.fillMaxSize(),
+        contentAlignment = Alignment.Center
+    ) {
+        LottieAnimation(
+            composition = composition,
+            progress = { progress },
+            modifier = Modifier.fillMaxSize()
+        )
+    }
+}
