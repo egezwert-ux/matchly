@@ -48,13 +48,13 @@ HEADERS = {"User-Agent": "Mozilla/5.0", "Accept": "application/json"}
 TIMEOUT = 20
 
 DAYS_AHEAD = 7          # bugun .. +7 gun (TR takvimi)
-MAX_FOOTBALL = 80       # toplam futbol ust limiti (AI sadece AI_MAX_CALLS kadarina cagrilir)
-MAX_BASKETBALL = 35
-PER_DAY_FOOTBALL = 14
-PER_DAY_BASKETBALL = 6
-AI_MAX_CALLS = 30       # calisma basina yeni AI cagrisi ust limiti (ucretsiz kota korumasi)
-AI_DELAY = 6.0          # Gemini ucretsiz katman RPM siniri icin istekler arasi bekleme
-AI_MAX_SECONDS = 600    # AI icin toplam sure butcesi; asilirsa kalan maclar modele duser (workflow tikanmasin)
+MAX_FOOTBALL = 300      # yuksek/sinirsiz futbol ust limiti
+MAX_BASKETBALL = 150    # yuksek/sinirsiz basketbol ust limiti
+PER_DAY_FOOTBALL = 80
+PER_DAY_BASKETBALL = 40
+AI_MAX_CALLS = 150      # calisma basina AI cagrisi ust limiti
+AI_DELAY = 1.0          # Hizli istek (Groq & GitHub Models sayesinde bekleme minimum)
+AI_MAX_SECONDS = 900    # AI sure butcesi
 DEFAULT_LEAGUE_AVG = 1.35
 HOME_ADV = 1.10
 AWAY_ADV = 0.93
@@ -438,6 +438,8 @@ class AiClient:
         self.gemini_models = [m.strip() for m in (
             os.getenv("GEMINI_MODEL") or "gemini-2.5-flash,gemini-2.0-flash,gemini-flash-latest"
         ).split(",") if m.strip()]
+        self.groq_key = os.getenv("GROQ_API_KEY")
+        self.groq_model = os.getenv("GROQ_MODEL") or "llama-3.3-70b-versatile"
         self.openai_key = os.getenv("AI_API_KEY") or os.getenv("OPENAI_API_KEY")
         self.openai_base = (os.getenv("AI_BASE_URL") or "https://api.openai.com/v1").rstrip("/")
         self.openai_model = os.getenv("AI_MODEL") or "gpt-4o-mini"
@@ -446,7 +448,7 @@ class AiClient:
         self.use_github = bool(self.github_token) and self.provider_pref in ("auto", "github-models", "github")
         self.github_model = os.getenv("GITHUB_MODEL") or os.getenv("AI_MODEL") or "openai/gpt-4o-mini"
         self.consecutive_failures = 0
-        self.enabled = bool(self.gemini_key or self.openai_key or self.use_github)
+        self.enabled = bool(self.gemini_key or self.groq_key or self.openai_key or self.use_github)
         self._gemini_model_index = 0
         self._discovered = None
         self.model_ok: dict = {}
@@ -471,6 +473,8 @@ class AiClient:
         parts = []
         if self.gemini_key:
             parts.append(f"Gemini ({self.gemini_models[0]})")
+        if self.groq_key:
+            parts.append(f"Groq ({self.groq_model})")
         if self.use_github:
             parts.append(f"GitHub Models ({self.github_model})")
         if self.openai_key:
@@ -595,17 +599,23 @@ class AiClient:
         # Öncelik: AI_PROVIDER ile seçilen; sonra kalanlar fallback (Gemini kota yerse GitHub Models devreye girer).
         order = []
         if self.provider_pref in ("github-models", "github"):
-            order = ["github", "gemini", "openai"]
+            order = ["github", "groq", "gemini", "openai"]
+        elif self.provider_pref in ("groq",):
+            order = ["groq", "gemini", "github", "openai"]
         elif self.provider_pref in ("openai", "openai-compatible"):
-            order = ["openai", "gemini", "github"]
+            order = ["openai", "groq", "gemini", "github"]
         elif self.provider_pref in ("gemini",):
-            order = ["gemini", "github", "openai"]
-        else:  # auto: Gemini varsa önce onu dene, ama başarısızsa GitHub Models'a düş
-            order = ["gemini", "github", "openai"]
+            order = ["gemini", "groq", "github", "openai"]
+        else:  # auto: Gemini -> Groq -> GitHub Models -> OpenAI
+            order = ["gemini", "groq", "github", "openai"]
 
         for provider in order:
             if provider == "gemini" and self.gemini_key:
                 text = self._gemini(prompt)
+                if text:
+                    return text
+            elif provider == "groq" and self.groq_key:
+                text = self._openai_compatible("https://api.groq.com/openai/v1", self.groq_key, self.groq_model, prompt)
                 if text:
                     return text
             elif provider == "openai" and self.openai_key:
@@ -1192,7 +1202,38 @@ def run() -> int:
             write_json_atomic(BASKETBALL_PATH, existing_bb)
 
     log(f"[done] Futbol {len(fb_matches)} / Basketbol {len(bb_matches)} mac | AI: {ai.describe()} | history: {len(all_history)}")
+
+    # 6) Push notification (OneSignal)
+    if fb_matches or bb_matches:
+        send_push_notification(len(fb_matches) + len(bb_matches))
+
     return 0
+
+
+def send_push_notification(total_matches: int):
+    onesignal_key = os.getenv("ONESIGNAL_REST_API_KEY") or os.getenv("ONESIGNAL_API_KEY")
+    app_id = os.getenv("ONESIGNAL_APP_ID") or "09a76635-b5ee-42bf-9c6a-1c05641217a4"
+    if not onesignal_key:
+        return
+    url = "https://onesignal.com/api/v1/notifications"
+    headers = {
+        "Authorization": f"Basic {onesignal_key}",
+        "Content-Type": "application/json; charset=utf-8"
+    }
+    payload = {
+        "app_id": app_id,
+        "included_segments": ["All"],
+        "headings": {"tr": "Günün Yeni Tahminleri Hazır! ⚽🔥", "en": "Today's AI Predictions Ready! ⚽🔥"},
+        "contents": {"tr": f"Günün yapay zeka analizli banko tahminleri ve kuponları güncellendi. Hemen incele!", "en": "Today's AI analyzed match predictions and combos are updated. Check them now!"}
+    }
+    try:
+        r = requests.post(url, json=payload, headers=headers, timeout=15)
+        if r.status_code == 200:
+            log("[ok] OneSignal Push bildirimi basariyla gonderildi")
+        else:
+            log(f"[warn] OneSignal Push hatasi: {r.status_code} {r.text[:150]}")
+    except Exception as e:  # noqa: BLE001
+        log(f"[warn] OneSignal Push gonderilemedi: {e}")
 
 
 if __name__ == "__main__":

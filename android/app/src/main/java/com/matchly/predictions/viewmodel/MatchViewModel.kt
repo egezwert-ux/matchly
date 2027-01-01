@@ -509,6 +509,64 @@ class MatchViewModel(application: Application) : AndroidViewModel(application) {
         }
     }
 
+    fun removeFromKupon(item: KuponItem) {
+        val currentItems = _kupon.value.items.toMutableList()
+        currentItems.remove(item)
+        _kupon.value = _kupon.value.copy(items = currentItems)
+    }
+
+    fun clearKupon() {
+        _kupon.value = Kupon()
+    }
+
+    /**
+     * AI Kupon Sihirbazı (Coupon Wizard)
+     * Generates optimal coupon based on target odds & match count using AI confidence ratings.
+     */
+    fun generateWizardKupon(minOdds: Double, maxOdds: Double, matchCount: Int): Boolean {
+        val upcomingMatches = _allMatches.value.filter { 
+            it.status == MatchStatus.PENDING && !it.isFinished && it.main_pick_odds > 1.15 
+        }.sortedByDescending { it.confidence_percent }
+
+        if (upcomingMatches.isEmpty()) return false
+
+        val count = matchCount.coerceAtMost(upcomingMatches.size)
+        var bestCombo: List<Match>? = null
+        var bestDiff = Double.MAX_VALUE
+        val targetOdds = (minOdds + maxOdds) / 2.0
+
+        fun search(startIndex: Int, current: List<Match>, currentProduct: Double) {
+            if (current.size == count) {
+                val diff = kotlin.math.abs(currentProduct - targetOdds)
+                if (diff < bestDiff) {
+                    bestDiff = diff
+                    bestCombo = current
+                }
+                return
+            }
+            for (i in startIndex until upcomingMatches.size) {
+                val m = upcomingMatches[i]
+                val nextProduct = currentProduct * m.main_pick_odds
+                if (nextProduct > maxOdds * 1.8 && current.size < count - 1) continue
+                search(i + 1, current + m, nextProduct)
+            }
+        }
+
+        search(0, emptyList(), 1.0)
+
+        val selectedMatches = bestCombo ?: upcomingMatches.take(count)
+        val kuponItems = selectedMatches.map { m ->
+            KuponItem(
+                match = m,
+                prediction = m.prediction.mainPick,
+                odds = String.format(java.util.Locale.US, "%.2f", m.main_pick_odds)
+            )
+        }
+
+        _kupon.value = Kupon(items = kuponItems)
+        return true
+    }
+
     fun isUnlocked(matchId: String, section: String = "MAIN_PICK"): Boolean {
         val match = _allMatches.value.find { it.id == matchId } ?: return false
         

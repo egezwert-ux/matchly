@@ -22,10 +22,12 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import coil.compose.AsyncImage
 import com.matchly.predictions.data.model.AccessType
 import com.matchly.predictions.data.model.Comment
 import com.matchly.predictions.data.model.Match
@@ -278,7 +280,7 @@ fun PremiumMatchHeader(match: Match, sportColor: Color) {
                 horizontalArrangement = Arrangement.SpaceBetween,
                 verticalAlignment = Alignment.CenterVertically
             ) {
-                TeamAvatarPremium(match.home_team, Modifier.weight(1f))
+                TeamAvatarPremium(match.home_team, match.homeLogo, Modifier.weight(1f))
                 
                 Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(horizontal = 16.dp)) {
                     if (match.isFinished) {
@@ -299,7 +301,7 @@ fun PremiumMatchHeader(match: Match, sportColor: Color) {
                     }
                 }
 
-                TeamAvatarPremium(match.away_team, Modifier.weight(1f))
+                TeamAvatarPremium(match.away_team, match.awayLogo, Modifier.weight(1f))
             }
             
             Spacer(modifier = Modifier.height(32.dp))
@@ -322,7 +324,7 @@ fun PremiumMatchHeader(match: Match, sportColor: Color) {
 }
 
 @Composable
-fun TeamAvatarPremium(name: String, modifier: Modifier) {
+fun TeamAvatarPremium(name: String, logoUrl: String, modifier: Modifier) {
     Column(modifier = modifier, horizontalAlignment = Alignment.CenterHorizontally) {
         Surface(
             modifier = Modifier.size(95.dp).shadow(20.dp, CircleShape, ambientColor = Color.White, spotColor = Color.White),
@@ -331,7 +333,16 @@ fun TeamAvatarPremium(name: String, modifier: Modifier) {
             border = androidx.compose.foundation.BorderStroke(3.dp, Color.White.copy(alpha = 0.15f))
         ) {
             Box(contentAlignment = Alignment.Center) {
-                Text(name.take(1).uppercase(), color = Color.White, fontSize = 40.sp, fontWeight = FontWeight.Black)
+                if (logoUrl.isNotBlank()) {
+                    AsyncImage(
+                        model = logoUrl,
+                        contentDescription = name,
+                        modifier = Modifier.fillMaxSize().clip(CircleShape),
+                        contentScale = ContentScale.Fit
+                    )
+                } else {
+                    Text(name.take(1).uppercase(), color = Color.White, fontSize = 40.sp, fontWeight = FontWeight.Black)
+                }
             }
         }
         Spacer(modifier = Modifier.height(16.dp))

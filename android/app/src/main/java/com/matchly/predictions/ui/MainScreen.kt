@@ -249,9 +249,18 @@ fun MatchCardCompact(match: Match, isUnlocked: Boolean, onClick: () -> Unit) {
         ) {
             Column(modifier = Modifier.weight(1f)) {
                 Text(match.league.uppercase(), color = sportColor.copy(alpha = 0.6f), fontSize = 8.sp, fontWeight = FontWeight.Black, letterSpacing = 0.5.sp)
+                Spacer(modifier = Modifier.height(6.dp))
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    TeamAvatar(name = match.home_team, color = sportColor, logoUrl = match.homeLogo)
+                    Spacer(modifier = Modifier.width(8.dp))
+                    Text(match.home_team.uppercase(), color = Color.White, fontWeight = FontWeight.Black, fontSize = 13.sp, maxLines = 1)
+                }
                 Spacer(modifier = Modifier.height(4.dp))
-                Text(match.home_team.uppercase(), color = Color.White, fontWeight = FontWeight.Black, fontSize = 13.sp, maxLines = 1)
-                Text(match.away_team.uppercase(), color = Color.White, fontWeight = FontWeight.Black, fontSize = 13.sp, maxLines = 1)
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    TeamAvatar(name = match.away_team, color = Color(0xFF3B82F6), logoUrl = match.awayLogo)
+                    Spacer(modifier = Modifier.width(8.dp))
+                    Text(match.away_team.uppercase(), color = Color.White, fontWeight = FontWeight.Black, fontSize = 13.sp, maxLines = 1)
+                }
             }
             
             Column(horizontalAlignment = Alignment.End) {
@@ -386,7 +395,7 @@ fun MotdCardPremium(match: Match, onClick: () -> Unit) {
                 horizontalArrangement = Arrangement.SpaceEvenly
             ) {
                 Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.weight(1f)) {
-                    TeamAvatar(name = match.home_team, color = sportColor)
+                    TeamAvatar(name = match.home_team, color = sportColor, logoUrl = match.homeLogo)
                     Spacer(modifier = Modifier.height(6.dp))
                     Text(match.home_team, color = Color.White, fontWeight = FontWeight.Black, fontSize = 14.sp, textAlign = TextAlign.Center, maxLines = 1)
                 }
@@ -396,7 +405,7 @@ fun MotdCardPremium(match: Match, onClick: () -> Unit) {
                 }
 
                 Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.weight(1f)) {
-                    TeamAvatar(name = match.away_team, color = Color(0xFF3B82F6))
+                    TeamAvatar(name = match.away_team, color = Color(0xFF3B82F6), logoUrl = match.awayLogo)
                     Spacer(modifier = Modifier.height(6.dp))
                     Text(match.away_team, color = Color.White, fontWeight = FontWeight.Black, fontSize = 14.sp, textAlign = TextAlign.Center, maxLines = 1)
                 }

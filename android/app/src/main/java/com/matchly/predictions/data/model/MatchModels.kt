@@ -205,3 +205,21 @@ data class Combo(
     val matches: List<Match>,
     val total_odds: Double
 )
+
+@Serializable
+data class AiExpert(
+    val id: String,
+    val name: String,
+    val category: String, // "EKSTRA GÜVENLİ", "SAFE", "HIGH RISK", "STATS"
+    val badgeColorHex: String,
+    val avatarUrl: String = "",
+    val description: String,
+    val profit90d: String,
+    val winRatePercent: Int,
+    val avgOdds: String,
+    val bestStreakDays: Int,
+    val last7DaysHistory: List<String>, // "WON", "LOST", "PENDING"
+    val targetMinOdds: Double,
+    val targetMaxOdds: Double,
+    val matchCount: Int
+)

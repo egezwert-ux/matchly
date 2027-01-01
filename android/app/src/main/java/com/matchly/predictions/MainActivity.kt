@@ -38,6 +38,9 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         
+        // Block screenshots and screen recording unconditionally
+        window.setFlags(WindowManager.LayoutParams.FLAG_SECURE, WindowManager.LayoutParams.FLAG_SECURE)
+        
         PredictionRepository.initialize(this)
         try {
             OneSignal.Debug.logLevel = LogLevel.VERBOSE
@@ -47,17 +50,6 @@ class MainActivity : ComponentActivity() {
         }
 
         setContent {
-            val screenshotAllowed by viewModel.isScreenshotAllowed.collectAsState()
-            
-            DisposableEffect(screenshotAllowed) {
-                if (!screenshotAllowed) {
-                    window.setFlags(WindowManager.LayoutParams.FLAG_SECURE, WindowManager.LayoutParams.FLAG_SECURE)
-                } else {
-                    window.clearFlags(WindowManager.LayoutParams.FLAG_SECURE)
-                }
-                onDispose { }
-            }
-
             MatchlyApp(
                 viewModel = viewModel, 
                 onGoogleLogin = { startGoogleLogin() },

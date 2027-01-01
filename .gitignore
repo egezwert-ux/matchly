@@ -34,3 +34,8 @@ desktop.ini
 # Local SDK paths / secrets
 local.properties
 android/local.properties
+
+# Python / tooling
+__pycache__/
+*.pyc
+.opencode/

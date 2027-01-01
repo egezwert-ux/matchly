@@ -80,6 +80,20 @@ fun MatchlyApp(viewModel: MatchViewModel, onGoogleLogin: () -> Unit) {
                                         label = { Text(localizedContext.getString(com.matchly.predictions.R.string.nav_guess)) }
                                     )
                                     NavigationBarItem(
+                                        selected = currentDestination?.route == "experts",
+                                        onClick = { navController.navigate("experts") },
+                                        icon = { Icon(Icons.Default.Group, null) },
+                                        label = { Text("Uzmanlar") },
+                                        colors = NavigationBarItemDefaults.colors(selectedIconColor = Color(0xFFFF9800), indicatorColor = Color.Transparent)
+                                    )
+                                    NavigationBarItem(
+                                        selected = currentDestination?.route == "kupon",
+                                        onClick = { navController.navigate("kupon") },
+                                        icon = { Icon(Icons.Default.ConfirmationNumber, null) },
+                                        label = { Text("Kupon") },
+                                        colors = NavigationBarItemDefaults.colors(selectedIconColor = Color(0xFF00FF9F), indicatorColor = Color.Transparent)
+                                    )
+                                    NavigationBarItem(
                                         selected = currentDestination?.route == "vip",
                                         onClick = { navController.navigate("vip") },
                                         icon = { Icon(Icons.Default.Payment, null) },
@@ -283,6 +297,31 @@ fun MatchlyApp(viewModel: MatchViewModel, onGoogleLogin: () -> Unit) {
                                     }, 
                                     onBack = { navController.popBackStack() }, 
                                     viewModel = viewModel
+                                )
+                            }
+                            composable("kupon") {
+                                val kupon by viewModel.kupon.collectAsState()
+                                KuponScreen(
+                                    kupon = kupon,
+                                    isVip = isVip,
+                                    isMatchUnlocked = { viewModel.isUnlocked(it) },
+                                    onRemoveItem = { viewModel.removeFromKupon(it) },
+                                    onClearKupon = { viewModel.clearKupon() },
+                                    onGenerateWizardKupon = { minOdds, maxOdds, count ->
+                                        viewModel.generateWizardKupon(minOdds, maxOdds, count)
+                                    },
+                                    onBack = { navController.popBackStack() }
+                                )
+                            }
+                            composable("experts") {
+                                val allMatches by viewModel.allMatches.collectAsState()
+                                ExpertsScreen(
+                                    allMatches = allMatches,
+                                    onGenerateWizardKupon = { minOdds, maxOdds, count ->
+                                        viewModel.generateWizardKupon(minOdds, maxOdds, count)
+                                    },
+                                    onNavigateToKupon = { navController.navigate("kupon") },
+                                    onBack = { navController.popBackStack() }
                                 )
                             }
                         }

@@ -62,24 +62,6 @@ fun SettingsScreen(
             item {
                 Text(stringResource(com.matchly.predictions.R.string.tools_title), color = MaterialTheme.colorScheme.onBackground.copy(alpha = 0.5f), fontSize = 12.sp, fontWeight = FontWeight.Bold)
             }
-            
-            item {
-                ProfileSettingItemPremium(
-                    icon = Icons.Default.Language,
-                    title = stringResource(com.matchly.predictions.R.string.app_language),
-                    value = currentLanguage.displayName
-                ) { showLanguageDialog = true }
-            }
-
-            item {
-                ProfileSettingItemPremium(
-                    icon = if (isScreenshotAllowed) Icons.Default.Screenshot else Icons.Default.ScreenLockPortrait,
-                    title = "Allow Screenshots",
-                    value = if (isScreenshotAllowed) "ENABLED" else "LOCKED"
-                ) {
-                    if (!isScreenshotAllowed) showScreenshotDialog = true
-                }
-            }
 
             item {
                 SwitchSettingItem(
@@ -168,43 +150,6 @@ fun SettingsScreen(
                 }
             }
         }
-    }
-
-    if (showLanguageDialog) {
-        LanguageDialog(currentLanguage, onLanguageChange) { showLanguageDialog = false }
-    }
-
-    if (showScreenshotDialog) {
-        var code by remember { mutableStateOf("") }
-        AlertDialog(
-            onDismissRequest = { showScreenshotDialog = false },
-            title = { Text("Unlock Screenshots") },
-            text = {
-                Column {
-                    Text("Enter the special access code to enable screenshots across the app.", fontSize = 12.sp, color = Color.Gray)
-                    Spacer(modifier = Modifier.height(16.dp))
-                    OutlinedTextField(
-                        value = code,
-                        onValueChange = { code = it },
-                        placeholder = { Text("entercode") },
-                        modifier = Modifier.fillMaxWidth()
-                    )
-                }
-            },
-            confirmButton = {
-                Button(onClick = {
-                    onScreenshotUnlock(code)
-                    showScreenshotDialog = false
-                }) {
-                    Text("Unlock")
-                }
-            },
-            dismissButton = {
-                TextButton(onClick = { showScreenshotDialog = false }) {
-                    Text("Cancel")
-                }
-            }
-        )
     }
 }
 
