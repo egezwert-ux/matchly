@@ -1,24 +1,22 @@
 {
   "version": "v2.4.0",
-  "updated_at": "2026-12-31T21:51:08.512877+00:00",
+  "updated_at": "2027-01-01T14:07:08.728740+00:00",
   "summary": "Daily AI Basketball Predictions · 35 matches",
   "ai": {
     "provider": "Gemini (gemini-2.5-flash) + GitHub Models (openai/gpt-4o-mini)",
-    "calls": 12,
-    "ok": 8,
-    "failed": 4,
+    "calls": 3,
+    "ok": 0,
+    "failed": 3,
     "last_error": "https://models.github.ai/inference: Expecting value: line 1 column 1 (char 0)",
     "errors": [
-      "gemini gemini-flash-latest: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
-      "gemini gemini-3.8-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
-      "gemini gemini-3.7-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
-      "gemini gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)"
+      "gemini gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)",
+      "gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)",
+      "gemini gemini-3.7-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)",
+      "gemini gemini-3.6-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+      "gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+      "gemini gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u"
     ],
-    "model_ok": {
-      "gemini-flash-latest": 3,
-      "gemini-3.8-flash": 3,
-      "gemini-3.6-flash": 2
-    },
+    "model_ok": {},
     "models": [
       "gemini-flash-latest",
       "gemini-3.8-flash",
@@ -27,158 +25,6 @@
     ]
   },
   "matches": [
-    {
-      "id": "espn_401910231",
-      "league": "NBA",
-      "homeTeam": "Sacramento Kings",
-      "awayTeam": "Brooklyn Nets",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-      "sport": "BASKETBALL",
-      "date": "2027-01-01",
-      "time": "02:00",
-      "kickoff_utc": "2026-12-31T23:00:00Z",
-      "kickoff_timestamp": 1798758000,
-      "status": "PENDING",
-      "access_type": "CREDIT",
-      "riskLevel": "MEDIUM",
-      "isMatchOfTheDay": false,
-      "credit_cost": 25,
-      "prediction": {
-        "mainPick": "Away Win",
-        "odds": "1.72",
-        "confidence": 55
-      },
-      "homeForm": "",
-      "awayForm": "",
-      "avgGoals": 227.6,
-      "analysis": "Sacramento Kings average 106.4 points scored and 119.1 allowed per game; Brooklyn Nets average 110.1 scored and 114.6 allowed. The model projects a 113.0-114.6 scoreline (home win probability %45, total 227.6 points). Head-to-head: 1 meeting(s) between Sacramento Kings and Brooklyn Nets (home wins 1, away wins 0, draws 0).",
-      "analysis_source": "model",
-      "result": {
-        "finalScore": "",
-        "isCorrect": null
-      },
-      "espn_id": "401910231",
-      "league_code": "nba",
-      "sport_code": "basketball",
-      "spread": "Brooklyn Nets -1.6",
-      "totalPoints": "Over 226.5",
-      "firstHalf": "Away Win"
-    },
-    {
-      "id": "espn_401910232",
-      "league": "NBA",
-      "homeTeam": "New Orleans Pelicans",
-      "awayTeam": "Los Angeles Lakers",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-      "sport": "BASKETBALL",
-      "date": "2027-01-01",
-      "time": "04:00",
-      "kickoff_utc": "2027-01-01T01:00:00Z",
-      "kickoff_timestamp": 1798765200,
-      "status": "PENDING",
-      "access_type": "CREDIT",
-      "riskLevel": "LOW",
-      "isMatchOfTheDay": false,
-      "credit_cost": 25,
-      "prediction": {
-        "mainPick": "Away Win",
-        "odds": "1.58",
-        "confidence": 60
-      },
-      "homeForm": "",
-      "awayForm": "",
-      "avgGoals": 231.9,
-      "analysis": "New Orleans Pelicans average 111.3 points scored and 118.1 allowed per game; Los Angeles Lakers average 116.9 scored and 112.4 allowed. The model projects a 114.4-117.5 scoreline (home win probability %40, total 231.9 points). Head-to-head: 1 meeting(s) between New Orleans Pelicans and Los Angeles Lakers (home wins 1, away wins 0, draws 0).",
-      "analysis_source": "model",
-      "result": {
-        "finalScore": "",
-        "isCorrect": null
-      },
-      "espn_id": "401910232",
-      "league_code": "nba",
-      "sport_code": "basketball",
-      "spread": "Los Angeles Lakers -3.1",
-      "totalPoints": "Over 230.5",
-      "firstHalf": "Away Win"
-    },
-    {
-      "id": "espn_401910233",
-      "league": "NBA",
-      "homeTeam": "Oklahoma City Thunder",
-      "awayTeam": "Miami Heat",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-      "sport": "BASKETBALL",
-      "date": "2027-01-01",
-      "time": "04:00",
-      "kickoff_utc": "2027-01-01T01:00:00Z",
-      "kickoff_timestamp": 1798765200,
-      "status": "PENDING",
-      "access_type": "CREDIT",
-      "riskLevel": "LOW",
-      "isMatchOfTheDay": false,
-      "credit_cost": 25,
-      "prediction": {
-        "mainPick": "Home Win",
-        "odds": "1.48",
-        "confidence": 64
-      },
-      "homeForm": "",
-      "awayForm": "",
-      "avgGoals": 231.7,
-      "analysis": "Oklahoma City Thunder average 113.5 points scored and 110.2 allowed per game; Miami Heat average 117.0 scored and 117.5 allowed. The model projects a 118.0-113.6 scoreline (home win probability %64, total 231.7 points). Head-to-head: 1 meeting(s) between Oklahoma City Thunder and Miami Heat (home wins 1, away wins 0, draws 0).",
-      "analysis_source": "model",
-      "result": {
-        "finalScore": "",
-        "isCorrect": null
-      },
-      "espn_id": "401910233",
-      "league_code": "nba",
-      "sport_code": "basketball",
-      "spread": "Oklahoma City Thunder -4.4",
-      "totalPoints": "Over 230.5",
-      "firstHalf": "Home Win"
-    },
-    {
-      "id": "espn_401910234",
-      "league": "NBA",
-      "homeTeam": "Phoenix Suns",
-      "awayTeam": "New York Knicks",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-      "sport": "BASKETBALL",
-      "date": "2027-01-01",
-      "time": "05:00",
-      "kickoff_utc": "2027-01-01T02:00:00Z",
-      "kickoff_timestamp": 1798768800,
-      "status": "PENDING",
-      "access_type": "CREDIT",
-      "riskLevel": "MEDIUM",
-      "isMatchOfTheDay": false,
-      "credit_cost": 25,
-      "prediction": {
-        "mainPick": "Home Win",
-        "odds": "1.81",
-        "confidence": 53
-      },
-      "homeForm": "",
-      "awayForm": "",
-      "avgGoals": 223.4,
-      "analysis": "Phoenix Suns average 112.2 points scored and 113.6 allowed per game; New York Knicks average 109.0 scored and 106.9 allowed. The model projects a 112.1-111.3 scoreline (home win probability %53, total 223.4 points). Head-to-head: 1 meeting(s) between Phoenix Suns and New York Knicks (home wins 1, away wins 0, draws 0).",
-      "analysis_source": "model",
-      "result": {
-        "finalScore": "",
-        "isCorrect": null
-      },
-      "espn_id": "401910234",
-      "league_code": "nba",
-      "sport_code": "basketball",
-      "spread": "Phoenix Suns -0.8",
-      "totalPoints": "Over 221.5",
-      "firstHalf": "Home Win"
-    },
     {
       "id": "espn_401910235",
       "league": "NBA",
@@ -236,13 +82,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Home Win",
-        "odds": "1.50",
-        "confidence": 63
+        "odds": "1.53",
+        "confidence": 62
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 219.9,
-      "analysis": "Detroit Pistons average 111.3 points scored and 107.6 allowed per game; Orlando Magic average 108.2 scored and 107.7 allowed. The model projects a 112.0-107.9 scoreline (home win probability %63, total 219.9 points). Head-to-head: 1 meeting(s) between Detroit Pistons and Orlando Magic (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 220.3,
+      "analysis": "Detroit Pistons average 111.3 points scored and 107.6 allowed per game; Orlando Magic average 109.1 scored and 107.8 allowed. The model projects a 112.0-108.3 scoreline (home win probability %62, total 220.3 points). Head-to-head: 1 meeting(s) between Detroit Pistons and Orlando Magic (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -251,7 +97,7 @@
       "espn_id": "401910236",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Detroit Pistons -4.1",
+      "spread": "Detroit Pistons -3.7",
       "totalPoints": "Over 218.5",
       "firstHalf": "Home Win"
     },
@@ -279,8 +125,8 @@
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 225.6,
-      "analysis": "Toronto Raptors average 110.4 points scored and 110.9 allowed per game; LA Clippers average 108.7 scored and 116.2 allowed. The model projects a 115.8-109.8 scoreline (home win probability %69, total 225.6 points). Head-to-head: 1 meeting(s) between Toronto Raptors and LA Clippers (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 226.1,
+      "analysis": "Toronto Raptors average 110.4 points scored and 110.9 allowed per game; LA Clippers average 109.1 scored and 116.8 allowed. The model projects a 116.1-110.0 scoreline (home win probability %69, total 226.1 points). Head-to-head: 1 meeting(s) between Toronto Raptors and LA Clippers (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -289,7 +135,7 @@
       "espn_id": "401910237",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Toronto Raptors -6.0",
+      "spread": "Toronto Raptors -6.1",
       "totalPoints": "Over 224.5",
       "firstHalf": "Home Win"
     },
@@ -312,13 +158,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Away Win",
-        "odds": "1.59",
+        "odds": "1.58",
         "confidence": 60
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 228.3,
-      "analysis": "Milwaukee Bucks average 108.5 points scored and 119.6 allowed per game; Philadelphia 76ers average 111.7 scored and 111.8 allowed. The model projects a 112.6-115.6 scoreline (home win probability %40, total 228.3 points). Head-to-head: 1 meeting(s) between Milwaukee Bucks and Philadelphia 76ers (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 228.4,
+      "analysis": "Milwaukee Bucks average 108.6 points scored and 119.8 allowed per game; Philadelphia 76ers average 111.7 scored and 111.8 allowed. The model projects a 112.7-115.8 scoreline (home win probability %40, total 228.4 points). Head-to-head: 1 meeting(s) between Milwaukee Bucks and Philadelphia 76ers (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -327,9 +173,47 @@
       "espn_id": "401910238",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Philadelphia 76ers -3.0",
+      "spread": "Philadelphia 76ers -3.1",
       "totalPoints": "Over 226.5",
       "firstHalf": "Away Win"
+    },
+    {
+      "id": "espn_401910239",
+      "league": "NBA",
+      "homeTeam": "Houston Rockets",
+      "awayTeam": "Dallas Mavericks",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+      "sport": "BASKETBALL",
+      "date": "2027-01-02",
+      "time": "04:30",
+      "kickoff_utc": "2027-01-02T01:30:00Z",
+      "kickoff_timestamp": 1798853400,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 25,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.46",
+        "confidence": 65
+      },
+      "homeForm": "",
+      "awayForm": "",
+      "avgGoals": 228.9,
+      "analysis": "Houston Rockets average 117.2 points scored and 109.9 allowed per game; Dallas Mavericks average 114.5 scored and 111.4 allowed. The model projects a 116.8-112.2 scoreline (home win probability %65, total 228.9 points). Head-to-head: 1 meeting(s) between Houston Rockets and Dallas Mavericks (home wins 1, away wins 0, draws 0).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401910239",
+      "league_code": "nba",
+      "sport_code": "basketball",
+      "spread": "Houston Rockets -4.6",
+      "totalPoints": "Over 227.5",
+      "firstHalf": "Home Win"
     },
     {
       "id": "espn_401910242",
@@ -350,13 +234,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Home Win",
-        "odds": "1.65",
-        "confidence": 58
+        "odds": "1.61",
+        "confidence": 59
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 225.5,
-      "analysis": "Denver Nuggets average 115.9 points scored and 114.2 allowed per game; New York Knicks average 109.0 scored and 106.9 allowed. The model projects a 113.9-111.6 scoreline (home win probability %58, total 225.5 points). Head-to-head: 1 meeting(s) between Denver Nuggets and New York Knicks (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 225.7,
+      "analysis": "Denver Nuggets average 116.1 points scored and 114.2 allowed per game; New York Knicks average 108.8 scored and 107.3 allowed. The model projects a 114.2-111.5 scoreline (home win probability %59, total 225.7 points). Head-to-head: 1 meeting(s) between Denver Nuggets and New York Knicks (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -365,8 +249,8 @@
       "espn_id": "401910242",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Denver Nuggets -2.3",
-      "totalPoints": "Over 223.5",
+      "spread": "Denver Nuggets -2.7",
+      "totalPoints": "Over 224.5",
       "firstHalf": "Home Win"
     },
     {
@@ -388,13 +272,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Away Win",
-        "odds": "1.83",
+        "odds": "1.81",
         "confidence": 52
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 227.6,
-      "analysis": "Indiana Pacers average 113.7 points scored and 113.3 allowed per game; Minnesota Timberwolves average 114.9 scored and 108.3 allowed. The model projects a 113.5-114.1 scoreline (home win probability %48, total 227.6 points). Head-to-head: 1 meeting(s) between Indiana Pacers and Minnesota Timberwolves (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 228.1,
+      "analysis": "Indiana Pacers average 113.6 points scored and 113.9 allowed per game; Minnesota Timberwolves average 114.9 scored and 108.7 allowed. The model projects a 113.7-114.4 scoreline (home win probability %48, total 228.1 points). Head-to-head: 1 meeting(s) between Indiana Pacers and Minnesota Timberwolves (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -403,7 +287,7 @@
       "espn_id": "401910243",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Minnesota Timberwolves -0.6",
+      "spread": "Minnesota Timberwolves -0.7",
       "totalPoints": "Over 226.5",
       "firstHalf": "Away Win"
     },
@@ -426,13 +310,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Away Win",
-        "odds": "1.83",
+        "odds": "1.84",
         "confidence": 52
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 234.5,
-      "analysis": "New Orleans Pelicans average 111.3 points scored and 118.1 allowed per game; Miami Heat average 117.0 scored and 117.5 allowed. The model projects a 116.9-117.5 scoreline (home win probability %48, total 234.5 points). Head-to-head: 1 meeting(s) between New Orleans Pelicans and Miami Heat (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 234.3,
+      "analysis": "New Orleans Pelicans average 111.3 points scored and 118.0 allowed per game; Miami Heat average 116.8 scored and 117.4 allowed. The model projects a 116.9-117.4 scoreline (home win probability %48, total 234.3 points). Head-to-head: 1 meeting(s) between New Orleans Pelicans and Miami Heat (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -441,7 +325,7 @@
       "espn_id": "401910244",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Miami Heat -0.6",
+      "spread": "Miami Heat -0.5",
       "totalPoints": "Over 232.5",
       "firstHalf": "Away Win"
     },
@@ -464,13 +348,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Home Win",
-        "odds": "1.72",
-        "confidence": 55
+        "odds": "1.69",
+        "confidence": 56
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 228.1,
-      "analysis": "Atlanta Hawks average 113.4 points scored and 112.1 allowed per game; Dallas Mavericks average 114.5 scored and 111.4 allowed. The model projects a 114.9-113.3 scoreline (home win probability %55, total 228.1 points). Head-to-head: 1 meeting(s) between Atlanta Hawks and Dallas Mavericks (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 228.3,
+      "analysis": "Atlanta Hawks average 113.8 points scored and 112.0 allowed per game; Dallas Mavericks average 114.5 scored and 111.4 allowed. The model projects a 115.1-113.2 scoreline (home win probability %56, total 228.3 points). Head-to-head: 1 meeting(s) between Atlanta Hawks and Dallas Mavericks (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -479,9 +363,47 @@
       "espn_id": "401910245",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Atlanta Hawks -1.6",
+      "spread": "Atlanta Hawks -1.8",
       "totalPoints": "Over 226.5",
       "firstHalf": "Home Win"
+    },
+    {
+      "id": "espn_401910246",
+      "league": "NBA",
+      "homeTeam": "Chicago Bulls",
+      "awayTeam": "Los Angeles Lakers",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+      "sport": "BASKETBALL",
+      "date": "2027-01-03",
+      "time": "04:00",
+      "kickoff_utc": "2027-01-03T01:00:00Z",
+      "kickoff_timestamp": 1798938000,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "MEDIUM",
+      "isMatchOfTheDay": false,
+      "credit_cost": 25,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "1.73",
+        "confidence": 55
+      },
+      "homeForm": "",
+      "awayForm": "",
+      "avgGoals": 233.8,
+      "analysis": "Chicago Bulls average 114.9 points scored and 118.4 allowed per game; Los Angeles Lakers average 116.9 scored and 112.4 allowed. The model projects a 116.1-117.7 scoreline (home win probability %45, total 233.8 points). Head-to-head: 1 meeting(s) between Chicago Bulls and Los Angeles Lakers (home wins 1, away wins 0, draws 0).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401910246",
+      "league_code": "nba",
+      "sport_code": "basketball",
+      "spread": "Los Angeles Lakers -1.5",
+      "totalPoints": "Over 232.5",
+      "firstHalf": "Away Win"
     },
     {
       "id": "espn_401910251",
@@ -502,13 +424,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Home Win",
-        "odds": "1.73",
+        "odds": "1.71",
         "confidence": 55
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 227.0,
-      "analysis": "Denver Nuggets average 115.9 points scored and 114.2 allowed per game; Detroit Pistons average 111.3 scored and 107.6 allowed. The model projects a 114.2-112.7 scoreline (home win probability %55, total 227.0 points). Head-to-head: 1 meeting(s) between Denver Nuggets and Detroit Pistons (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 227.1,
+      "analysis": "Denver Nuggets average 116.1 points scored and 114.2 allowed per game; Detroit Pistons average 111.3 scored and 107.6 allowed. The model projects a 114.4-112.7 scoreline (home win probability %55, total 227.1 points). Head-to-head: 1 meeting(s) between Denver Nuggets and Detroit Pistons (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -517,7 +439,7 @@
       "espn_id": "401910251",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Denver Nuggets -1.5",
+      "spread": "Denver Nuggets -1.6",
       "totalPoints": "Over 225.5",
       "firstHalf": "Home Win"
     },
@@ -540,13 +462,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Away Win",
-        "odds": "1.73",
+        "odds": "1.72",
         "confidence": 55
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 223.3,
-      "analysis": "Milwaukee Bucks average 108.5 points scored and 119.6 allowed per game; Charlotte Hornets average 105.3 scored and 108.3 allowed. The model projects a 110.9-112.4 scoreline (home win probability %45, total 223.3 points). Head-to-head: 1 meeting(s) between Milwaukee Bucks and Charlotte Hornets (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 223.5,
+      "analysis": "Milwaukee Bucks average 108.6 points scored and 119.8 allowed per game; Charlotte Hornets average 105.3 scored and 108.3 allowed. The model projects a 111.0-112.5 scoreline (home win probability %45, total 223.5 points). Head-to-head: 1 meeting(s) between Milwaukee Bucks and Charlotte Hornets (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -555,8 +477,8 @@
       "espn_id": "401910252",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Charlotte Hornets -1.5",
-      "totalPoints": "Over 221.5",
+      "spread": "Charlotte Hornets -1.6",
+      "totalPoints": "Over 222.5",
       "firstHalf": "Away Win"
     },
     {
@@ -577,14 +499,14 @@
       "isMatchOfTheDay": false,
       "credit_cost": 25,
       "prediction": {
-        "mainPick": "Away Win",
+        "mainPick": "Home Win",
         "odds": "1.88",
         "confidence": 51
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 222.4,
-      "analysis": "Orlando Magic average 108.2 points scored and 107.7 allowed per game; Memphis Grizzlies average 114.9 scored and 108.9 allowed. The model projects a 111.1-111.3 scoreline (home win probability %49, total 222.4 points). Head-to-head: 1 meeting(s) between Orlando Magic and Memphis Grizzlies (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 222.8,
+      "analysis": "Orlando Magic average 109.1 points scored and 107.8 allowed per game; Memphis Grizzlies average 114.9 scored and 108.9 allowed. The model projects a 111.5-111.3 scoreline (home win probability %51, total 222.8 points). Head-to-head: 1 meeting(s) between Orlando Magic and Memphis Grizzlies (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -593,9 +515,9 @@
       "espn_id": "401910253",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Memphis Grizzlies -0.2",
-      "totalPoints": "Over 220.5",
-      "firstHalf": "Away Win"
+      "spread": "Orlando Magic -0.2",
+      "totalPoints": "Over 221.5",
+      "firstHalf": "Home Win"
     },
     {
       "id": "espn_401910254",
@@ -636,6 +558,44 @@
       "firstHalf": "Away Win"
     },
     {
+      "id": "espn_401910255",
+      "league": "NBA",
+      "homeTeam": "Washington Wizards",
+      "awayTeam": "LA Clippers",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+      "sport": "BASKETBALL",
+      "date": "2027-01-04",
+      "time": "03:00",
+      "kickoff_utc": "2027-01-04T00:00:00Z",
+      "kickoff_timestamp": 1799020800,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "LOW",
+      "isMatchOfTheDay": false,
+      "credit_cost": 25,
+      "prediction": {
+        "mainPick": "Home Win",
+        "odds": "1.57",
+        "confidence": 61
+      },
+      "homeForm": "",
+      "awayForm": "",
+      "avgGoals": 227.5,
+      "analysis": "Washington Wizards average 108.9 points scored and 115.2 allowed per game; LA Clippers average 109.1 scored and 116.8 allowed. The model projects a 115.4-112.1 scoreline (home win probability %61, total 227.5 points). Head-to-head: 1 meeting(s) between Washington Wizards and LA Clippers (home wins 1, away wins 0, draws 0).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401910255",
+      "league_code": "nba",
+      "sport_code": "basketball",
+      "spread": "Washington Wizards -3.2",
+      "totalPoints": "Over 225.5",
+      "firstHalf": "Home Win"
+    },
+    {
       "id": "espn_401910259",
       "league": "NBA",
       "homeTeam": "Indiana Pacers",
@@ -654,13 +614,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Home Win",
-        "odds": "1.47",
-        "confidence": 65
+        "odds": "1.50",
+        "confidence": 63
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 232.7,
-      "analysis": "Indiana Pacers average 113.7 points scored and 113.3 allowed per game; Chicago Bulls average 114.9 scored and 118.4 allowed. The model projects a 118.6-114.1 scoreline (home win probability %65, total 232.7 points). Head-to-head: 1 meeting(s) between Indiana Pacers and Chicago Bulls (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 232.9,
+      "analysis": "Indiana Pacers average 113.6 points scored and 113.9 allowed per game; Chicago Bulls average 114.9 scored and 118.4 allowed. The model projects a 118.5-114.4 scoreline (home win probability %63, total 232.9 points). Head-to-head: 1 meeting(s) between Indiana Pacers and Chicago Bulls (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -669,7 +629,7 @@
       "espn_id": "401910259",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Indiana Pacers -4.5",
+      "spread": "Indiana Pacers -4.1",
       "totalPoints": "Over 231.5",
       "firstHalf": "Home Win"
     },
@@ -692,13 +652,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Home Win",
-        "odds": "1.70",
-        "confidence": 56
+        "odds": "1.72",
+        "confidence": 55
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 227.0,
-      "analysis": "Philadelphia 76ers average 111.7 points scored and 111.8 allowed per game; Atlanta Hawks average 113.4 scored and 112.1 allowed. The model projects a 114.4-112.6 scoreline (home win probability %56, total 227.0 points). Head-to-head: 1 meeting(s) between Philadelphia 76ers and Atlanta Hawks (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 227.2,
+      "analysis": "Philadelphia 76ers average 111.7 points scored and 111.8 allowed per game; Atlanta Hawks average 113.8 scored and 112.0 allowed. The model projects a 114.4-112.8 scoreline (home win probability %55, total 227.2 points). Head-to-head: 1 meeting(s) between Philadelphia 76ers and Atlanta Hawks (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -707,7 +667,7 @@
       "espn_id": "401910260",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Philadelphia 76ers -1.8",
+      "spread": "Philadelphia 76ers -1.6",
       "totalPoints": "Over 225.5",
       "firstHalf": "Home Win"
     },
@@ -736,7 +696,7 @@
       "homeForm": "",
       "awayForm": "",
       "avgGoals": 230.1,
-      "analysis": "New Orleans Pelicans average 111.3 points scored and 118.1 allowed per game; Dallas Mavericks average 114.5 scored and 111.4 allowed. The model projects a 113.8-116.3 scoreline (home win probability %42, total 230.1 points). Head-to-head: 1 meeting(s) between New Orleans Pelicans and Dallas Mavericks (home wins 1, away wins 0, draws 0).",
+      "analysis": "New Orleans Pelicans average 111.3 points scored and 118.0 allowed per game; Dallas Mavericks average 114.5 scored and 111.4 allowed. The model projects a 113.8-116.2 scoreline (home win probability %42, total 230.1 points). Head-to-head: 1 meeting(s) between New Orleans Pelicans and Dallas Mavericks (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -768,13 +728,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Away Win",
-        "odds": "1.55",
-        "confidence": 61
+        "odds": "1.57",
+        "confidence": 60
       },
       "homeForm": "",
       "awayForm": "",
       "avgGoals": 224.9,
-      "analysis": "Phoenix Suns average 112.2 points scored and 113.6 allowed per game; Boston Celtics average 114.8 scored and 104.2 allowed. The model projects a 110.7-114.2 scoreline (home win probability %39, total 224.9 points). Head-to-head: 1 meeting(s) between Phoenix Suns and Boston Celtics (home wins 1, away wins 0, draws 0).",
+      "analysis": "Phoenix Suns average 112.5 points scored and 113.3 allowed per game; Boston Celtics average 114.8 scored and 104.2 allowed. The model projects a 110.9-114.0 scoreline (home win probability %40, total 224.9 points). Head-to-head: 1 meeting(s) between Phoenix Suns and Boston Celtics (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -783,7 +743,7 @@
       "espn_id": "401910262",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Boston Celtics -3.5",
+      "spread": "Boston Celtics -3.2",
       "totalPoints": "Over 223.5",
       "firstHalf": "Away Win"
     },
@@ -806,13 +766,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Home Win",
-        "odds": "1.86",
-        "confidence": 51
+        "odds": "1.89",
+        "confidence": 50
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 222.0,
-      "analysis": "Charlotte Hornets average 105.3 points scored and 108.3 allowed per game; Atlanta Hawks average 113.4 scored and 112.1 allowed. The model projects a 111.2-110.9 scoreline (home win probability %51, total 222.0 points). Head-to-head: 1 meeting(s) between Charlotte Hornets and Atlanta Hawks (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 222.2,
+      "analysis": "Charlotte Hornets average 105.3 points scored and 108.3 allowed per game; Atlanta Hawks average 113.8 scored and 112.0 allowed. The model projects a 111.2-111.1 scoreline (home win probability %50, total 222.2 points). Head-to-head: 1 meeting(s) between Charlotte Hornets and Atlanta Hawks (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -821,7 +781,7 @@
       "espn_id": "401910265",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Charlotte Hornets -0.3",
+      "spread": "Charlotte Hornets -0.1",
       "totalPoints": "Over 220.5",
       "firstHalf": "Home Win"
     },
@@ -844,13 +804,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Home Win",
-        "odds": "1.67",
-        "confidence": 57
+        "odds": "1.65",
+        "confidence": 58
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 229.5,
-      "analysis": "Cleveland Cavaliers average 115.7 points scored and 117.0 allowed per game; Toronto Raptors average 110.4 scored and 110.9 allowed. The model projects a 115.8-113.7 scoreline (home win probability %57, total 229.5 points). Head-to-head: 1 meeting(s) between Cleveland Cavaliers and Toronto Raptors (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 229.9,
+      "analysis": "Cleveland Cavaliers average 116.3 points scored and 117.1 allowed per game; Toronto Raptors average 110.4 scored and 110.9 allowed. The model projects a 116.1-113.8 scoreline (home win probability %58, total 229.9 points). Head-to-head: 1 meeting(s) between Cleveland Cavaliers and Toronto Raptors (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -859,7 +819,7 @@
       "espn_id": "401910266",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Cleveland Cavaliers -2.1",
+      "spread": "Cleveland Cavaliers -2.3",
       "totalPoints": "Over 228.5",
       "firstHalf": "Home Win"
     },
@@ -882,13 +842,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Home Win",
-        "odds": "1.34",
-        "confidence": 71
+        "odds": "1.32",
+        "confidence": 72
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 222.9,
-      "analysis": "Orlando Magic average 108.2 points scored and 107.7 allowed per game; LA Clippers average 108.7 scored and 116.2 allowed. The model projects a 114.8-108.2 scoreline (home win probability %71, total 222.9 points). Head-to-head: 1 meeting(s) between Orlando Magic and LA Clippers (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 223.9,
+      "analysis": "Orlando Magic average 109.1 points scored and 107.8 allowed per game; LA Clippers average 109.1 scored and 116.8 allowed. The model projects a 115.4-108.4 scoreline (home win probability %72, total 223.9 points). Head-to-head: 1 meeting(s) between Orlando Magic and LA Clippers (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -897,8 +857,8 @@
       "espn_id": "401910267",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Orlando Magic -6.6",
-      "totalPoints": "Over 221.5",
+      "spread": "Orlando Magic -7.0",
+      "totalPoints": "Over 222.5",
       "firstHalf": "Home Win"
     },
     {
@@ -926,7 +886,7 @@
       "homeForm": "",
       "awayForm": "",
       "avgGoals": 229.2,
-      "analysis": "Washington Wizards average 108.9 points scored and 115.2 allowed per game; Los Angeles Lakers average 116.9 scored and 112.4 allowed. The model projects a 113.2-116.1 scoreline (home win probability %40, total 229.2 points). Head-to-head: 1 meeting(s) between Washington Wizards and Los Angeles Lakers (home wins 1, away wins 0, draws 0).",
+      "analysis": "Washington Wizards average 108.9 points scored and 115.2 allowed per game; Los Angeles Lakers average 116.9 scored and 112.4 allowed. The model projects a 113.1-116.0 scoreline (home win probability %40, total 229.2 points). Head-to-head: 1 meeting(s) between Washington Wizards and Los Angeles Lakers (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -958,13 +918,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Home Win",
-        "odds": "1.59",
-        "confidence": 60
+        "odds": "1.55",
+        "confidence": 61
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 229.3,
-      "analysis": "Brooklyn Nets average 110.1 points scored and 114.6 allowed per game; Utah Jazz average 111.7 scored and 117.3 allowed. The model projects a 116.2-113.2 scoreline (home win probability %60, total 229.3 points). Head-to-head: 2 meeting(s) between Brooklyn Nets and Utah Jazz (home wins 1, away wins 1, draws 0).",
+      "avgGoals": 229.5,
+      "analysis": "Brooklyn Nets average 110.6 points scored and 114.3 allowed per game; Utah Jazz average 111.7 scored and 117.3 allowed. The model projects a 116.4-113.0 scoreline (home win probability %61, total 229.5 points). Head-to-head: 2 meeting(s) between Brooklyn Nets and Utah Jazz (home wins 1, away wins 1, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -973,7 +933,7 @@
       "espn_id": "401910274",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Brooklyn Nets -3.0",
+      "spread": "Brooklyn Nets -3.4",
       "totalPoints": "Over 227.5",
       "firstHalf": "Home Win"
     },
@@ -1034,13 +994,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Away Win",
-        "odds": "1.68",
+        "odds": "1.69",
         "confidence": 56
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 229.1,
-      "analysis": "New Orleans Pelicans average 111.3 points scored and 118.1 allowed per game; Portland Trail Blazers average 113.0 scored and 110.8 allowed. The model projects a 113.6-115.5 scoreline (home win probability %44, total 229.1 points). Head-to-head: 1 meeting(s) between New Orleans Pelicans and Portland Trail Blazers (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 229.0,
+      "analysis": "New Orleans Pelicans average 111.3 points scored and 118.0 allowed per game; Portland Trail Blazers average 113.0 scored and 110.8 allowed. The model projects a 113.6-115.5 scoreline (home win probability %44, total 229.0 points). Head-to-head: 1 meeting(s) between New Orleans Pelicans and Portland Trail Blazers (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -1072,13 +1032,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Home Win",
-        "odds": "1.28",
-        "confidence": 74
+        "odds": "1.26",
+        "confidence": 75
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 226.1,
-      "analysis": "San Antonio Spurs average 115.6 points scored and 104.6 allowed per game; Indiana Pacers average 113.7 scored and 113.3 allowed. The model projects a 116.9-109.2 scoreline (home win probability %74, total 226.1 points). Head-to-head: 1 meeting(s) between San Antonio Spurs and Indiana Pacers (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 226.3,
+      "analysis": "San Antonio Spurs average 115.6 points scored and 104.6 allowed per game; Indiana Pacers average 113.6 scored and 113.9 allowed. The model projects a 117.2-109.1 scoreline (home win probability %75, total 226.3 points). Head-to-head: 1 meeting(s) between San Antonio Spurs and Indiana Pacers (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -1087,7 +1047,7 @@
       "espn_id": "401910277",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "San Antonio Spurs -7.8",
+      "spread": "San Antonio Spurs -8.1",
       "totalPoints": "Over 224.5",
       "firstHalf": "Home Win"
     },
@@ -1110,13 +1070,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Home Win",
-        "odds": "1.59",
-        "confidence": 60
+        "odds": "1.54",
+        "confidence": 62
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 228.7,
-      "analysis": "Atlanta Hawks average 113.4 points scored and 112.1 allowed per game; Indiana Pacers average 113.7 scored and 113.3 allowed. The model projects a 115.8-112.9 scoreline (home win probability %60, total 228.7 points). Head-to-head: 1 meeting(s) between Atlanta Hawks and Indiana Pacers (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 229.2,
+      "analysis": "Atlanta Hawks average 113.8 points scored and 112.0 allowed per game; Indiana Pacers average 113.6 scored and 113.9 allowed. The model projects a 116.4-112.8 scoreline (home win probability %62, total 229.2 points). Head-to-head: 1 meeting(s) between Atlanta Hawks and Indiana Pacers (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -1125,7 +1085,7 @@
       "espn_id": "401910279",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Atlanta Hawks -2.9",
+      "spread": "Atlanta Hawks -3.5",
       "totalPoints": "Over 227.5",
       "firstHalf": "Home Win"
     },
@@ -1147,14 +1107,14 @@
       "isMatchOfTheDay": false,
       "credit_cost": 25,
       "prediction": {
-        "mainPick": "Home Win",
-        "odds": "1.89",
+        "mainPick": "Away Win",
+        "odds": "1.90",
         "confidence": 50
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 224.3,
-      "analysis": "Charlotte Hornets average 105.3 points scored and 108.3 allowed per game; Denver Nuggets average 115.9 scored and 114.2 allowed. The model projects a 112.2-112.1 scoreline (home win probability %50, total 224.3 points). Head-to-head: 1 meeting(s) between Charlotte Hornets and Denver Nuggets (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 224.4,
+      "analysis": "Charlotte Hornets average 105.3 points scored and 108.3 allowed per game; Denver Nuggets average 116.1 scored and 114.2 allowed. The model projects a 112.2-112.2 scoreline (home win probability %50, total 224.4 points). Head-to-head: 1 meeting(s) between Charlotte Hornets and Denver Nuggets (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -1163,9 +1123,9 @@
       "espn_id": "401910280",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Charlotte Hornets -0.1",
+      "spread": "Denver Nuggets -0.0",
       "totalPoints": "Over 222.5",
-      "firstHalf": "Home Win"
+      "firstHalf": "Away Win"
     },
     {
       "id": "espn_401910281",
@@ -1186,13 +1146,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Home Win",
-        "odds": "1.55",
-        "confidence": 61
+        "odds": "1.54",
+        "confidence": 62
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 226.8,
-      "analysis": "Orlando Magic average 108.2 points scored and 107.7 allowed per game; Cleveland Cavaliers average 115.7 scored and 117.0 allowed. The model projects a 115.1-111.7 scoreline (home win probability %61, total 226.8 points). Head-to-head: 1 meeting(s) between Orlando Magic and Cleveland Cavaliers (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 227.6,
+      "analysis": "Orlando Magic average 109.1 points scored and 107.8 allowed per game; Cleveland Cavaliers average 116.3 scored and 117.1 allowed. The model projects a 115.6-112.0 scoreline (home win probability %62, total 227.6 points). Head-to-head: 1 meeting(s) between Orlando Magic and Cleveland Cavaliers (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -1201,8 +1161,8 @@
       "espn_id": "401910281",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Orlando Magic -3.4",
-      "totalPoints": "Over 225.5",
+      "spread": "Orlando Magic -3.6",
+      "totalPoints": "Over 226.5",
       "firstHalf": "Home Win"
     },
     {
@@ -1225,12 +1185,12 @@
       "prediction": {
         "mainPick": "Away Win",
         "odds": "1.65",
-        "confidence": 57
+        "confidence": 58
       },
       "homeForm": "",
       "awayForm": "",
       "avgGoals": 226.4,
-      "analysis": "Washington Wizards average 108.9 points scored and 115.2 allowed per game; Oklahoma City Thunder average 113.5 scored and 110.2 allowed. The model projects a 112.1-114.3 scoreline (home win probability %43, total 226.4 points). Head-to-head: 1 meeting(s) between Washington Wizards and Oklahoma City Thunder (home wins 1, away wins 0, draws 0).",
+      "analysis": "Washington Wizards average 108.9 points scored and 115.2 allowed per game; Oklahoma City Thunder average 113.5 scored and 110.2 allowed. The model projects a 112.1-114.4 scoreline (home win probability %42, total 226.4 points). Head-to-head: 1 meeting(s) between Washington Wizards and Oklahoma City Thunder (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -1267,8 +1227,8 @@
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 231.5,
-      "analysis": "Philadelphia 76ers average 111.7 points scored and 111.8 allowed per game; Miami Heat average 117.0 scored and 117.5 allowed. The model projects a 117.1-114.4 scoreline (home win probability %59, total 231.5 points). Head-to-head: 1 meeting(s) between Philadelphia 76ers and Miami Heat (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 231.3,
+      "analysis": "Philadelphia 76ers average 111.7 points scored and 111.8 allowed per game; Miami Heat average 116.8 scored and 117.4 allowed. The model projects a 117.1-114.3 scoreline (home win probability %59, total 231.3 points). Head-to-head: 1 meeting(s) between Philadelphia 76ers and Miami Heat (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -1277,8 +1237,8 @@
       "espn_id": "401910291",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Philadelphia 76ers -2.7",
-      "totalPoints": "Over 230.5",
+      "spread": "Philadelphia 76ers -2.8",
+      "totalPoints": "Over 229.5",
       "firstHalf": "Home Win"
     },
     {
@@ -1300,13 +1260,13 @@
       "credit_cost": 25,
       "prediction": {
         "mainPick": "Away Win",
-        "odds": "1.51",
-        "confidence": 63
+        "odds": "1.53",
+        "confidence": 62
       },
       "homeForm": "",
       "awayForm": "",
-      "avgGoals": 226.1,
-      "analysis": "Washington Wizards average 108.9 points scored and 115.2 allowed per game; Minnesota Timberwolves average 114.9 scored and 108.3 allowed. The model projects a 111.1-115.0 scoreline (home win probability %37, total 226.1 points). Head-to-head: 1 meeting(s) between Washington Wizards and Minnesota Timberwolves (home wins 1, away wins 0, draws 0).",
+      "avgGoals": 226.3,
+      "analysis": "Washington Wizards average 108.9 points scored and 115.2 allowed per game; Minnesota Timberwolves average 114.9 scored and 108.7 allowed. The model projects a 111.3-115.0 scoreline (home win probability %38, total 226.3 points). Head-to-head: 1 meeting(s) between Washington Wizards and Minnesota Timberwolves (home wins 1, away wins 0, draws 0).",
       "analysis_source": "model",
       "result": {
         "finalScore": "",
@@ -1315,7 +1275,7 @@
       "espn_id": "401910292",
       "league_code": "nba",
       "sport_code": "basketball",
-      "spread": "Minnesota Timberwolves -3.9",
+      "spread": "Minnesota Timberwolves -3.7",
       "totalPoints": "Over 224.5",
       "firstHalf": "Away Win"
     },
@@ -1356,6 +1316,44 @@
       "spread": "Toronto Raptors -5.0",
       "totalPoints": "Over 226.5",
       "firstHalf": "Home Win"
+    },
+    {
+      "id": "espn_401910294",
+      "league": "NBA",
+      "homeTeam": "New Orleans Pelicans",
+      "awayTeam": "Orlando Magic",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+      "sport": "BASKETBALL",
+      "date": "2027-01-09",
+      "time": "04:00",
+      "kickoff_utc": "2027-01-09T01:00:00Z",
+      "kickoff_timestamp": 1799456400,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "MEDIUM",
+      "isMatchOfTheDay": false,
+      "credit_cost": 25,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "1.73",
+        "confidence": 55
+      },
+      "homeForm": "",
+      "awayForm": "",
+      "avgGoals": 225.6,
+      "analysis": "New Orleans Pelicans average 111.3 points scored and 118.0 allowed per game; Orlando Magic average 109.1 scored and 107.8 allowed. The model projects a 112.0-113.5 scoreline (home win probability %45, total 225.6 points). Head-to-head: 1 meeting(s) between New Orleans Pelicans and Orlando Magic (home wins 1, away wins 0, draws 0).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401910294",
+      "league_code": "nba",
+      "sport_code": "basketball",
+      "spread": "Orlando Magic -1.5",
+      "totalPoints": "Over 224.5",
+      "firstHalf": "Away Win"
     }
   ]
 }

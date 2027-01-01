@@ -1,24 +1,22 @@
 {
   "version": "v2.4.0",
-  "updated_at": "2026-12-31T21:51:08.512877+00:00",
+  "updated_at": "2027-01-01T14:07:08.728740+00:00",
   "summary": "Daily AI Football Predictions · 80 matches",
   "ai": {
     "provider": "Gemini (gemini-2.5-flash) + GitHub Models (openai/gpt-4o-mini)",
-    "calls": 12,
-    "ok": 8,
-    "failed": 4,
+    "calls": 3,
+    "ok": 0,
+    "failed": 3,
     "last_error": "https://models.github.ai/inference: Expecting value: line 1 column 1 (char 0)",
     "errors": [
-      "gemini gemini-flash-latest: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
-      "gemini gemini-3.8-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
-      "gemini gemini-3.7-flash: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai",
-      "gemini gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)"
+      "gemini gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)",
+      "gemini gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)",
+      "gemini gemini-3.7-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)",
+      "gemini gemini-3.6-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+      "gemini gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+      "gemini gemini-3.8-flash: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u"
     ],
-    "model_ok": {
-      "gemini-flash-latest": 3,
-      "gemini-3.8-flash": 3,
-      "gemini-3.6-flash": 2
-    },
+    "model_ok": {},
     "models": [
       "gemini-flash-latest",
       "gemini-3.8-flash",
@@ -27,79 +25,6 @@
     ]
   },
   "matches": [
-    {
-      "id": "espn_401879660",
-      "league": "Championship",
-      "homeTeam": "Millwall",
-      "awayTeam": "Wolverhampton Wanderers",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
-      "sport": "FOOTBALL",
-      "date": "2027-01-01",
-      "time": "15:30",
-      "kickoff_utc": "2027-01-01T12:30:00Z",
-      "kickoff_timestamp": 1798806600,
-      "status": "PENDING",
-      "access_type": "CREDIT",
-      "riskLevel": "MEDIUM",
-      "isMatchOfTheDay": false,
-      "credit_cost": 20,
-      "prediction": {
-        "mainPick": "Away Win",
-        "odds": "1.89",
-        "confidence": 49,
-        "overUnder": "Over 2.5",
-        "btts": "Yes",
-        "card": "",
-        "corner": ""
-      },
-      "homeForm": "WWDDD",
-      "awayForm": "DDLDW",
-      "avgGoals": 2.93,
-      "analysis": "Although Millwall carry momentum from an unbeaten run (WWDDD) and won the solitary previous head-to-head clash, Wolverhampton Wanderers hold the statistical edge with 1.67 goals scored and only 1.08 conceded per game this season. Backed by an expected goals advantage of 1.72 to 1.22, the model favors Wolves with a 49% away win probability, though a 1-1 draw is rated as the single most probable scoreline with both teams scoring at 58%.",
-      "analysis_source": "ai",
-      "result": {
-        "finalScore": "",
-        "isCorrect": null
-      },
-      "espn_id": "401879660",
-      "league_code": "eng.2",
-      "sport_code": "soccer",
-      "predictedScore": {
-        "score": "1 - 1",
-        "odds": "7.65"
-      },
-      "correctScoreOptions": [
-        {
-          "score": "1 - 1",
-          "probability": 11,
-          "odds": "7.65",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "1 - 2",
-          "probability": 10,
-          "odds": "8.91",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "0 - 1",
-          "probability": 9,
-          "odds": "9.30",
-          "result": "PENDING",
-          "isCorrect": false
-        },
-        {
-          "score": "0 - 2",
-          "probability": 8,
-          "odds": "10.83",
-          "result": "PENDING",
-          "isCorrect": false
-        }
-      ]
-    },
     {
       "id": "espn_401879665",
       "league": "Championship",
@@ -825,6 +750,79 @@
           "score": "2 - 0",
           "probability": 9,
           "odds": "9.94",
+          "result": "PENDING",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "espn_401900840",
+      "league": "Saudi Pro League",
+      "homeTeam": "Al Nassr",
+      "awayTeam": "Al Hilal",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
+      "sport": "FOOTBALL",
+      "date": "2027-01-01",
+      "time": "19:30",
+      "kickoff_utc": "2027-01-01T16:30:00Z",
+      "kickoff_timestamp": 1798821000,
+      "status": "PENDING",
+      "access_type": "CREDIT",
+      "riskLevel": "MEDIUM",
+      "isMatchOfTheDay": false,
+      "credit_cost": 20,
+      "prediction": {
+        "mainPick": "Away Win",
+        "odds": "1.84",
+        "confidence": 51,
+        "overUnder": "Over 2.5",
+        "btts": "Yes",
+        "card": "",
+        "corner": ""
+      },
+      "homeForm": "LWWWW",
+      "awayForm": "WWDWW",
+      "avgGoals": 3.04,
+      "analysis": "Form: Al Nassr LWWWW , Al Hilal WWDWW. Al Nassr average 2.31 goals scored and 1.06 conceded per game; Al Hilal average 2.81 scored and 0.75 conceded. The Poisson model projects 1.24-1.80 expected goals and gives Away Win a %51 probability (most likely score 1 - 1, BTTS %59, Over 2.5 %58). Head-to-head: 1 meeting(s) between Al Nassr and Al Hilal (home wins 1, away wins 0, draws 0).",
+      "analysis_source": "model",
+      "result": {
+        "finalScore": "",
+        "isCorrect": null
+      },
+      "espn_id": "401900840",
+      "league_code": "ksa.1",
+      "sport_code": "soccer",
+      "predictedScore": {
+        "score": "1 - 1",
+        "odds": "7.95"
+      },
+      "correctScoreOptions": [
+        {
+          "score": "1 - 1",
+          "probability": 11,
+          "odds": "7.95",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "1 - 2",
+          "probability": 10,
+          "odds": "8.84",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 1",
+          "probability": 9,
+          "odds": "9.82",
+          "result": "PENDING",
+          "isCorrect": false
+        },
+        {
+          "score": "0 - 2",
+          "probability": 8,
+          "odds": "10.92",
           "result": "PENDING",
           "isCorrect": false
         }
