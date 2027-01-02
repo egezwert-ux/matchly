@@ -53,6 +53,17 @@ class MainActivity : ComponentActivity() {
         }
 
         setContent {
+            val screenshotAllowed by viewModel.isScreenshotAllowed.collectAsState()
+            
+            DisposableEffect(screenshotAllowed) {
+                if (screenshotAllowed) {
+                    window.clearFlags(WindowManager.LayoutParams.FLAG_SECURE)
+                } else {
+                    window.setFlags(WindowManager.LayoutParams.FLAG_SECURE, WindowManager.LayoutParams.FLAG_SECURE)
+                }
+                onDispose {}
+            }
+
             MatchlyApp(
                 viewModel = viewModel, 
                 onGoogleLogin = { startGoogleLogin() },

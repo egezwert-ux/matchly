@@ -1229,7 +1229,25 @@ def run() -> int:
     if fb_matches or bb_matches:
         send_push_notification(len(fb_matches) + len(bb_matches))
 
+    # Sağlık Raporu (Health Check) & Telegram Uyarısı
+    if not fb_matches:
+        send_telegram_health_alert("⚠️ KRİTİK UYARI: Matchly Bot çalıştı ancak ESPN API'den futbol maçı alınamadı!")
+    else:
+        send_telegram_health_alert(f"🩺 Matchly Sağlık Raporu: Bot başarıyla çalıştı ✅\n- Futbol: {len(fb_matches)} maç\n- Basketbol: {len(bb_matches)} maç\n- AI: {ai.describe()}")
+
     return 0
+
+
+def send_telegram_health_alert(status_msg: str):
+    bot_token = os.getenv("TELEGRAM_BOT_TOKEN")
+    chat_id = os.getenv("TELEGRAM_CHAT_ID")
+    if not bot_token or not chat_id:
+        return
+    url = f"https://api.telegram.org/bot{bot_token}/sendMessage"
+    try:
+        requests.post(url, json={"chat_id": chat_id, "text": status_msg}, timeout=15)
+    except Exception:
+        pass
 
 
 def send_push_notification(total_matches: int):
