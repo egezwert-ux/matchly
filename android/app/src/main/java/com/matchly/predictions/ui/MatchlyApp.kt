@@ -141,7 +141,8 @@ fun MatchlyApp(viewModel: MatchViewModel, onGoogleLogin: () -> Unit) {
                                     matchOfTheDay = viewModel.matchOfTheDay.collectAsState().value,
                                     isVip = isVip,
                                     selectedDate = selectedDate,
-                                    onDateSelected = { viewModel.selectDate(it) }
+                                    onDateSelected = { viewModel.selectDate(it) },
+                                    onVipClick = { navController.navigate("vip") }
                                 )
                             }
                             composable("detail/{matchId}") { entry ->
