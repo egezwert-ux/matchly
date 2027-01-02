@@ -15,6 +15,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.matchly.predictions.data.model.Match
@@ -79,6 +80,7 @@ fun HistoryScreen(
                     verticalArrangement = Arrangement.spacedBy(12.dp)
                 ) {
                     item { PerformanceSummaryCard(filteredHistory) }
+                    item { RateUsCardAnimated() }
                     items(filteredHistory) { match ->
                         HistoryCard(match = match, onClick = { onMatchClick(match) })
                     }
@@ -127,6 +129,49 @@ private fun SummaryStat(value: String, label: String) {
     Column(horizontalAlignment = Alignment.CenterHorizontally) {
         Text(value, color = Color.White, fontSize = 18.sp, fontWeight = FontWeight.Black)
         Text(label, color = Color.White.copy(alpha = 0.45f), fontSize = 8.sp, fontWeight = FontWeight.Bold)
+    }
+}
+
+@Composable
+fun RateUsCardAnimated() {
+    val context = androidx.compose.ui.platform.LocalContext.current
+    Surface(
+        modifier = Modifier.fillMaxWidth(),
+        color = Color(0xFF131D31),
+        shape = RoundedCornerShape(20.dp),
+        border = androidx.compose.foundation.BorderStroke(1.5.dp, androidx.compose.ui.graphics.Brush.horizontalGradient(listOf(Color(0xFFFFD700), Color(0xFF00FF9F))))
+    ) {
+        Column(
+            modifier = Modifier.padding(16.dp),
+            horizontalAlignment = Alignment.CenterHorizontally
+        ) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text("⭐ ⭐ ⭐ ⭐ ⭐", fontSize = 18.sp)
+            }
+            Spacer(modifier = Modifier.height(6.dp))
+            Text("Liking Matchly AI Predictions?", color = Color.White, fontWeight = FontWeight.Black, fontSize = 15.sp)
+            Spacer(modifier = Modifier.height(2.dp))
+            Text(
+                "Rate us 5 Stars on Google Play Store to support daily free tips!",
+                color = Color.White.copy(alpha = 0.6f),
+                fontSize = 11.sp,
+                textAlign = TextAlign.Center
+            )
+            Spacer(modifier = Modifier.height(12.dp))
+            Button(
+                onClick = {
+                    val intent = android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse("market://details?id=com.matchly.predictions"))
+                    try { context.startActivity(intent) } catch (_: Exception) {
+                        context.startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse("https://play.google.com/store/apps/details?id=com.matchly.predictions")))
+                    }
+                },
+                modifier = Modifier.fillMaxWidth().height(42.dp),
+                colors = ButtonDefaults.buttonColors(containerColor = Color(0xFFFFD700)),
+                shape = RoundedCornerShape(12.dp)
+            ) {
+                Text("⭐⭐⭐⭐⭐ RATE 5 STARS", color = Color.Black, fontWeight = FontWeight.Black, fontSize = 13.sp)
+            }
+        }
     }
 }
 

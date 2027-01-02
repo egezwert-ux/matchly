@@ -46,7 +46,8 @@ fun MainScreen(
     matchOfTheDay: Match? = null,
     isVip: Boolean = false,
     selectedDate: LocalDate = LocalDate.now(java.time.ZoneId.of("Europe/Istanbul")),
-    onDateSelected: (LocalDate) -> Unit = {}
+    onDateSelected: (LocalDate) -> Unit = {},
+    onVipClick: () -> Unit = {}
 ) {
     var selectedSport by remember { mutableStateOf<SportType?>(SportType.FOOTBALL) }
     val pullRefreshState = rememberPullToRefreshState()
@@ -108,6 +109,10 @@ fun MainScreen(
                     }
 
                     item { SectionHeaderNew(title = "🔥 AKTİF TAHMİNLER / LIVE ANALYSIS") }
+
+                    if (!isVip) {
+                        item { VipPromoBannerAnimated(onVipClick) }
+                    }
 
                     val filteredMatches = matches.filter { 
                         it.status == MatchStatus.PENDING && 
@@ -473,6 +478,41 @@ fun SectionHeaderNew(title: String) {
 @Composable
 fun EmptyStateNew(message: String) {
     Box(modifier = Modifier.fillMaxWidth().height(120.dp), contentAlignment = Alignment.Center) {
-        Text(message, color = Color.White.copy(alpha = 0.3f), textAlign = TextAlign.Center, fontWeight = FontWeight.Bold, fontSize = 14.sp)
+        Text(message, color = Color.White.copy(alpha = 0.5f), fontSize = 13.sp, fontWeight = FontWeight.Bold)
+    }
+}
+
+@Composable
+fun VipPromoBannerAnimated(onVipClick: () -> Unit) {
+    Surface(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(20.dp))
+            .clickable { onVipClick() },
+        color = Color(0xFF0D1424),
+        border = androidx.compose.foundation.BorderStroke(
+            width = 1.5.dp,
+            brush = Brush.horizontalGradient(listOf(Color(0xFFFFD700), Color(0xFF00FF9F)))
+        )
+    ) {
+        Row(
+            modifier = Modifier.padding(16.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.SpaceBetween
+        ) {
+            Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.weight(1f)) {
+                Surface(color = Color(0xFFFFD700).copy(alpha = 0.15f), shape = CircleShape) {
+                    Icon(Icons.Default.WorkspacePremium, contentDescription = null, tint = Color(0xFFFFD700), modifier = Modifier.padding(8.dp).size(24.dp))
+                }
+                Spacer(modifier = Modifier.width(12.dp))
+                Column {
+                    Text("UNLIMITED VIP PASS", color = Color.White, fontWeight = FontWeight.Black, fontSize = 15.sp)
+                    Text("Unlock 100% of all AI predictions & experts", color = Color.White.copy(alpha = 0.6f), fontSize = 11.sp)
+                }
+            }
+            Surface(color = Color(0xFFFFD700), shape = RoundedCornerShape(12.dp)) {
+                Text("UPGRADE", modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp), color = Color.Black, fontSize = 11.sp, fontWeight = FontWeight.Black)
+            }
+        }
     }
 }
