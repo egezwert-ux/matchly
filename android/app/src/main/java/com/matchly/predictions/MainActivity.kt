@@ -68,4 +68,19 @@ class MainActivity : ComponentActivity() {
         val client = GoogleSignIn.getClient(this, gso)
         googleSignInLauncher.launch(client.signInIntent)
     }
+
+    fun launchInAppReview() {
+        try {
+            val manager = com.google.android.play.core.review.ReviewManagerFactory.create(this)
+            val request = manager.requestReviewFlow()
+            request.addOnCompleteListener { task ->
+                if (task.isSuccessful) {
+                    val reviewInfo = task.result
+                    manager.launchReviewFlow(this, reviewInfo)
+                }
+            }
+        } catch (e: Exception) {
+            Log.e("MainActivity", "In-App Review Error", e)
+        }
+    }
 }

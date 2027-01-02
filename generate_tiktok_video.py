@@ -116,6 +116,36 @@ def create_tiktok_card():
         f.write(caption_text)
     print(f"[ok] TikTok açıklama dosyası üretildi: {OUTPUT_CAPTION_PATH}")
 
+    # Otomatik Telegram Paylaşımı
+    send_telegram_post()
+
+
+def send_telegram_post():
+    bot_token = os.getenv("TELEGRAM_BOT_TOKEN")
+    chat_id = os.getenv("TELEGRAM_CHAT_ID")
+    if not bot_token or not chat_id:
+        return
+
+    if not OUTPUT_IMAGE_PATH.exists() or not OUTPUT_CAPTION_PATH.exists():
+        return
+
+    import requests
+    with open(OUTPUT_CAPTION_PATH, "r", encoding="utf-8") as f:
+        caption = f.read()
+
+    url = f"https://api.telegram.org/bot{bot_token}/sendPhoto"
+    try:
+        with open(OUTPUT_IMAGE_PATH, "rb") as photo_file:
+            files = {"photo": photo_file}
+            data = {"chat_id": chat_id, "caption": caption}
+            r = requests.post(url, files=files, data=data, timeout=30)
+            if r.status_code == 200:
+                print("[ok] Telegram kanalına otomatik paylaşım yapıldı!")
+            else:
+                print(f"[warn] Telegram hatası: {r.status_code} {r.text[:150]}")
+    except Exception as e:
+        print(f"[warn] Telegram gönderilemedi: {e}")
+
 
 if __name__ == "__main__":
     create_tiktok_card()

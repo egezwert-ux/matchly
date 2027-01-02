@@ -110,6 +110,7 @@ dependencies {
     implementation("io.coil-kt:coil-compose:2.7.0")
     implementation("com.onesignal:OneSignal:5.9.1")
     implementation("com.github.PhilJay:MPAndroidChart:3.1.0")
+    implementation("com.google.android.play:review-ktx:2.0.2")
 
     testImplementation("junit:junit:4.13.2")
     androidTestImplementation("androidx.test.ext:junit:1.2.1")
