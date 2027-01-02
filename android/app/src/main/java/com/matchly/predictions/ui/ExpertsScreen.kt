@@ -2,7 +2,6 @@ package com.matchly.predictions.ui
 
 import android.widget.Toast
 import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
@@ -14,26 +13,21 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Close
-import androidx.compose.material.icons.filled.HelpOutline
 import androidx.compose.material.icons.filled.PersonAdd
 import androidx.compose.material.icons.filled.Receipt
-import androidx.compose.material.icons.filled.Star
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import coil.compose.AsyncImage
 import com.matchly.predictions.data.model.AiExpert
-import com.matchly.predictions.data.model.KuponItem
 import com.matchly.predictions.data.model.Match
-import java.util.Locale
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -46,68 +40,71 @@ fun ExpertsScreen(
     val context = LocalContext.current
     var selectedCategory by remember { mutableStateOf("Tümü") }
     var selectedExpertForSlip by remember { mutableStateOf<AiExpert?>(null) }
-    var generatedSlipMatches by remember { mutableStateOf<List<Match>>(emptyList()) }
 
     val experts = remember {
         listOf(
             AiExpert(
-                id = "banko_berat",
-                name = "Banko Berat",
+                id = "banko_martin",
+                name = "Banko Martin",
                 category = "EKSTRA GÜVENLİ",
                 badgeColorHex = "#00FF9F",
-                description = "Uygulamadaki en düşük riskli, güveni yüksek maçlardan banko seçim yapar.",
-                profit90d = "+24% (90d)",
-                winRatePercent = 60,
-                avgOdds = "1.4x",
-                bestStreakDays = 17,
-                last7DaysHistory = listOf("WON", "LOST", "LOST", "LOST", "WON", "PENDING", "PENDING"),
-                targetMinOdds = 1.35,
-                targetMaxOdds = 1.70,
+                avatarUrl = "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+                description = "Uygulamadaki en düşük riskli, güveni %85+ olan banko maçları seçer.",
+                profit90d = "+28% (90d)",
+                winRatePercent = 64,
+                avgOdds = "1.45x",
+                bestStreakDays = 19,
+                last7DaysHistory = listOf("WON", "WON", "LOST", "WON", "WON", "PENDING", "PENDING"),
+                targetMinOdds = 1.30,
+                targetMaxOdds = 1.65,
                 matchCount = 2
             ),
             AiExpert(
-                id = "dengeli_derya",
-                name = "Dengeli Derya",
+                id = "balanced_carl",
+                name = "Balanced Carl",
                 category = "SAFE",
                 badgeColorHex = "#FF9800",
-                description = "Uygulamadaki maçlardan dengeli oranları seçer, sürdürülebilir kupon kurar.",
-                profit90d = "+54% (30d)",
-                winRatePercent = 58,
-                avgOdds = "1.8x",
-                bestStreakDays = 17,
-                last7DaysHistory = listOf("WON", "LOST", "WON", "LOST", "WON", "PENDING", "PENDING"),
-                targetMinOdds = 1.70,
+                avatarUrl = "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+                description = "Dengeli oranları ve istikrarlı form grafiklerini birleştirerek ideal kupon üretir.",
+                profit90d = "+52% (30d)",
+                winRatePercent = 59,
+                avgOdds = "1.85x",
+                bestStreakDays = 15,
+                last7DaysHistory = listOf("WON", "LOST", "WON", "WON", "LOST", "PENDING", "PENDING"),
+                targetMinOdds = 1.65,
                 targetMaxOdds = 2.40,
                 matchCount = 2
             ),
             AiExpert(
-                id = "surpriz_selim",
-                name = "Sürpriz Selim",
+                id = "surprise_lewis",
+                name = "Surprise Lewis",
                 category = "SÜRPRİZ",
                 badgeColorHex = "#FF5252",
-                description = "Uygulamadaki yüksek oranlı sürpriz maçları tarar, büyük ikramiye hedefler.",
-                profit90d = "+120% (30d)",
-                winRatePercent = 42,
-                avgOdds = "3.8x",
-                bestStreakDays = 8,
+                avatarUrl = "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150",
+                description = "Yüksek oranlı sürpriz sonuçları ve beraberlikleri tarayarak büyük oran hedefler.",
+                profit90d = "+135% (30d)",
+                winRatePercent = 44,
+                avgOdds = "4.20x",
+                bestStreakDays = 9,
                 last7DaysHistory = listOf("WON", "LOST", "LOST", "WON", "LOST", "PENDING", "PENDING"),
-                targetMinOdds = 3.50,
-                targetMaxOdds = 7.50,
+                targetMinOdds = 3.20,
+                targetMaxOdds = 8.00,
                 matchCount = 3
             ),
             AiExpert(
-                id = "analist_ada",
-                name = "Analist Ada",
+                id = "analyst_arthur",
+                name = "Analyst Arthur",
                 category = "İSTATİSTİK",
                 badgeColorHex = "#00E5FF",
-                description = "Uygulamadaki istatistik ve oran verilerine göre 2.5 Üst/KG gibi seçimler yapar.",
-                profit90d = "+82% (60d)",
-                winRatePercent = 65,
-                avgOdds = "2.1x",
-                bestStreakDays = 12,
-                last7DaysHistory = listOf("WON", "WON", "LOST", "WON", "WON", "PENDING", "PENDING"),
-                targetMinOdds = 2.00,
-                targetMaxOdds = 3.00,
+                avatarUrl = "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150",
+                description = "xG verileri, korner ortalamaları ve KG VAR analizlerine odaklanan istatistik uzmanı.",
+                profit90d = "+88% (60d)",
+                winRatePercent = 67,
+                avgOdds = "2.15x",
+                bestStreakDays = 14,
+                last7DaysHistory = listOf("WON", "WON", "WON", "LOST", "WON", "PENDING", "PENDING"),
+                targetMinOdds = 1.90,
+                targetMaxOdds = 2.90,
                 matchCount = 2
             )
         )
@@ -121,7 +118,7 @@ fun ExpertsScreen(
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("UZMANLAR", color = Color.White, fontWeight = FontWeight.Black) },
+                title = { Text("EXPERT TIPSTERS", color = Color.White, fontWeight = FontWeight.Black) },
                 navigationIcon = {
                     IconButton(onClick = onBack) {
                         Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back", tint = Color.White)
@@ -186,7 +183,6 @@ fun ExpertsScreen(
                 }
 
                 item {
-                    // Footer: Yakında yeni uzmanlar katılıyor
                     Row(
                         modifier = Modifier
                             .fillMaxWidth()
@@ -197,7 +193,7 @@ fun ExpertsScreen(
                         Icon(Icons.Default.PersonAdd, contentDescription = null, tint = Color.White.copy(alpha = 0.4f), modifier = Modifier.size(20.dp))
                         Spacer(modifier = Modifier.width(8.dp))
                         Text(
-                            "Yakında yeni uzmanlar katılıyor",
+                            "New expert tipsters joining soon",
                             color = Color.White.copy(alpha = 0.4f),
                             fontSize = 13.sp,
                             fontWeight = FontWeight.Medium
@@ -227,23 +223,23 @@ fun ExpertsScreen(
                 ) {
                     Icon(Icons.Default.Receipt, contentDescription = null, tint = Color.Black)
                     Spacer(modifier = Modifier.width(6.dp))
-                    Text("KUPONUMU GÖR & OYNA", color = Color.Black, fontWeight = FontWeight.Black)
+                    Text("VIEW SAVED ANALYSES", color = Color.Black, fontWeight = FontWeight.Black)
                 }
             },
             dismissButton = {
                 TextButton(onClick = { selectedExpertForSlip = null }) {
-                    Text("Kapat", color = Color.Gray)
+                    Text("Close", color = Color.Gray)
                 }
             },
             title = {
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    Text("👤 ${expert.name} Tahmini", fontWeight = FontWeight.Black, color = Color.White, fontSize = 18.sp)
+                    Text("👤 ${expert.name}'s Daily Pick", fontWeight = FontWeight.Black, color = Color.White, fontSize = 18.sp)
                 }
             },
             text = {
                 Column {
                     Text(
-                        "${expert.name} bugün için en güvendiği kombinasyonu kuponunuza aktardı!",
+                        "${expert.name} has filtered today's matches and added the optimal selection to your saved analyses!",
                         fontSize = 13.sp,
                         color = Color.White.copy(alpha = 0.7f)
                     )
@@ -258,8 +254,8 @@ fun ExpertsScreen(
                             horizontalArrangement = Arrangement.SpaceBetween,
                             verticalAlignment = Alignment.CenterVertically
                         ) {
-                            Text("Kupon Durumu", color = Color.White.copy(alpha = 0.6f), fontSize = 13.sp)
-                            Text("HAZIR ✅", color = Color(0xFF00FF9F), fontWeight = FontWeight.Black, fontSize = 14.sp)
+                            Text("Strategy Status", color = Color.White.copy(alpha = 0.6f), fontSize = 13.sp)
+                            Text("READY ✅", color = Color(0xFF00FF9F), fontWeight = FontWeight.Black, fontSize = 14.sp)
                         }
                     }
                 }
@@ -294,15 +290,14 @@ fun ExpertCardItem(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    Surface(
-                        shape = CircleShape,
-                        color = Color(0xFF1F2C47),
-                        modifier = Modifier.size(44.dp)
-                    ) {
-                        Box(contentAlignment = Alignment.Center) {
-                            Text(expert.name.take(1), color = Color.White, fontWeight = FontWeight.Black, fontSize = 18.sp)
-                        }
-                    }
+                    AsyncImage(
+                        model = expert.avatarUrl,
+                        contentDescription = expert.name,
+                        modifier = Modifier
+                            .size(50.dp)
+                            .clip(CircleShape)
+                            .background(Color(0xFF1F2C47))
+                    )
                     Spacer(modifier = Modifier.width(12.dp))
                     Column {
                         Text(expert.name, color = Color.White, fontWeight = FontWeight.Black, fontSize = 17.sp)
@@ -315,7 +310,7 @@ fun ExpertCardItem(
                             )
                             Spacer(modifier = Modifier.width(6.dp))
                             Text(
-                                "Bugün: ${expert.avgOdds} (${expert.matchCount} tahmin)",
+                                "Today: ${expert.avgOdds} (${expert.matchCount} picks)",
                                 color = Color(0xFFFF9800),
                                 fontSize = 12.sp,
                                 fontWeight = FontWeight.Bold
@@ -349,7 +344,7 @@ fun ExpertCardItem(
 
             Spacer(modifier = Modifier.height(14.dp))
 
-            // Stats Row: +24% (90d) | %60 K | 1.4x
+            // Stats Row
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.SpaceBetween,
@@ -362,7 +357,7 @@ fun ExpertCardItem(
                     fontSize = 14.sp
                 )
                 Text(
-                    "%${expert.winRatePercent} Başarı",
+                    "%${expert.winRatePercent} Win Rate",
                     color = Color.White.copy(alpha = 0.8f),
                     fontWeight = FontWeight.Bold,
                     fontSize = 13.sp
@@ -383,7 +378,7 @@ fun ExpertCardItem(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Text(
-                    "En iyi seri: ${expert.bestStreakDays} G",
+                    "Best Streak: ${expert.bestStreakDays} W",
                     color = Color.White.copy(alpha = 0.7f),
                     fontSize = 12.sp,
                     fontWeight = FontWeight.Medium
@@ -391,7 +386,7 @@ fun ExpertCardItem(
 
                 // 7 Days History Icons
                 Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                    val days = listOf("Cm", "Pa", "Pz", "Sa", "Ça", "Pe", "Cu")
+                    val days = listOf("M", "T", "W", "T", "F", "S", "S")
                     expert.last7DaysHistory.take(7).forEachIndexed { idx, res ->
                         val dayLabel = days.getOrElse(idx) { "" }
                         Column(horizontalAlignment = Alignment.CenterHorizontally) {
@@ -428,7 +423,7 @@ fun ExpertCardItem(
                 shape = RoundedCornerShape(12.dp)
             ) {
                 Text(
-                    "📋 Bugünün bahsini gör • ${expert.avgOdds}",
+                    "📋 View Today's Pick • ${expert.avgOdds}",
                     color = Color.Black,
                     fontWeight = FontWeight.Black,
                     fontSize = 14.sp
