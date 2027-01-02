@@ -116,8 +116,25 @@ def create_tiktok_card():
         f.write(caption_text)
     print(f"[ok] TikTok açıklama dosyası üretildi: {OUTPUT_CAPTION_PATH}")
 
+    # App Icon üret
+    create_app_icon()
+
     # Otomatik Telegram Paylaşımı
     send_telegram_post()
+
+
+def create_app_icon():
+    img = Image.new("RGB", (512, 512), color=(9, 14, 26))
+    draw = ImageDraw.Draw(img)
+    draw.rounded_rectangle([20, 20, 492, 492], radius=100, fill=(19, 29, 49), outline=(0, 255, 159), width=8)
+    try:
+        font = ImageFont.truetype("arial.ttf", 220)
+    except Exception:
+        font = ImageFont.load_default()
+    draw.text((256, 256), "M", font=font, fill=(0, 255, 159), anchor="mm")
+    icon_path = DOCS_DIR / "app_icon.png"
+    img.save(icon_path)
+    print(f"[ok] App Icon üretildi: {icon_path}")
 
 
 def send_telegram_post():
