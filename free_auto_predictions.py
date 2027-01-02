@@ -112,18 +112,27 @@ def get_json(url: str):
     return None
 
 
+import base64
+
 def write_json_atomic(path: Path, payload) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_name(path.name + ".tmp")
+    raw_json = json.dumps(payload, ensure_ascii=False)
+    encoded = base64.b64encode(raw_json.encode("utf-8")).decode("utf-8")
     with open(tmp, "w", encoding="utf-8") as f:
-        json.dump(payload, f, ensure_ascii=False, indent=2)
+        f.write(encoded)
     os.replace(tmp, path)
 
 
 def read_json(path: Path):
     try:
         with open(path, "r", encoding="utf-8") as f:
-            return json.load(f)
+            content = f.read().strip()
+            try:
+                decoded = base64.b64decode(content.encode("utf-8")).decode("utf-8")
+                return json.loads(decoded)
+            except Exception:
+                return json.loads(content)
     except Exception:  # noqa: BLE001
         return None
 

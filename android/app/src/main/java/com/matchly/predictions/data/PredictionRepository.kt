@@ -105,7 +105,14 @@ object PredictionRepository {
             val request = Request.Builder().url(url).cacheControl(CacheControl.FORCE_NETWORK).build()
             okHttpClient.newCall(request).execute().use { response ->
                 if (!response.isSuccessful) return null
-                json.decodeFromString<PredictionResponse>(response.body?.string() ?: return null)
+                val rawBody = response.body?.string() ?: return null
+                val jsonString = try {
+                    val decodedBytes = android.util.Base64.decode(rawBody.trim(), android.util.Base64.DEFAULT)
+                    String(decodedBytes, Charsets.UTF_8)
+                } catch (e: Exception) {
+                    rawBody
+                }
+                json.decodeFromString<PredictionResponse>(jsonString)
             }
         } catch (e: Exception) {
             null
