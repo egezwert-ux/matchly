@@ -73,12 +73,7 @@ fun MatchlyApp(viewModel: MatchViewModel, onGoogleLogin: () -> Unit) {
                                         label = { Text(localizedContext.getString(com.matchly.predictions.R.string.nav_home)) },
                                         colors = NavigationBarItemDefaults.colors(selectedIconColor = Color(0xFF00E676), indicatorColor = Color.Transparent)
                                     )
-                                    NavigationBarItem(
-                                        selected = currentDestination?.route == "guess",
-                                        onClick = { navController.navigate("guess") },
-                                        icon = { Icon(if (currentDestination?.route == "guess") Icons.Default.SportsBasketball else Icons.AutoMirrored.Filled.TrendingUp, null) },
-                                        label = { Text(localizedContext.getString(com.matchly.predictions.R.string.nav_guess)) }
-                                    )
+
                                     NavigationBarItem(
                                         selected = currentDestination?.route == "experts",
                                         onClick = { navController.navigate("experts") },
@@ -200,26 +195,7 @@ fun MatchlyApp(viewModel: MatchViewModel, onGoogleLogin: () -> Unit) {
                                     }
                                 }
                             }
-                            composable("guess") {
-                                val guessMatches by viewModel.guessMatches.collectAsState()
-                                val history by viewModel.historyMatches.collectAsState()
-                                val userGuesses by viewModel.userGuesses.collectAsState()
-                                val credits by viewModel.creditsBalance.collectAsState()
 
-                                GuessScreen(
-                                    activeMatches = guessMatches,
-                                    historyMatches = history,
-                                    userGuesses = userGuesses,
-                                    onGuessSubmit = { matchId, guess ->
-                                        if (currentUser == null) {
-                                            scope.launch { snackbarHostState.showSnackbar("Please login to participate!") }
-                                        } else {
-                                            viewModel.submitGuess(matchId, guess)
-                                        }
-                                    },
-                                    credits = credits
-                                )
-                            }
                             composable("wof") {
                                 val history by viewModel.historyMatches.collectAsState()
                                 val winners = history.filter { it.status == MatchStatus.WON && (it.prediction.odds.toDoubleOrNull() ?: 0.0) >= 1.8 }
