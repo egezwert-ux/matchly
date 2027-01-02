@@ -52,9 +52,7 @@ jobs:
           ONESIGNAL_APP_ID: ${{ secrets.ONESIGNAL_APP_ID || '09a76635-b5ee-42bf-9c6a-1c05641217a4' }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: |
-          python free_auto_predictions.py
-          python generate_tiktok_video.py
+        run: python free_auto_predictions.py
 
       - name: Commit and push updates
         run: |
