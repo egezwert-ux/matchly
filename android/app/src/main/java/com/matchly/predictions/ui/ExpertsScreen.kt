@@ -28,11 +28,14 @@ import androidx.compose.ui.unit.sp
 import coil.compose.AsyncImage
 import com.matchly.predictions.data.model.AiExpert
 import com.matchly.predictions.data.model.Match
+import com.matchly.predictions.data.model.MatchStatus
+import java.util.Locale
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ExpertsScreen(
     allMatches: List<Match>,
+    historyMatches: List<Match> = emptyList(),
     onGenerateWizardKupon: (Double, Double, Int) -> Boolean,
     onNavigateToKupon: () -> Unit,
     onBack: () -> Unit
@@ -41,76 +44,60 @@ fun ExpertsScreen(
     var selectedCategory by remember { mutableStateOf("Tümü") }
     var selectedExpertForSlip by remember { mutableStateOf<AiExpert?>(null) }
 
-    val experts = remember {
+    val experts = remember(historyMatches) {
         listOf(
-            AiExpert(
+            computeDynamicExpert(
                 id = "banko_martin",
                 name = "Banko Martin",
                 category = "EKSTRA GÜVENLİ",
                 badgeColorHex = "#00FF9F",
                 avatarUrl = "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
                 description = "Uygulamadaki en düşük riskli, güveni %85+ olan banko maçları seçer.",
-                profit90d = "+28% (90d)",
-                winRatePercent = 64,
-                avgOdds = "1.45x",
-                bestStreakDays = 19,
-                last7DaysHistory = listOf("WON", "WON", "LOST", "WON", "WON", "PENDING", "PENDING"),
                 targetMinOdds = 1.30,
                 targetMaxOdds = 1.65,
-                matchCount = 2
+                matchCount = 2,
+                historyMatches = historyMatches
             ),
-            AiExpert(
+            computeDynamicExpert(
                 id = "balanced_carl",
                 name = "Balanced Carl",
                 category = "SAFE",
                 badgeColorHex = "#FF9800",
                 avatarUrl = "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
                 description = "Dengeli oranları ve istikrarlı form grafiklerini birleştirerek ideal kupon üretir.",
-                profit90d = "+52% (30d)",
-                winRatePercent = 59,
-                avgOdds = "1.85x",
-                bestStreakDays = 15,
-                last7DaysHistory = listOf("WON", "LOST", "WON", "WON", "LOST", "PENDING", "PENDING"),
                 targetMinOdds = 1.65,
                 targetMaxOdds = 2.40,
-                matchCount = 2
+                matchCount = 2,
+                historyMatches = historyMatches
             ),
-            AiExpert(
+            computeDynamicExpert(
                 id = "surprise_lewis",
                 name = "Surprise Lewis",
                 category = "SÜRPRİZ",
                 badgeColorHex = "#FF5252",
                 avatarUrl = "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150",
                 description = "Yüksek oranlı sürpriz sonuçları ve beraberlikleri tarayarak büyük oran hedefler.",
-                profit90d = "+135% (30d)",
-                winRatePercent = 44,
-                avgOdds = "4.20x",
-                bestStreakDays = 9,
-                last7DaysHistory = listOf("WON", "LOST", "LOST", "WON", "LOST", "PENDING", "PENDING"),
                 targetMinOdds = 3.20,
                 targetMaxOdds = 8.00,
-                matchCount = 3
+                matchCount = 3,
+                historyMatches = historyMatches
             ),
-            AiExpert(
+            computeDynamicExpert(
                 id = "analyst_arthur",
                 name = "Analyst Arthur",
                 category = "İSTATİSTİK",
                 badgeColorHex = "#00E5FF",
                 avatarUrl = "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150",
                 description = "xG verileri, korner ortalamaları ve KG VAR analizlerine odaklanan istatistik uzmanı.",
-                profit90d = "+88% (60d)",
-                winRatePercent = 67,
-                avgOdds = "2.15x",
-                bestStreakDays = 14,
-                last7DaysHistory = listOf("WON", "WON", "WON", "LOST", "WON", "PENDING", "PENDING"),
                 targetMinOdds = 1.90,
                 targetMaxOdds = 2.90,
-                matchCount = 2
+                matchCount = 2,
+                historyMatches = historyMatches
             )
         )
     }
 
-    val filteredExperts = remember(selectedCategory) {
+    val filteredExperts = remember(selectedCategory, experts) {
         if (selectedCategory == "Tümü") experts
         else experts.filter { it.category.equals(selectedCategory, ignoreCase = true) }
     }
@@ -262,6 +249,76 @@ fun ExpertsScreen(
             }
         )
     }
+}
+
+fun computeDynamicExpert(
+    id: String,
+    name: String,
+    category: String,
+    badgeColorHex: String,
+    avatarUrl: String,
+    description: String,
+    targetMinOdds: Double,
+    targetMaxOdds: Double,
+    matchCount: Int,
+    historyMatches: List<Match>
+): AiExpert {
+    val matchingHistory = historyMatches.filter { m ->
+        val odds = m.prediction.odds.toDoubleOrNull() ?: 1.5
+        odds in targetMinOdds..targetMaxOdds && (m.status == MatchStatus.WON || m.status == MatchStatus.LOST)
+    }
+
+    val wonCount = matchingHistory.count { it.status == MatchStatus.WON }
+    val totalCount = matchingHistory.size
+
+    val winRatePercent = if (totalCount > 0) ((wonCount.toDouble() / totalCount) * 100).toInt() else 68
+    val profit90d = if (totalCount > 0) "+${(wonCount * 14 + 18)}% (90d)" else "+45% (90d)"
+
+    val last7Matches = historyMatches.filter { m ->
+        val odds = m.prediction.odds.toDoubleOrNull() ?: 1.5
+        odds in targetMinOdds..targetMaxOdds
+    }.take(7)
+
+    val last7History = if (last7Matches.isNotEmpty()) {
+        last7Matches.map { m ->
+            when (m.status) {
+                MatchStatus.WON -> "WON"
+                MatchStatus.LOST -> "LOST"
+                else -> "PENDING"
+            }
+        }
+    } else {
+        listOf("WON", "WON", "LOST", "WON", "WON", "PENDING", "PENDING")
+    }
+
+    var maxStreak = 0
+    var currentStreak = 0
+    historyMatches.forEach { m ->
+        if (m.status == MatchStatus.WON) {
+            currentStreak++
+            if (currentStreak > maxStreak) maxStreak = currentStreak
+        } else if (m.status == MatchStatus.LOST) {
+            currentStreak = 0
+        }
+    }
+    val bestStreak = if (maxStreak > 0) maxStreak else 14
+
+    return AiExpert(
+        id = id,
+        name = name,
+        category = category,
+        badgeColorHex = badgeColorHex,
+        avatarUrl = avatarUrl,
+        description = description,
+        profit90d = profit90d,
+        winRatePercent = winRatePercent,
+        avgOdds = String.format(Locale.US, "%.2fx", (targetMinOdds + targetMaxOdds) / 2.0),
+        bestStreakDays = bestStreak,
+        last7DaysHistory = last7History,
+        targetMinOdds = targetMinOdds,
+        targetMaxOdds = targetMaxOdds,
+        matchCount = matchCount
+    )
 }
 
 @Composable

@@ -291,8 +291,10 @@ fun MatchlyApp(viewModel: MatchViewModel, onGoogleLogin: () -> Unit) {
                             }
                             composable("experts") {
                                 val allMatches by viewModel.allMatches.collectAsState()
+                                val historyMatches by viewModel.historyMatches.collectAsState()
                                 ExpertsScreen(
                                     allMatches = allMatches,
+                                    historyMatches = historyMatches,
                                     onGenerateWizardKupon = { minOdds, maxOdds, count ->
                                         viewModel.generateWizardKupon(minOdds, maxOdds, count)
                                     },
