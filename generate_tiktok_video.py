@@ -18,14 +18,22 @@ OUTPUT_IMAGE_PATH = DOCS_DIR / "tiktok_daily_card.png"
 OUTPUT_CAPTION_PATH = DOCS_DIR / "tiktok_caption.txt"
 
 
-def create_tiktok_card():
+import base64
+
+def load_predictions():
     if not FOOTBALL_PATH.exists():
-        print("[warn] predictions.json bulunamadı.")
-        return
-
+        return {}
     with open(FOOTBALL_PATH, "r", encoding="utf-8") as f:
-        data = json.load(f)
+        content = f.read().strip()
+        try:
+            decoded = base64.b64decode(content.encode("utf-8")).decode("utf-8")
+            return json.loads(decoded)
+        except Exception:
+            return json.loads(content)
 
+
+def create_tiktok_card():
+    data = load_predictions()
     matches = data.get("matches", [])
     if not matches:
         print("[warn] Görsel için maç verisi bulunamadı.")
