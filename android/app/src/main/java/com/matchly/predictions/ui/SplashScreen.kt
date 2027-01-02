@@ -71,12 +71,6 @@ private fun SplashContent(
     darkBgStart: Color,
     darkBgEnd: Color
 ) {
-    val composition by rememberLottieComposition(LottieCompositionSpec.RawRes(R.raw.loading_animation))
-    val progress by animateLottieCompositionAsState(
-        composition = composition,
-        iterations = LottieConstants.IterateForever
-    )
-
     Box(
         modifier = Modifier
             .fillMaxSize()
@@ -163,15 +157,17 @@ private fun SplashContent(
                 textAlign = TextAlign.Center
             )
 
-            Spacer(modifier = Modifier.height(30.dp))
+            Spacer(modifier = Modifier.height(35.dp))
 
-            // Lottie Loading
-            LottieAnimation(
-                composition = composition,
-                progress = { progress },
+            // Sleek Neon Progress Bar (Replaced spinning loader)
+            androidx.compose.material3.LinearProgressIndicator(
                 modifier = Modifier
-                    .size(100.dp)
-                    .alpha(alpha)
+                    .width(180.dp)
+                    .height(4.dp)
+                    .clip(CircleShape)
+                    .alpha(alpha),
+                color = Color(0xFF00FF9F),
+                trackColor = Color(0xFF131D31)
             )
         }
         

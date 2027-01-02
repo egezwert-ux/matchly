@@ -2,13 +2,16 @@ package com.matchly.predictions.ui
 
 import android.content.Intent
 import android.net.Uri
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
@@ -61,6 +64,14 @@ fun SettingsScreen(
             
             item {
                 Text(stringResource(com.matchly.predictions.R.string.tools_title), color = MaterialTheme.colorScheme.onBackground.copy(alpha = 0.5f), fontSize = 12.sp, fontWeight = FontWeight.Bold)
+            }
+
+            item {
+                ProfileSettingItemPremium(
+                    icon = Icons.Default.Language,
+                    title = stringResource(com.matchly.predictions.R.string.app_language),
+                    value = currentLanguage.displayName
+                ) { showLanguageDialog = true }
             }
 
             item {
@@ -150,6 +161,48 @@ fun SettingsScreen(
                 }
             }
         }
+    }
+
+    if (showLanguageDialog) {
+        androidx.compose.material3.AlertDialog(
+            onDismissRequest = { showLanguageDialog = false },
+            title = { Text("Select Language", color = Color.White, fontWeight = FontWeight.Bold) },
+            text = {
+                androidx.compose.foundation.lazy.LazyColumn {
+                    items(Language.values().size) { index ->
+                        val lang = Language.values()[index]
+                        Row(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .clickable {
+                                    onLanguageChange(lang)
+                                    showLanguageDialog = false
+                                }
+                                .padding(vertical = 12.dp, horizontal = 8.dp),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            RadioButton(
+                                selected = currentLanguage == lang,
+                                onClick = {
+                                    onLanguageChange(lang)
+                                    showLanguageDialog = false
+                                }
+                            )
+                            Spacer(modifier = Modifier.width(12.dp))
+                            Text(lang.displayName, color = Color.White, fontSize = 16.sp)
+                        }
+                    }
+                }
+            },
+            confirmButton = {},
+            dismissButton = {
+                TextButton(onClick = { showLanguageDialog = false }) {
+                    Text("Cancel", color = Color.Gray)
+                }
+            },
+            containerColor = Color(0xFF0D1424),
+            shape = RoundedCornerShape(24.dp)
+        )
     }
 }
 
