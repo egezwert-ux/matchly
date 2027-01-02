@@ -54,7 +54,15 @@ fun VipScreen(
             } else {
                 it.oneTimePurchaseOfferDetails?.formattedPrice
             }
-        } ?: "..."
+        } ?: when(productId) {
+            "matchly_weekly_vip", "matchlyweeklybasket" -> "$2.99 / wk"
+            "matchly_monthly_vip", "matchlymonthlybasket" -> "$7.99 / mo"
+            "matchlyearly", "matchlyyearlybasket" -> "$39.99 / yr"
+            "creditsmallpackage" -> "$1.99 (200 Cr)"
+            "creditpack500" -> "$3.99 (500 Cr)"
+            "credit1000" -> "$6.99 (1000 Cr)"
+            else -> "$4.99"
+        }
     }
 
     Scaffold(
