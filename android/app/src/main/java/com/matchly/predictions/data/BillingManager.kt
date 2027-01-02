@@ -197,7 +197,9 @@ class BillingManager(context: Context) {
     fun launchPurchaseFlow(activity: Activity, productId: String) {
         val details = _productDetailsList.value.find { it.productId == productId }
         if (details == null) {
-            Log.e(TAG, "LaunchPurchaseFlow: ProductDetails not found for $productId")
+            Log.e(TAG, "LaunchPurchaseFlow: ProductDetails not found for $productId. Retrying query...")
+            queryProductDetails()
+            android.widget.Toast.makeText(activity, "Google Play Billing connecting... Please try again in 2 seconds.", android.widget.Toast.LENGTH_SHORT).show()
             return
         }
         
