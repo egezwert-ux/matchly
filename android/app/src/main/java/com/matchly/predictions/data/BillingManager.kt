@@ -2,15 +2,22 @@ package com.matchly.predictions.data
 
 import android.app.Activity
 import android.content.Context
+import android.os.Handler
+import android.os.Looper
 import android.util.Log
+import android.widget.Toast
 import com.android.billingclient.api.*
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.launch
 
-class BillingManager(context: Context) {
+class BillingManager(private val context: Context) {
 
     private val TAG = "BillingManager"
-    
+    private val DEBUG_TAG = "BILLING_DEBUG"
+
     // PRODUCT IDs FROM GOOGLE PLAY CONSOLE
     private val WEEKLY_ID = "matchly_weekly_vip"
     private val MONTHLY_ID = "matchly_monthly_vip"
@@ -26,8 +33,11 @@ class BillingManager(context: Context) {
     private val CREDIT_500 = "creditpack500"
     private val CREDIT_1000 = "credit1000"
 
+    private val mainHandler = Handler(Looper.getMainLooper())
+
     private val billingClient = BillingClient.newBuilder(context)
         .setListener { billingResult, purchases ->
+            Log.e(DEBUG_TAG, "onPurchasesUpdated responseCode: ${billingResult.responseCode}, debugMessage: ${billingResult.debugMessage}")
             when (billingResult.responseCode) {
                 BillingClient.BillingResponseCode.OK -> {
                     if (purchases != null) {
@@ -44,7 +54,8 @@ class BillingManager(context: Context) {
                     queryAndRestorePurchases()
                 }
                 else -> {
-                    Log.e(TAG, "OnPurchasesUpdated error: ${billingResult.responseCode} - ${billingResult.debugMessage}")
+                    Log.e(DEBUG_TAG, "OnPurchasesUpdated error: ${billingResult.responseCode} - ${billingResult.debugMessage}")
+                    showToastOnMain("Ödeme Güncelleme Hatası (${billingResult.responseCode}): ${billingResult.debugMessage}")
                 }
             }
         }
@@ -75,15 +86,22 @@ class BillingManager(context: Context) {
         startConnection()
     }
 
+    private fun showToastOnMain(message: String) {
+        mainHandler.post {
+            Toast.makeText(context, message, Toast.LENGTH_LONG).show()
+        }
+    }
+
     private fun startConnection() {
         billingClient.startConnection(object : BillingClientStateListener {
             override fun onBillingSetupFinished(billingResult: BillingResult) {
+                Log.e(DEBUG_TAG, "onBillingSetupFinished responseCode: ${billingResult.responseCode}, debugMessage: ${billingResult.debugMessage}")
                 if (billingResult.responseCode == BillingClient.BillingResponseCode.OK) {
                     Log.d(TAG, "Billing Setup Success")
                     queryAndRestorePurchases()
                     queryProductDetails()
                 } else {
-                    Log.e(TAG, "Billing Setup Failed: ${billingResult.debugMessage}")
+                    Log.e(DEBUG_TAG, "Billing Setup Failed: ${billingResult.debugMessage}")
                 }
             }
             override fun onBillingServiceDisconnected() {
@@ -140,12 +158,13 @@ class BillingManager(context: Context) {
         val params = QueryProductDetailsParams.newBuilder().setProductList(combinedList).build()
         
         billingClient.queryProductDetailsAsync(params) { billingResult, result ->
+            Log.e(DEBUG_TAG, "queryProductDetailsAsync responseCode: ${billingResult.responseCode}, debugMessage: ${billingResult.debugMessage}")
             if (billingResult.responseCode == BillingClient.BillingResponseCode.OK) {
                 val list = result.productDetailsList
                 _productDetailsList.value = list
                 Log.d(TAG, "Product details loaded: ${list.size} products")
             } else {
-                Log.e(TAG, "QueryProductDetails Failed: ${billingResult.debugMessage}")
+                Log.e(DEBUG_TAG, "QueryProductDetails Failed: ${billingResult.debugMessage}")
             }
         }
     }
@@ -167,6 +186,7 @@ class BillingManager(context: Context) {
 
             billingClient.queryPurchasesAsync(params) { billingResult, purchases ->
                 responsesReceived++
+                Log.e(DEBUG_TAG, "queryPurchasesAsync type: $type, responseCode: ${billingResult.responseCode}")
                 if (billingResult.responseCode == BillingClient.BillingResponseCode.OK) {
                     purchases.forEach { purchase ->
                         if (purchase.purchaseState == Purchase.PurchaseState.PURCHASED) {
@@ -195,33 +215,46 @@ class BillingManager(context: Context) {
     }
 
     fun launchPurchaseFlow(activity: Activity, productId: String) {
-        val details = _productDetailsList.value.find { it.productId == productId }
-        if (details == null) {
-            Log.e(TAG, "LaunchPurchaseFlow: ProductDetails not found for $productId. Retrying query...")
-            queryProductDetails()
-            android.widget.Toast.makeText(activity, "Google Play Billing connecting... Please try again in 2 seconds.", android.widget.Toast.LENGTH_SHORT).show()
+        if (activity.isFinishing || activity.isDestroyed) {
+            Log.e(DEBUG_TAG, "LaunchPurchaseFlow error: Activity is finishing or destroyed")
+            showToastOnMain("Activity geçerli değil. Lütfen tekrar deneyin.")
             return
         }
-        
-        val productDetailsParamsList = listOf(
-            BillingFlowParams.ProductDetailsParams.newBuilder()
-                .setProductDetails(details)
-                .apply {
-                    val offerToken = details.subscriptionOfferDetails?.firstOrNull()?.offerToken
-                    if (offerToken != null) {
-                        setOfferToken(offerToken)
-                    }
-                }
-                .build()
-        )
+
+        val details = _productDetailsList.value.find { it.productId == productId }
+        if (details == null) {
+            Log.e(DEBUG_TAG, "LaunchPurchaseFlow: ProductDetails not found for $productId. Retrying query...")
+            queryProductDetails()
+            showToastOnMain("Ürün detayları yüklenemedi ($productId). Lütfen tekrar deneyin.")
+            return
+        }
+
+        val productDetailsParamsBuilder = BillingFlowParams.ProductDetailsParams.newBuilder()
+            .setProductDetails(details)
+
+        if (details.productType == BillingClient.ProductType.SUBS) {
+            val offerToken = details.subscriptionOfferDetails?.firstOrNull()?.offerToken
+            if (offerToken.isNullOrBlank()) {
+                Log.e(DEBUG_TAG, "LaunchPurchaseFlow error: Subscription offerToken is null/empty for $productId")
+                showToastOnMain("Abonelik teklifi bulunamadı ($productId).")
+                return
+            }
+            productDetailsParamsBuilder.setOfferToken(offerToken)
+        }
+
+        val productDetailsParamsList = listOf(productDetailsParamsBuilder.build())
 
         val billingFlowParams = BillingFlowParams.newBuilder()
             .setProductDetailsParamsList(productDetailsParamsList)
             .build()
 
-        val billingResult = billingClient.launchBillingFlow(activity, billingFlowParams)
-        if (billingResult.responseCode != BillingClient.BillingResponseCode.OK) {
-            Log.e(TAG, "LaunchBillingFlow Error: ${billingResult.debugMessage}")
+        CoroutineScope(Dispatchers.Main).launch {
+            val billingResult = billingClient.launchBillingFlow(activity, billingFlowParams)
+            Log.e(DEBUG_TAG, "launchBillingFlow responseCode: ${billingResult.responseCode}, debugMessage: ${billingResult.debugMessage}")
+            if (billingResult.responseCode != BillingClient.BillingResponseCode.OK) {
+                Log.e(DEBUG_TAG, "LaunchBillingFlow Error: ${billingResult.debugMessage}")
+                Toast.makeText(activity, "Ödeme ekranı hatası (${billingResult.responseCode}): ${billingResult.debugMessage}", Toast.LENGTH_LONG).show()
+            }
         }
     }
 
@@ -238,6 +271,7 @@ class BillingManager(context: Context) {
                         .setPurchaseToken(purchase.purchaseToken)
                         .build()
                     billingClient.acknowledgePurchase(acknowledgePurchaseParams) { billingResult ->
+                        Log.e(DEBUG_TAG, "acknowledgePurchase responseCode: ${billingResult.responseCode}")
                         if (billingResult.responseCode == BillingClient.BillingResponseCode.OK) {
                             if (isBBVip) _isVipPurchasedBB.value = true else _isVipPurchased.value = true
                             Log.d(TAG, "VIP Purchase Acknowledged successfully")
@@ -256,6 +290,7 @@ class BillingManager(context: Context) {
             .build()
         
         billingClient.consumeAsync(consumeParams) { billingResult, _ ->
+            Log.e(DEBUG_TAG, "consumeAsync responseCode: ${billingResult.responseCode}")
             if (billingResult.responseCode == BillingClient.BillingResponseCode.OK) {
                 val productId = purchase.products.firstOrNull()
                 val creditsToAdd = when (productId) {
@@ -269,7 +304,7 @@ class BillingManager(context: Context) {
                     Log.d(TAG, "Credit pack consumed: $creditsToAdd credits")
                 }
             } else {
-                Log.e(TAG, "Consume failed: ${billingResult.debugMessage}")
+                Log.e(DEBUG_TAG, "Consume failed: ${billingResult.debugMessage}")
             }
         }
     }

@@ -27,11 +27,15 @@ class MainActivity : ComponentActivity() {
         val task = GoogleSignIn.getSignedInAccountFromIntent(result.data)
         try {
             val account = task.getResult(ApiException::class.java)
-            account.idToken?.let { idToken ->
+            account?.idToken?.let { idToken ->
                 viewModel.signInWithGoogle(idToken)
+            } ?: run {
+                Log.e("LOGIN_DEBUG", "Google Sign-In failed: idToken is null")
+                android.widget.Toast.makeText(this, "Giriş Hatası: idToken alınamadı.", android.widget.Toast.LENGTH_LONG).show()
             }
         } catch (e: ApiException) {
-            // Handle error silently or log
+            Log.e("LOGIN_DEBUG", "Google Sign-In ApiException: statusCode=${e.statusCode}, message=${e.message}")
+            android.widget.Toast.makeText(this, "Google Giriş Hatası (${e.statusCode}): ${e.message}", android.widget.Toast.LENGTH_LONG).show()
         }
     }
 
