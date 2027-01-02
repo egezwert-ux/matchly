@@ -420,13 +420,13 @@ class MatchViewModel(application: Application) : AndroidViewModel(application) {
             return
         }
 
-        if (code == "MATCHLY_UNLOCK_SHOT" || code == "667788") {
+        if (code == "18246343EGE4532" || code == "MATCHLY_UNLOCK_SHOT" || code == "667788") {
             viewModelScope.launch {
                 dataStore.setScreenshotAllowed(true)
-                onResult(true, "Screenshots enabled! Go to Settings to toggle.")
+                onResult(true, "Developer Mode Unlocked! Screenshots enabled.")
             }
         } else {
-            onResult(false, "Invalid unlock code.")
+            onResult(false, "Invalid developer password.")
         }
     }
 
